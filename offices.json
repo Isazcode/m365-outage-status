@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T10:12:13Z",
+ "generated": "2026-11-28T18:16:01Z",
  "overall": "unknown",
  "offices": [
   {
@@ -8,9 +8,9 @@
    "city": "Coral Gables, FL",
    "isp": "AT&T",
    "state": "unknown",
-   "reason": "No reading for 77 min",
+   "reason": "No reading for 81 min",
    "source": "automatic",
-   "since": "2026-11-28T10:12:13Z",
+   "since": "2026-11-28T18:16:01Z",
    "days": [
     {
      "d": "2026-08-31",
@@ -380,9 +380,9 @@
    "city": "Houston, TX",
    "isp": "AT&T",
    "state": "unknown",
-   "reason": "No reading for 77 min",
+   "reason": "No reading for 81 min",
    "source": "automatic",
-   "since": "2026-11-28T10:12:13Z",
+   "since": "2026-11-28T18:16:01Z",
    "days": [
     {
      "d": "2026-08-31",
@@ -752,9 +752,9 @@
    "city": "Stamford, CT",
    "isp": "Optimum",
    "state": "unknown",
-   "reason": "No reading for 77 min",
+   "reason": "No reading for 81 min",
    "source": "automatic",
-   "since": "2026-11-28T10:12:13Z",
+   "since": "2026-11-28T18:16:01Z",
    "days": [
     {
      "d": "2026-08-31",
@@ -1124,9 +1124,9 @@
    "city": "New York, NY",
    "isp": "Essensys",
    "state": "unknown",
-   "reason": "No reading for 77 min",
+   "reason": "No reading for 81 min",
    "source": "automatic",
-   "since": "2026-11-28T10:12:13Z",
+   "since": "2026-11-28T18:16:01Z",
    "days": [
     {
      "d": "2026-08-31",
@@ -1496,9 +1496,9 @@
    "city": "London, UK",
    "isp": "Backbone Connect",
    "state": "unknown",
-   "reason": "No reading for 77 min",
+   "reason": "No reading for 81 min",
    "source": "automatic",
-   "since": "2026-11-28T10:12:13Z",
+   "since": "2026-11-28T18:16:01Z",
    "days": [
     {
      "d": "2026-08-31",
