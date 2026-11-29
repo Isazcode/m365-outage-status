@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:45:02Z",
+ "generated": "2026-11-29T03:58:25Z",
  "overall": "unknown",
  "offices": [
   {
@@ -8,14 +8,10 @@
    "city": "Coral Gables, FL",
    "isp": "AT&T",
    "state": "unknown",
-   "reason": "No reading for 110 min",
+   "reason": "No reading for 63 min",
    "source": "automatic",
-   "since": "2026-11-28T23:45:02Z",
+   "since": "2026-11-29T03:58:25Z",
    "days": [
-    {
-     "d": "2026-08-31",
-     "s": "unknown"
-    },
     {
      "d": "2026-09-01",
      "s": "unknown"
@@ -370,6 +366,10 @@
     },
     {
      "d": "2026-11-28",
+     "s": "healthy"
+    },
+    {
+     "d": "2026-11-29",
      "s": "healthy"
     }
    ]
@@ -380,14 +380,10 @@
    "city": "Houston, TX",
    "isp": "AT&T",
    "state": "unknown",
-   "reason": "No reading for 110 min",
+   "reason": "No reading for 63 min",
    "source": "automatic",
-   "since": "2026-11-28T23:45:02Z",
+   "since": "2026-11-29T03:58:25Z",
    "days": [
-    {
-     "d": "2026-08-31",
-     "s": "unknown"
-    },
     {
      "d": "2026-09-01",
      "s": "unknown"
@@ -742,6 +738,10 @@
     },
     {
      "d": "2026-11-28",
+     "s": "healthy"
+    },
+    {
+     "d": "2026-11-29",
      "s": "healthy"
     }
    ]
@@ -752,14 +752,10 @@
    "city": "Stamford, CT",
    "isp": "Optimum",
    "state": "unknown",
-   "reason": "No reading for 50 min",
+   "reason": "No reading for 63 min",
    "source": "automatic",
-   "since": "2026-11-28T23:45:02Z",
+   "since": "2026-11-29T03:58:25Z",
    "days": [
-    {
-     "d": "2026-08-31",
-     "s": "unknown"
-    },
     {
      "d": "2026-09-01",
      "s": "unknown"
@@ -1115,6 +1111,10 @@
     {
      "d": "2026-11-28",
      "s": "degraded"
+    },
+    {
+     "d": "2026-11-29",
+     "s": "healthy"
     }
    ]
   },
@@ -1124,14 +1124,10 @@
    "city": "New York, NY",
    "isp": "Essensys",
    "state": "unknown",
-   "reason": "No reading for 110 min",
+   "reason": "No reading for 63 min",
    "source": "automatic",
-   "since": "2026-11-28T23:45:02Z",
+   "since": "2026-11-29T03:58:25Z",
    "days": [
-    {
-     "d": "2026-08-31",
-     "s": "unknown"
-    },
     {
      "d": "2026-09-01",
      "s": "unknown"
@@ -1486,6 +1482,10 @@
     },
     {
      "d": "2026-11-28",
+     "s": "healthy"
+    },
+    {
+     "d": "2026-11-29",
      "s": "healthy"
     }
    ]
@@ -1496,14 +1496,10 @@
    "city": "London, UK",
    "isp": "Backbone Connect",
    "state": "unknown",
-   "reason": "No reading for 50 min",
+   "reason": "No reading for 63 min",
    "source": "automatic",
-   "since": "2026-11-28T23:45:02Z",
+   "since": "2026-11-29T03:58:25Z",
    "days": [
-    {
-     "d": "2026-08-31",
-     "s": "unknown"
-    },
     {
      "d": "2026-09-01",
      "s": "unknown"
@@ -1858,6 +1854,10 @@
     },
     {
      "d": "2026-11-28",
+     "s": "healthy"
+    },
+    {
+     "d": "2026-11-29",
      "s": "healthy"
     }
    ]
