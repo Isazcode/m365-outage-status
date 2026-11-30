@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-11-30T15:15:48Z",
- "nextCheck": "2026-11-30T15:32:48Z",
+ "lastChecked": "2026-11-30T15:30:46Z",
+ "nextCheck": "2026-11-30T15:47:46Z",
  "overall": "healthy",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 7,
+   "advisories": 8,
    "posts": [
+    {
+     "id": "MO1574146",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Some admins may be unable to access the Microsoft 365 admin center",
+     "at": "2026-11-30T15:13:24Z"
+    },
     {
      "id": "IT1549049",
      "kind": "advisory",
@@ -328,21 +335,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 167
+     "ms": 59
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 963
+     "ms": 775
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 108
+     "ms": 35
     }
    ],
    "id": "cme",
@@ -395,14 +402,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 170
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 340
+     "ms": 252
     }
    ],
    "id": "bloomberg",
@@ -454,7 +461,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 177
+     "ms": 158
     }
    ],
    "id": "c9",
@@ -490,7 +497,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1905
+     "ms": 1351
     }
    ],
    "id": "krm22",
@@ -523,12 +530,12 @@
   "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 543,
+  "avgMs": 400,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 7,
+  "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -540,6 +547,12 @@
   },
   "lastM365Incident": "2026-11-26T23:39:05Z",
   "feed": [
+   {
+    "at": "2026-11-30T15:13:24Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1574146 \u00b7 Microsoft 365 suite: Some admins may be unable to access the Microsoft 365 admin center"
+   },
    {
     "at": "2026-11-28T07:15:44Z",
     "platform": "ICE",
@@ -623,12 +636,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1457843 \u00b7 Microsoft 365 suite: Admins can't identify who deleted a Viva Engage community or its Microsoft 365 Group in Microsoft Entra ID audit logs"
-   },
-   {
-    "at": "2026-10-14T20:22:48Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1507859 \u00b7 Microsoft 365 suite: Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps"
    }
   ]
  }
