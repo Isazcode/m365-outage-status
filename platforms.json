@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-11-30T19:30:44Z",
- "nextCheck": "2026-11-30T19:47:44Z",
- "overall": "degraded",
+ "lastChecked": "2026-11-30T19:45:52Z",
+ "nextCheck": "2026-11-30T20:02:52Z",
+ "overall": "recovering",
  "platforms": [
   {
-   "overall": "degraded",
-   "note": "We've identified a spike in failures that may be related to an expired authentication component. We're continuing to investigate these failures to confirm the correlation and determine the necessary steps to remediate the impact.",
+   "overall": "recovering",
+   "note": "We've observed positive trends in service health telemetry after deploying an updated authentication component to all affected environments. We're continue to monitor this remediation and anticipate that the event will be fully resolved by our next scheduled update.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -40,14 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 8,
+   "advisories": 7,
    "posts": [
     {
      "id": "MO1574193",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal",
-     "at": "2026-11-30T19:25:23Z"
+     "at": "2026-11-30T19:28:50Z"
     },
     {
      "id": "IT1549049",
@@ -126,7 +126,7 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "healthy"
+     "status": "recovering"
     },
     {
      "name": "Azure",
@@ -137,7 +137,7 @@
      "status": "healthy"
     }
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "recovering",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -153,9 +153,14 @@
      "at": "2026-11-30T16:15:45Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-11-30T19:45:52Z",
+     "from": "degraded",
+     "to": "recovering"
     }
    ],
-   "since": "2026-11-30T16:15:45Z"
+   "since": "2026-11-30T19:45:52Z"
   },
   {
    "overall": "healthy",
@@ -340,21 +345,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 166
+     "ms": 44
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 557
+     "ms": 297
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 76
+     "ms": 56
     }
    ],
    "id": "cme",
@@ -407,14 +412,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 48
+     "ms": 66
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 157
+     "ms": 90
     }
    ],
    "id": "bloomberg",
@@ -466,7 +471,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 135
+     "ms": 94
     }
    ],
    "id": "c9",
@@ -501,8 +506,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 941
+     "code": 202,
+     "ms": 241
     }
    ],
    "id": "krm22",
@@ -532,32 +537,36 @@
  "summary": {
   "platformsTotal": 6,
   "platformsOk": 5,
-  "issues": [
-   "Microsoft 365"
-  ],
+  "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 297,
+  "avgMs": 126,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
-  "m365Advisories": 8,
+  "m365Ok": 7,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-11-30T16:15:45Z",
-   "from": "healthy",
-   "to": "degraded",
+   "at": "2026-11-30T19:45:52Z",
+   "from": "degraded",
+   "to": "recovering",
    "platform": "Microsoft 365"
   },
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-11-30T19:25:23Z",
+    "at": "2026-11-30T19:45:52Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 recovering"
+   },
+   {
+    "at": "2026-11-30T19:28:50Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
     "text": "MO1574193 \u00b7 Microsoft 365 suite: Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal"
    },
    {
@@ -637,12 +646,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
-   },
-   {
-    "at": "2026-10-31T00:04:58Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1457843 \u00b7 Microsoft 365 suite: Admins can't identify who deleted a Viva Engage community or its Microsoft 365 Group in Microsoft Entra ID audit logs"
    }
   ]
  }
