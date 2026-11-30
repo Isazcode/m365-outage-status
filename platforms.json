@@ -1,13 +1,13 @@
 {
- "lastChecked": "2026-11-30T20:30:47Z",
- "nextCheck": "2026-11-30T20:47:47Z",
- "overall": "recovering",
+ "lastChecked": "2026-11-30T20:45:47Z",
+ "nextCheck": "2026-11-30T21:02:47Z",
+ "overall": "healthy",
  "platforms": [
   {
-   "overall": "recovering",
-   "note": "We've observed positive trends in service health telemetry after deploying an updated authentication component to all affected environments. We're continue to monitor this remediation and anticipate that the event will be fully resolved by our next scheduled update.",
+   "overall": "healthy",
+   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
    "source": "Microsoft 365 tab",
-   "lastIncident": null,
+   "lastIncident": "2026-11-30T20:27:29Z",
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -42,13 +42,6 @@
    ],
    "advisories": 7,
    "posts": [
-    {
-     "id": "MO1574193",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal",
-     "at": "2026-11-30T19:28:50Z"
-    },
     {
      "id": "IT1549049",
      "kind": "advisory",
@@ -126,7 +119,7 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "recovering"
+     "status": "healthy"
     },
     {
      "name": "Azure",
@@ -137,7 +130,7 @@
      "status": "healthy"
     }
    ],
-   "autoOverall": "recovering",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -158,9 +151,14 @@
      "at": "2026-11-30T19:45:52Z",
      "from": "degraded",
      "to": "recovering"
+    },
+    {
+     "at": "2026-11-30T20:45:47Z",
+     "from": "recovering",
+     "to": "healthy"
     }
    ],
-   "since": "2026-11-30T19:45:52Z"
+   "since": "2026-11-30T20:45:47Z"
   },
   {
    "overall": "healthy",
@@ -345,21 +343,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 275
+     "ms": 270
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 599
+     "ms": 968
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 172
+     "ms": 232
     }
    ],
    "id": "cme",
@@ -412,14 +410,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 185
+     "ms": 180
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 393
+     "ms": 273
     }
    ],
    "id": "bloomberg",
@@ -471,7 +469,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 246
+     "ms": 384
     }
    ],
    "id": "c9",
@@ -507,7 +505,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1284
+     "ms": 1456
     }
    ],
    "id": "krm22",
@@ -536,38 +534,44 @@
  ],
  "summary": {
   "platformsTotal": 6,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 450,
+  "avgMs": 537,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 7,
+  "m365Ok": 8,
   "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-11-30T19:45:52Z",
-   "from": "degraded",
-   "to": "recovering",
+   "at": "2026-11-30T20:45:47Z",
+   "from": "recovering",
+   "to": "healthy",
    "platform": "Microsoft 365"
   },
-  "lastM365Incident": null,
+  "lastM365Incident": "2026-11-30T20:27:29Z",
   "feed": [
+   {
+    "at": "2026-11-30T20:45:47Z",
+    "platform": "Microsoft 365",
+    "kind": "change",
+    "text": "Status changed: recovering \u2192 Operational"
+   },
+   {
+    "at": "2026-11-30T20:27:29Z",
+    "platform": "Microsoft 365",
+    "kind": "resolved",
+    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
+   },
    {
     "at": "2026-11-30T19:45:52Z",
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 recovering"
-   },
-   {
-    "at": "2026-11-30T19:28:50Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1574193 \u00b7 Microsoft 365 suite: Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal"
    },
    {
     "at": "2026-11-30T16:15:45Z",
@@ -616,12 +620,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-11-26T02:45:44Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    },
    {
     "at": "2026-11-25T00:59:01Z",
