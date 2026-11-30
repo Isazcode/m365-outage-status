@@ -1,13 +1,13 @@
 {
- "lastChecked": "2026-11-30T16:00:50Z",
- "nextCheck": "2026-11-30T16:17:50Z",
- "overall": "healthy",
+ "lastChecked": "2026-11-30T16:15:45Z",
+ "nextCheck": "2026-11-30T16:32:45Z",
+ "overall": "degraded",
  "platforms": [
   {
-   "overall": "healthy",
-   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
+   "overall": "degraded",
+   "note": "We\u2019ve received reports indicating a potential issue with access to the Microsoft 365 admin center. We\u2019re reviewing service monitoring telemetry to isolate the root cause and determine our next troubleshooting steps.",
    "source": "Microsoft 365 tab",
-   "lastIncident": "2026-11-26T23:39:05Z",
+   "lastIncident": null,
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -40,14 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 8,
+   "advisories": 7,
    "posts": [
     {
      "id": "MO1574146",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Some admins may be unable to access the Microsoft 365 admin center",
-     "at": "2026-11-30T15:52:53Z"
+     "at": "2026-11-30T16:04:29Z"
     },
     {
      "id": "IT1549049",
@@ -126,7 +126,7 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "healthy"
+     "status": "degraded"
     },
     {
      "name": "Azure",
@@ -137,7 +137,7 @@
      "status": "healthy"
     }
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -148,9 +148,14 @@
      "at": "2026-11-27T00:00:46Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-11-30T16:15:45Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-11-27T00:00:46Z"
+   "since": "2026-11-30T16:15:45Z"
   },
   {
    "overall": "healthy",
@@ -335,21 +340,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 162
+     "ms": 120
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 573
+     "ms": 733
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 79
+     "ms": 201
     }
    ],
    "id": "cme",
@@ -402,14 +407,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 158
+     "ms": 178
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 382
+     "ms": 314
     }
    ],
    "id": "bloomberg",
@@ -461,7 +466,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 194
+     "ms": 230
     }
    ],
    "id": "c9",
@@ -497,7 +502,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1227
+     "ms": 1128
     }
    ],
    "id": "krm22",
@@ -526,31 +531,39 @@
  ],
  "summary": {
   "platformsTotal": 6,
-  "platformsOk": 6,
-  "issues": [],
+  "platformsOk": 5,
+  "issues": [
+   "Microsoft 365"
+  ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 396,
+  "avgMs": 414,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
-  "m365Advisories": 8,
+  "m365Ok": 7,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-11-28T07:15:44Z",
-   "from": "unknown",
-   "to": "healthy",
-   "platform": "ICE"
+   "at": "2026-11-30T16:15:45Z",
+   "from": "healthy",
+   "to": "degraded",
+   "platform": "Microsoft 365"
   },
-  "lastM365Incident": "2026-11-26T23:39:05Z",
+  "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-11-30T15:52:53Z",
+    "at": "2026-11-30T16:15:45Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-11-30T16:04:29Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
     "text": "MO1574146 \u00b7 Microsoft 365 suite: Some admins may be unable to access the Microsoft 365 admin center"
    },
    {
@@ -582,12 +595,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-11-26T23:39:05Z",
-    "platform": "Microsoft 365",
-    "kind": "resolved",
-    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-11-26T18:45:49Z",
