@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:45:45Z",
+ "generated": "2026-12-01T20:00:45Z",
  "overall": "degraded",
  "offices": [
   {
@@ -752,7 +752,7 @@
    "city": "Stamford, CT",
    "isp": "Optimum",
    "state": "degraded",
-   "reason": "Dropped out earlier today (9 min)",
+   "reason": "Dropped out earlier today (8 min)",
    "source": "automatic",
    "since": "2026-12-01T06:06:39Z",
    "days": [
