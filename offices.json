@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-01T04:08:19Z",
- "overall": "unknown",
+ "generated": "2026-12-01T06:04:52Z",
+ "overall": "degraded",
  "offices": [
   {
    "id": "miami",
    "name": "Miami",
    "city": "Coral Gables, FL",
    "isp": "AT&T",
-   "state": "unknown",
-   "reason": "No reading for 73 min",
+   "state": "degraded",
+   "reason": "Dropped out earlier today (3 min)",
    "source": "automatic",
-   "since": "2026-12-01T04:08:19Z",
+   "since": "2026-12-01T06:04:52Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -370,7 +370,7 @@
     },
     {
      "d": "2026-12-01",
-     "s": "healthy"
+     "s": "degraded"
     }
    ]
   },
@@ -382,7 +382,7 @@
    "state": "healthy",
    "reason": "Normal",
    "source": "automatic",
-   "since": "2026-12-01T04:08:19Z",
+   "since": "2026-12-01T06:04:52Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -752,9 +752,9 @@
    "city": "Stamford, CT",
    "isp": "Optimum",
    "state": "unknown",
-   "reason": "No reading for 73 min",
+   "reason": "No reading for 69 min",
    "source": "automatic",
-   "since": "2026-12-01T04:08:19Z",
+   "since": "2026-12-01T06:04:52Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1124,9 +1124,9 @@
    "city": "New York, NY",
    "isp": "Essensys",
    "state": "unknown",
-   "reason": "No reading for 73 min",
+   "reason": "No reading for 69 min",
    "source": "automatic",
-   "since": "2026-12-01T04:08:19Z",
+   "since": "2026-12-01T06:04:52Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1496,9 +1496,9 @@
    "city": "London, UK",
    "isp": "Backbone Connect",
    "state": "unknown",
-   "reason": "No reading for 73 min",
+   "reason": "No reading for 69 min",
    "source": "automatic",
-   "since": "2026-12-01T04:08:19Z",
+   "since": "2026-12-01T06:04:52Z",
    "days": [
     {
      "d": "2026-09-03",
