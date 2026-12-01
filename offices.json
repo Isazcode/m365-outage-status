@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:15:44Z",
+ "generated": "2026-12-01T18:45:45Z",
  "overall": "degraded",
  "offices": [
   {
@@ -1126,7 +1126,7 @@
    "state": "degraded",
    "reason": "Packet loss",
    "source": "automatic",
-   "since": "2026-12-01T18:15:44Z",
+   "since": "2026-12-01T18:45:45Z",
    "days": [
     {
      "d": "2026-09-03",
