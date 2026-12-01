@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:00:50Z",
+ "generated": "2026-12-01T18:15:44Z",
  "overall": "degraded",
  "offices": [
   {
@@ -1123,10 +1123,10 @@
    "name": "New York",
    "city": "New York, NY",
    "isp": "Essensys",
-   "state": "healthy",
-   "reason": "Normal",
+   "state": "degraded",
+   "reason": "Packet loss",
    "source": "automatic",
-   "since": "2026-12-01T06:06:39Z",
+   "since": "2026-12-01T18:15:44Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1486,7 +1486,7 @@
     },
     {
      "d": "2026-12-01",
-     "s": "healthy"
+     "s": "degraded"
     }
    ]
   },
