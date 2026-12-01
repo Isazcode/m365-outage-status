@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:04:52Z",
+ "generated": "2026-12-01T06:06:39Z",
  "overall": "degraded",
  "offices": [
   {
@@ -10,7 +10,7 @@
    "state": "degraded",
    "reason": "Dropped out earlier today (3 min)",
    "source": "automatic",
-   "since": "2026-12-01T06:04:52Z",
+   "since": "2026-12-01T06:06:39Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -382,7 +382,7 @@
    "state": "healthy",
    "reason": "Normal",
    "source": "automatic",
-   "since": "2026-12-01T06:04:52Z",
+   "since": "2026-12-01T06:06:39Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -751,10 +751,10 @@
    "name": "Stamford",
    "city": "Stamford, CT",
    "isp": "Optimum",
-   "state": "unknown",
-   "reason": "No reading for 69 min",
+   "state": "degraded",
+   "reason": "Dropped out earlier today (15 min)",
    "source": "automatic",
-   "since": "2026-12-01T06:04:52Z",
+   "since": "2026-12-01T06:06:39Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1123,10 +1123,10 @@
    "name": "New York",
    "city": "New York, NY",
    "isp": "Essensys",
-   "state": "unknown",
-   "reason": "No reading for 69 min",
+   "state": "healthy",
+   "reason": "Normal",
    "source": "automatic",
-   "since": "2026-12-01T06:04:52Z",
+   "since": "2026-12-01T06:06:39Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1495,10 +1495,10 @@
    "name": "London",
    "city": "London, UK",
    "isp": "Backbone Connect",
-   "state": "unknown",
-   "reason": "No reading for 69 min",
+   "state": "healthy",
+   "reason": "Normal",
    "source": "automatic",
-   "since": "2026-12-01T06:04:52Z",
+   "since": "2026-12-01T06:06:39Z",
    "days": [
     {
      "d": "2026-09-03",
