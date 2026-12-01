@@ -1,13 +1,13 @@
 {
- "lastChecked": "2026-12-01T18:30:50Z",
- "nextCheck": "2026-12-01T18:47:50Z",
- "overall": "healthy",
+ "lastChecked": "2026-12-01T19:00:48Z",
+ "nextCheck": "2026-12-01T19:17:48Z",
+ "overall": "degraded",
  "platforms": [
   {
-   "overall": "healthy",
-   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
+   "overall": "degraded",
+   "note": "We've identified that a recent service change incorporated a new authentication component; however, the request flow responsible for facilitating the creation of AOSP enrollment profiles is using the legacy authentication component, which is causing impact. We're investigating the reason why the new authentication component isn't being leveraged, so that we can determine the most effective method to remediate the...",
    "source": "Microsoft 365 tab",
-   "lastIncident": "2026-11-30T20:27:29Z",
+   "lastIncident": null,
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -42,6 +42,13 @@
    ],
    "advisories": 7,
    "posts": [
+    {
+     "id": "IT1575659",
+     "kind": "incident",
+     "service": "Microsoft Intune",
+     "title": "Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune",
+     "at": "2026-12-01T18:52:25Z"
+    },
     {
      "id": "IT1549049",
      "kind": "advisory",
@@ -127,10 +134,10 @@
     },
     {
      "name": "Intune",
-     "status": "healthy"
+     "status": "degraded"
     }
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -156,9 +163,14 @@
      "at": "2026-11-30T20:45:47Z",
      "from": "recovering",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-01T19:00:48Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-11-30T20:45:47Z"
+   "since": "2026-12-01T19:00:48Z"
   },
   {
    "overall": "healthy",
@@ -343,21 +355,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 27
+     "ms": 209
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 350
+     "ms": 932
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 27
+     "ms": 260
     }
    ],
    "id": "cme",
@@ -410,14 +422,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 40
+     "ms": 149
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 70
+     "ms": 450
     }
    ],
    "id": "bloomberg",
@@ -469,7 +481,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 91
+     "ms": 218
     }
    ],
    "id": "c9",
@@ -504,8 +516,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 234
+     "code": 200,
+     "ms": 1376
     }
    ],
    "id": "krm22",
@@ -534,38 +546,46 @@
  ],
  "summary": {
   "platformsTotal": 6,
-  "platformsOk": 6,
-  "issues": [],
+  "platformsOk": 5,
+  "issues": [
+   "Microsoft 365"
+  ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 119,
+  "avgMs": 513,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
+  "m365Ok": 7,
   "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-11-30T20:45:47Z",
-   "from": "recovering",
-   "to": "healthy",
+   "at": "2026-12-01T19:00:48Z",
+   "from": "healthy",
+   "to": "degraded",
    "platform": "Microsoft 365"
   },
-  "lastM365Incident": "2026-11-30T20:27:29Z",
+  "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-01T19:00:48Z",
+    "platform": "Microsoft 365",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-12-01T18:52:25Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "IT1575659 \u00b7 Microsoft Intune: Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune"
+   },
    {
     "at": "2026-11-30T20:45:47Z",
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: recovering \u2192 Operational"
-   },
-   {
-    "at": "2026-11-30T20:27:29Z",
-    "platform": "Microsoft 365",
-    "kind": "resolved",
-    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-11-30T19:45:52Z",
@@ -614,12 +634,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-11-26T03:00:48Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    },
    {
     "at": "2026-11-25T00:59:01Z",
