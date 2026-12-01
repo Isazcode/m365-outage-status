@@ -55,11 +55,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add status.json platforms.json archive 2>/dev/null || git add status.json platforms.json
           git commit -m "Auto status update $(TZ=America/New_York date '+%-I:%M %p ET')"
-          if ! git pull --rebase -X theirs origin main; then
-            # Another run updated the same files first; its data is just as fresh, so drop ours.
-            git rebase --abort || true
-            echo "Newer status already pushed by another run; skipping this commit."; exit 0
-          fi
-          git push
+          # The office job pushes to this repo at the same moment, so retry the push.
+          for i in 1 2 3 4 5; do
+            if ! git pull --rebase -X theirs origin main; then
+              git rebase --abort || true
+              echo "Newer status already pushed by another run; skipping this commit."; exit 0
+            fi
+            if git push; then exit 0; fi
+            echo "Push collided with another update; retrying ($i/5)"; sleep $((i * 4))
+          done
+          exit 1
     env:
       MS_CLIENT_ID: ${{ vars.MS_CLIENT_ID || 'b0702174-db7d-4817-b661-78dbfbd41f78' }}   # m365-status-bot app (not secret; sign-in uses the federated credential)
