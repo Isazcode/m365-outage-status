@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:45:45Z",
+ "generated": "2026-12-01T19:00:50Z",
  "overall": "degraded",
  "offices": [
   {
@@ -752,7 +752,7 @@
    "city": "Stamford, CT",
    "isp": "Optimum",
    "state": "degraded",
-   "reason": "Dropped out earlier today (15 min)",
+   "reason": "Dropped out earlier today (14 min)",
    "source": "automatic",
    "since": "2026-12-01T06:06:39Z",
    "days": [
@@ -1123,10 +1123,10 @@
    "name": "New York",
    "city": "New York, NY",
    "isp": "Essensys",
-   "state": "degraded",
-   "reason": "Packet loss",
+   "state": "healthy",
+   "reason": "Normal",
    "source": "automatic",
-   "since": "2026-12-01T18:45:45Z",
+   "since": "2026-12-01T19:00:50Z",
    "days": [
     {
      "d": "2026-09-03",
