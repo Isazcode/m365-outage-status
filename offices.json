@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T20:00:45Z",
- "overall": "degraded",
+ "generated": "2026-12-01T20:05:49Z",
+ "overall": "outage",
  "offices": [
   {
    "id": "miami",
@@ -1495,10 +1495,10 @@
    "name": "London",
    "city": "London, UK",
    "isp": "Backbone Connect",
-   "state": "healthy",
-   "reason": "Normal",
+   "state": "outage",
+   "reason": "Circuit dropped",
    "source": "automatic",
-   "since": "2026-12-01T06:06:39Z",
+   "since": "2026-12-01T20:05:49Z",
    "days": [
     {
      "d": "2026-09-03",
@@ -1858,7 +1858,7 @@
     },
     {
      "d": "2026-12-01",
-     "s": "healthy"
+     "s": "outage"
     }
    ]
   }
