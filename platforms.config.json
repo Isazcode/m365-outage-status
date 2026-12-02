@@ -68,10 +68,6 @@
         [
           "StatusGator: ICE Futures US",
           "https://statusgator.com/services/ice/ice-futures-us"
-        ],
-        [
-          "Downdetector search: ICE",
-          "https://downdetector.com/search/?q=intercontinental%20exchange"
         ]
       ]
     },
@@ -82,7 +78,7 @@
       "statusPage": "https://www.cmegroup.com/tools-information/cme-global-command-center-system-alerts.html",
       "statusLabel": "CME GCC System Alerts (official status page)",
       "support": "CME Global Command Center (24/6): US +1 800 438 8616",
-      "about": "CME posts outages and market halts on its GCC System Alerts page (linked below). CME blocks automated reading of that page, so this tab checks the CME Direct, CME Group Login and CME Group websites, plus any status you set by hand.",
+      "about": "CME posts outages and market halts on its GCC System Alerts page (linked below), usually a few minutes after a problem starts. CME blocks automated reading of that page and of CME Direct itself, so this tab can only tell whether CME's websites answer. If CME Direct isn't working for you and this tab is green, call the GCC and use \"Set a status by hand\" so everyone sees it.",
       "components": [],
       "checks": [
         {
@@ -122,12 +118,7 @@
           "https://x.com/search?q=%28%22CME%20Direct%22%20OR%20Globex%20OR%20%22CME%20Group%22%29%20%28down%20OR%20outage%20OR%20halted%20OR%20issues%29&f=live"
         ]
       ],
-      "trackers": [
-        [
-          "Downdetector search: CME Group",
-          "https://downdetector.com/search/?q=cme%20group"
-        ]
-      ]
+      "trackers": []
     },
     {
       "id": "bloomberg",
@@ -169,10 +160,6 @@
         [
           "StatusGator: Bloomberg Terminal outage map",
           "https://statusgator.com/services/bloomberg-terminal/map"
-        ],
-        [
-          "Downdetector search: Bloomberg",
-          "https://downdetector.com/search/?q=bloomberg"
         ]
       ]
     },
@@ -196,12 +183,7 @@
           "https://x.com/search?q=%28%22C9%20Trader%22%20OR%20%22Cloud9%20Trader%22%20OR%20%22Cloud9%20Technologies%22%29%20%28down%20OR%20outage%20OR%20issues%29&f=live"
         ]
       ],
-      "trackers": [
-        [
-          "Downdetector search: Cloud9 / Symphony",
-          "https://downdetector.com/search/?q=symphony"
-        ]
-      ]
+      "trackers": []
     },
     {
       "id": "krm22",
@@ -223,12 +205,7 @@
           "https://x.com/search?q=KRM22&f=live"
         ]
       ],
-      "trackers": [
-        [
-          "Downdetector search: KRM22",
-          "https://downdetector.com/search/?q=krm22"
-        ]
-      ]
+      "trackers": []
     }
   ]
 }

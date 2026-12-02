@@ -68,6 +68,13 @@
   .s-maintenance{background:var(--greybg);color:var(--c1)}
   header.site{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
   header.site h1{font-size:21px}
+  .bell{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 11px;cursor:pointer}
+  .bell[aria-pressed="true"]{border-color:var(--green);color:var(--green)}
+  .bell.sm{padding:5px 9px}
+  .toasts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;display:grid;gap:8px;width:min(560px,calc(100% - 24px))}
+  .toast{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:12px;padding:10px 12px;box-shadow:0 6px 24px rgba(0,0,0,.25);display:flex;gap:10px;align-items:flex-start}
+  .toast.t-outage{border-left-color:var(--red)} .toast.t-healthy{border-left-color:var(--green)}
+  .toast b{display:block} .toast .x{margin-left:auto;background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer;line-height:1}
   nav.tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;margin-bottom:6px;scrollbar-width:none}
   nav.tabs::-webkit-scrollbar{display:none}
   nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
@@ -138,7 +145,11 @@
 <div class="wrap">
   <header class="site">
     <div><h1>SCE Platform Status</h1><div class="muted" id="pfresh">Loading…</div></div>
-    <span class="live"><span class="dot off" id="liveDot"></span><span id="liveTxt">Connecting…</span></span>
+    <span style="display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <span class="live"><span class="dot off" id="liveDot"></span><span id="liveTxt">Connecting…</span></span>
+      <button class="bell" id="bellBtn" type="button" aria-pressed="false">🔕 Alerts off</button>
+      <button class="bell sm" id="bellTest" type="button" hidden>Test</button>
+    </span>
   </header>
   <nav class="tabs"><a href="#overview" data-id="overview"><span class="sdot"></span>Overview</a><a href="#offices" data-id="offices"><span class="sdot"></span>Offices</a><a href="#m365" data-id="m365"><span class="sdot"></span>Microsoft 365</a><a href="#ice" data-id="ice"><span class="sdot"></span>ICE</a><a href="#cme" data-id="cme"><span class="sdot"></span>CME Direct</a><a href="#bloomberg" data-id="bloomberg"><span class="sdot"></span>Bloomberg</a><a href="#c9" data-id="c9"><span class="sdot"></span>Cloud9 Trader</a><a href="#krm22" data-id="krm22"><span class="sdot"></span>KRM22</a></nav>
   <div id="warn" class="warn"></div>
@@ -525,6 +536,8 @@
       host.append(xc);
     }
     const lc = el("div","card links"); lc.append(el("h2",null,"Official sources & support"));
+    { const a = el("a",null,"Set a status by hand (opens GitHub, admins only)"); a.href = "https://github.com/Isazcode/m365-outage-status/edit/main/manual.json"; a.target = "_blank"; a.rel = "noopener"; lc.append(a);
+      lc.append(el("div","muted","Under \"" + p.id + "\", set status to \"outage\" or \"degraded\" and add a note, then Commit. The site updates in about a minute; set it back to null when it's fixed.")); }
     if(p.statusPage){ const a = el("a",null,p.statusLabel || "Official status page"); a.href=p.statusPage; a.target="_blank"; a.rel="noopener"; a.style.fontWeight="700"; lc.append(a); }
     (p.links||[]).forEach(([t,u]) => { const a = el("a",null,t); a.href=u; a.target="_blank"; a.rel="noopener"; lc.append(a); });
     if(p.support) lc.append(el("div","muted",p.support));
@@ -679,13 +692,91 @@
       if(!r.ok) throw new Error(r.status);
       O = await r.json();
     }catch(e){ /* leave O as it was; the tab shows the placeholder */ }
-    officesTab(); if(P) overview(); navDots();
+    officesTab(); if(P){ overview(); checkAlerts(); } navDots();
+  }
+
+  // ---------------------------------------------------------------- alerts (sound + notification)
+  const AK = "sce-alerts-on", SK = "sce-last-states";
+  let audio = null;
+  const alertsOn = () => { try{ return localStorage.getItem(AK) === "1"; }catch(e){ return false; } };
+  function ctx(){ if(!audio){ const A = window.AudioContext || window.webkitAudioContext; if(A) audio = new A(); } if(audio && audio.state === "suspended") audio.resume(); return audio; }
+  function tone(freq, start, dur, vol){
+    const a = ctx(); if(!a) return; const o = a.createOscillator(), g = a.createGain();
+    o.type = "sine"; o.frequency.value = freq; o.connect(g); g.connect(a.destination);
+    const t = a.currentTime + start; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur); o.start(t); o.stop(t + dur + 0.05);
+  }
+  function sound(kind){
+    if(kind === "outage"){ for(let r = 0; r < 3; r++){ tone(880, r * 0.9, 0.28, 0.5); tone(660, r * 0.9 + 0.32, 0.28, 0.5); } }
+    else if(kind === "degraded"){ tone(740, 0, 0.25, 0.4); tone(740, 0.35, 0.25, 0.4); }
+    else { tone(523, 0, 0.18, 0.3); tone(659, 0.18, 0.18, 0.3); tone(784, 0.36, 0.3, 0.3); }
+  }
+  function toast(kind, title, body){
+    let box = document.querySelector(".toasts"); if(!box){ box = el("div","toasts"); document.body.append(box); }
+    const t = el("div","toast t-" + kind), txt = el("div"); txt.append(el("b",null,title), el("span",null,body));
+    const x = el("button","x","×"); x.onclick = () => t.remove(); t.append(txt, x); box.append(t);
+    if(kind === "healthy") setTimeout(() => t.remove(), 20000);
+  }
+  async function notify(kind, title, body, tag){
+    if(!("Notification" in window) || Notification.permission !== "granted") return;
+    const opt = {body, tag, icon: "icons/icon-192.png", badge: "icons/icon-192.png", renotify: true, requireInteraction: kind === "outage", data: {url: location.origin + "/#" + (tag.startsWith("sce:o:") ? "offices" : tag.startsWith("sce:p:") ? tag.slice(6) : "overview")}};
+    try{ const reg = await navigator.serviceWorker.ready; await reg.showNotification(title, opt); }
+    catch(e){ try{ new Notification(title, opt); }catch(_){} }
+  }
+  function currentStates(){
+    const m = {};
+    (P && P.platforms || []).forEach(p => { m["p:" + p.id] = {name: p.name, state: p.overall, note: p.note || ""}; });
+    (O && O.offices || []).forEach(o => { m["o:" + o.id] = {name: o.name + " office internet", state: o.state, note: o.reason || ""}; });
+    return m;
+  }
+  function checkAlerts(){
+    const now = currentStates(); if(!Object.keys(now).length) return;
+    let prev = {}; try{ prev = JSON.parse(localStorage.getItem(SK) || "{}"); }catch(e){}
+    const events = [];
+    for(const k in now){
+      const was = prev[k] && prev[k].state, is = now[k].state;
+      if(!was || was === is) continue;
+      const r0 = RANK[was] || 0, r1 = RANK[is] || 0;
+      if(is === "unknown" || was === "unknown") continue;           // missing readings aren't news
+      if(r1 > r0) events.push({k, kind: is === "outage" ? "outage" : "degraded", title: now[k].name + ": " + (LBL[is] || is), body: now[k].note || ("Was " + (LBL[was] || was))});
+      else if(r1 === 0) events.push({k, kind: "healthy", title: now[k].name + " is back to normal", body: "Was " + (LBL[was] || was)});
+    }
+    try{ localStorage.setItem(SK, JSON.stringify(now)); }catch(e){}
+    if(!events.length) return;
+    events.forEach(e => toast(e.kind, e.title, e.body));
+    if(!alertsOn()) return;
+    const worst = events.some(e => e.kind === "outage") ? "outage" : events.some(e => e.kind === "degraded") ? "degraded" : "healthy";
+    sound(worst);
+    events.forEach(e => notify(e.kind, e.title, e.body, "sce:" + e.k));
+    if(navigator.vibrate && worst !== "healthy") navigator.vibrate([300, 150, 300]);
+  }
+  function bellUI(){
+    const on = alertsOn(), b = $("bellBtn"); if(!b) return;
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.textContent = on ? "🔔 Alerts on" : "🔕 Alerts off";
+    $("bellTest").hidden = !on;
+  }
+  if($("bellBtn")){
+    $("bellBtn").onclick = async () => {
+      if(alertsOn()){ try{ localStorage.setItem(AK, "0"); }catch(e){} bellUI(); return; }
+      ctx();                                   // unlock sound (browsers need a tap first)
+      if("Notification" in window && Notification.permission === "default"){ try{ await Notification.requestPermission(); }catch(e){} }
+      try{ localStorage.setItem(AK, "1"); }catch(e){}
+      bellUI(); sound("healthy");
+      if("Notification" in window && Notification.permission === "denied")
+        toast("degraded", "Pop-up notifications are blocked", "Sound and on-screen alerts will still work. To get pop-ups, allow notifications for this site in your browser or phone settings.");
+    };
+    $("bellTest").onclick = () => { ctx(); sound("outage"); toast("outage", "Test alert", "This is what an outage alert looks and sounds like."); notify("outage", "Test alert", "This is what an outage alert looks like.", "sce:test"); };
+    // Keep sound unlocked: any tap on the page re-enables audio after a reload.
+    document.addEventListener("pointerdown", () => { if(alertsOn()) ctx(); }, {once: true});
+    bellUI();
   }
 
   function render(){
     if(!P) return;
     overview(); P.platforms.forEach(platformTab); officesTab(); navDots();
     const f = $("pfresh"); if(f) f.textContent = "Checked " + fmt(P.lastChecked) + " · updates every 15 minutes";
+    if(O) checkAlerts();
   }
 
   async function load(){
