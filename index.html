@@ -696,7 +696,33 @@
   }
 
   // ---------------------------------------------------------------- alerts (sound + notification)
-  const AK = "sce-alerts-on", SK = "sce-last-states";
+  const AK = "sce-alerts-on", SK = "sce-last-states", PK = "sce-push";
+  const PUSH_API = "https://sce-status-timer.mguerrero1022.workers.dev";
+  const pushActive = () => { try{ return localStorage.getItem(PK) === "1"; }catch(e){ return false; } };
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  function b64uToBytes(s){ s = s.replace(/-/g, "+").replace(/_/g, "/"); while(s.length % 4) s += "="; const b = atob(s); return Uint8Array.from(b, c => c.charCodeAt(0)); }
+  async function pushOn(){
+    if(!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) return isIOS && !standalone ? "ios-install" : "unsupported";
+    if(Notification.permission !== "granted") return "denied";
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    if(!sub){
+      const k = await (await fetch(PUSH_API + "/vapid")).json();
+      sub = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: b64uToBytes(k.key)});
+    }
+    const r = await fetch(PUSH_API + "/subscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(sub)});
+    if(!r.ok) throw new Error("subscribe " + r.status);
+    try{ localStorage.setItem(PK, "1"); }catch(e){}
+    return "ok";
+  }
+  async function pushOff(){
+    try{
+      const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription();
+      if(sub){ await fetch(PUSH_API + "/unsubscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({endpoint: sub.endpoint})}); await sub.unsubscribe(); }
+    }catch(e){}
+    try{ localStorage.setItem(PK, "0"); }catch(e){}
+  }
   let audio = null;
   const alertsOn = () => { try{ return localStorage.getItem(AK) === "1"; }catch(e){ return false; } };
   function ctx(){ if(!audio){ const A = window.AudioContext || window.webkitAudioContext; if(A) audio = new A(); } if(audio && audio.state === "suspended") audio.resume(); return audio; }
@@ -719,6 +745,7 @@
   }
   async function notify(kind, title, body, tag){
     if(!("Notification" in window) || Notification.permission !== "granted") return;
+    if(pushActive() && tag !== "sce:test") return;      // the push service sends this one
     const opt = {body, tag, icon: "icons/icon-192.png", badge: "icons/icon-192.png", renotify: true, requireInteraction: kind === "outage", data: {url: location.origin + "/#" + (tag.startsWith("sce:o:") ? "offices" : tag.startsWith("sce:p:") ? tag.slice(6) : "overview")}};
     try{ const reg = await navigator.serviceWorker.ready; await reg.showNotification(title, opt); }
     catch(e){ try{ new Notification(title, opt); }catch(_){} }
@@ -758,15 +785,35 @@
   }
   if($("bellBtn")){
     $("bellBtn").onclick = async () => {
-      if(alertsOn()){ try{ localStorage.setItem(AK, "0"); }catch(e){} bellUI(); return; }
+      if(alertsOn()){ try{ localStorage.setItem(AK, "0"); }catch(e){} pushOff(); bellUI(); return; }
       ctx();                                   // unlock sound (browsers need a tap first)
       if("Notification" in window && Notification.permission === "default"){ try{ await Notification.requestPermission(); }catch(e){} }
       try{ localStorage.setItem(AK, "1"); }catch(e){}
       bellUI(); sound("healthy");
       if("Notification" in window && Notification.permission === "denied")
         toast("degraded", "Pop-up notifications are blocked", "Sound and on-screen alerts will still work. To get pop-ups, allow notifications for this site in your browser or phone settings.");
+      let res = "error";
+      try{ res = await pushOn(); }catch(e){ res = "error"; }
+      if(res === "ok") toast("healthy", "Alerts are on", "You'll get notifications even when the app is closed.");
+      else if(res === "ios-install") toast("degraded", "Add to Home Screen for closed-app alerts", "On iPhone: tap Share, then Add to Home Screen, open SCE Status from there and turn alerts on again. Alerts still work while this page is open.");
+      else if(res === "unsupported") toast("degraded", "This browser can't receive alerts when closed", "Alerts still work while this page is open.");
+      else if(res === "error") toast("degraded", "Couldn't register for closed-app alerts", "Alerts still work while this page is open. Try turning alerts off and on again.");
     };
-    $("bellTest").onclick = () => { ctx(); sound("outage"); toast("outage", "Test alert", "This is what an outage alert looks and sounds like."); notify("outage", "Test alert", "This is what an outage alert looks like.", "sce:test"); };
+    $("bellTest").onclick = async () => {
+      ctx(); sound("outage");
+      if(pushActive()){
+        try{
+          const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription();
+          const r = await fetch(PUSH_API + "/test", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({endpoint: sub && sub.endpoint})});
+          if(r.ok){ toast("outage", "Test alert sent", "A notification should arrive in a few seconds — try closing the app first next time."); return; }
+          if(r.status === 404) await pushOn();
+        }catch(e){}
+      }
+      toast("outage", "Test alert", "This is what an outage alert looks and sounds like.");
+      notify("outage", "Test alert", "This is what an outage alert looks like.", "sce:test");
+    };
+    // Re-register quietly on each visit, so the subscription stays current.
+    if(alertsOn() && pushActive()) pushOn().catch(() => {});
     // Keep sound unlocked: any tap on the page re-enables audio after a reload.
     document.addEventListener("pointerdown", () => { if(alertsOn()) ctx(); }, {once: true});
     bellUI();
