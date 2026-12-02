@@ -476,6 +476,10 @@
     if(p.manual){ const m = el("div","muted"); m.style.marginTop="6px"; m.textContent = "Status set manually" + (p.manual.until ? " until " + fmt(p.manual.until) : "") + " · automatic reading: " + (LBL[p.autoOverall]||p.autoOverall); head.append(m); }
     const meta = el("div","muted"); meta.style.marginTop="6px"; meta.textContent = "In this state since " + fmt(p.since); head.append(meta);
     if(p.about){ const a = el("div","muted",p.about); a.style.marginTop="6px"; head.append(a); }
+    { const b = el("a","bell","✏️ Change status by hand"); b.href = "https://github.com/Isazcode/m365-outage-status/edit/main/manual.json";
+      b.target = "_blank"; b.rel = "noopener"; b.style.cssText = "display:inline-block;margin-top:10px;text-decoration:none";
+      head.append(b);
+      head.append(el("div","muted","Admins: opens GitHub. Under \"" + p.id + "\" set \"status\" to \"outage\" or \"degraded\", add a \"note\", then Commit changes. Updates in about a minute and alerts everyone. Set it back to null when fixed.")); }
     host.append(head);
 
     if((p.components||[]).length){
@@ -536,8 +540,6 @@
       host.append(xc);
     }
     const lc = el("div","card links"); lc.append(el("h2",null,"Official sources & support"));
-    { const a = el("a",null,"Set a status by hand (opens GitHub, admins only)"); a.href = "https://github.com/Isazcode/m365-outage-status/edit/main/manual.json"; a.target = "_blank"; a.rel = "noopener"; lc.append(a);
-      lc.append(el("div","muted","Under \"" + p.id + "\", set status to \"outage\" or \"degraded\" and add a note, then Commit. The site updates in about a minute; set it back to null when it's fixed.")); }
     if(p.statusPage){ const a = el("a",null,p.statusLabel || "Official status page"); a.href=p.statusPage; a.target="_blank"; a.rel="noopener"; a.style.fontWeight="700"; lc.append(a); }
     (p.links||[]).forEach(([t,u]) => { const a = el("a",null,t); a.href=u; a.target="_blank"; a.rel="noopener"; lc.append(a); });
     if(p.support) lc.append(el("div","muted",p.support));
