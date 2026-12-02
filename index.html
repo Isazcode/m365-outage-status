@@ -2,8 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SCE Platform Status</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1114">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SCE Status">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
   :root{
     --bg:#f6f7f9;--card:#fff;--ink:#14171c;--muted:#5d6672;--line:#e3e6ea;
@@ -123,6 +131,7 @@
   .k-incident,.k-change{background:var(--amberbg);color:var(--amber)} .k-maintenance{background:var(--greybg);color:var(--c1)} .k-resolved{background:var(--greenbg);color:var(--green)}
   .links .grp{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:10px}
   .links .grp:first-child{margin-top:0}
+  @media (display-mode: standalone){ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)} }
 </style>
 </head>
 <body>
@@ -688,6 +697,9 @@
       const f = $("pfresh"); if(f && !P) f.textContent = "Platform data not available yet.";
     }
   }
+  if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  // Refresh right away when the app comes back to the foreground.
+  document.addEventListener("visibilitychange", () => { if(!document.hidden){ load(); loadOffices(); } });
   show(); load(); loadOffices();
   setInterval(load, 60000); setInterval(loadOffices, 60000);
 })();
