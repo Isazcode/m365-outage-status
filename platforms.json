@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-02T14:15:49Z",
- "nextCheck": "2026-12-02T14:32:49Z",
+ "lastChecked": "2026-12-02T14:18:21Z",
+ "nextCheck": "2026-12-02T14:35:21Z",
  "overall": "healthy",
  "platforms": [
   {
@@ -302,10 +302,6 @@
     [
      "StatusGator: ICE Futures US",
      "https://statusgator.com/services/ice/ice-futures-us"
-    ],
-    [
-     "Downdetector search: ICE",
-     "https://downdetector.com/search/?q=intercontinental%20exchange"
     ]
    ],
    "autoOverall": "healthy",
@@ -363,28 +359,28 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 150
+     "ms": 301
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 767
+     "ms": 793
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 136
+     "ms": 146
     }
    ],
    "id": "cme",
    "name": "CME Direct",
    "statusPage": "https://www.cmegroup.com/tools-information/cme-global-command-center-system-alerts.html",
    "support": "CME Global Command Center (24/6): US +1 800 438 8616",
-   "about": "CME posts outages and market halts on its GCC System Alerts page (linked below). CME blocks automated reading of that page, so this tab checks the CME Direct, CME Group Login and CME Group websites, plus any status you set by hand.",
+   "about": "CME posts outages and market halts on its GCC System Alerts page (linked below), usually a few minutes after a problem starts. CME blocks automated reading of that page and of CME Direct itself, so this tab can only tell whether CME's websites answer. If CME Direct isn't working for you and this tab is green, call the GCC and use \"Set a status by hand\" so everyone sees it.",
    "xLinks": [
     [
      "@CMEGroup (official)",
@@ -410,12 +406,7 @@
      "https://www.cmegroup.com/tools-information/webhelp/cme-direct/cme-direct-trader-broker/Content/GettingStarted.html"
     ]
    ],
-   "trackers": [
-    [
-     "Downdetector search: CME Group",
-     "https://downdetector.com/search/?q=cme%20group"
-    ]
-   ],
+   "trackers": [],
    "autoOverall": "healthy",
    "history": [],
    "since": "2026-11-25T22:40:12Z"
@@ -430,14 +421,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 114
+     "ms": 143
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 533
+     "ms": 307
     }
    ],
    "id": "bloomberg",
@@ -469,10 +460,6 @@
     [
      "StatusGator: Bloomberg Terminal outage map",
      "https://statusgator.com/services/bloomberg-terminal/map"
-    ],
-    [
-     "Downdetector search: Bloomberg",
-     "https://downdetector.com/search/?q=bloomberg"
     ]
    ],
    "autoOverall": "healthy",
@@ -489,7 +476,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 293
+     "ms": 228
     }
    ],
    "id": "c9",
@@ -505,12 +492,7 @@
    ],
    "statusLabel": null,
    "links": [],
-   "trackers": [
-    [
-     "Downdetector search: Cloud9 / Symphony",
-     "https://downdetector.com/search/?q=symphony"
-    ]
-   ],
+   "trackers": [],
    "autoOverall": "healthy",
    "history": [],
    "since": "2026-11-25T14:51:08Z"
@@ -525,7 +507,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1830
+     "ms": 1251
     }
    ],
    "id": "krm22",
@@ -541,12 +523,7 @@
    ],
    "statusLabel": null,
    "links": [],
-   "trackers": [
-    [
-     "Downdetector search: KRM22",
-     "https://downdetector.com/search/?q=krm22"
-    ]
-   ],
+   "trackers": [],
    "autoOverall": "healthy",
    "history": [],
    "since": "2026-11-25T14:51:08Z"
@@ -558,7 +535,7 @@
   "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 546,
+  "avgMs": 452,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
