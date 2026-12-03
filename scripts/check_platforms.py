@@ -162,6 +162,53 @@ def build_ice(p):
             "components": comps, "maintenance": maint}
 
 
+# ---------------------------------------------------------------- RingCentral (public status feed)
+RC_FEED = "https://status.ringcentral.com/status.json"
+RC_LEVEL = {"good": "healthy", "information": "healthy", "info": "healthy",
+            "maintenance": "maintenance", "warning": "degraded", "minor impact": "degraded"}
+
+
+def build_ringcentral(p):
+    """RingCentral's status page feed: one row per service and region, level Good/Information/Warning/…"""
+    try:
+        feed = fetch_json(RC_FEED)
+    except Exception as e:
+        return {"overall": "unknown", "note": f"Couldn't read the RingCentral status feed ({type(e).__name__}).",
+                "source": "RingCentral status page (unreachable)", "components": [], "maintenance": []}
+    rows = {}
+    for r in feed if isinstance(feed, list) else []:
+        rows[(r.get("service"), r.get("region"))] = r
+    regions = p.get("regions", ["Americas", "EMEA"])
+    comps = []
+    for c in p.get("components", []):
+        items, notes = [], []
+        for svc in c.get("services", []):
+            for reg in regions:
+                r = rows.get((svc, reg))
+                if not r:
+                    items.append({"name": f"{svc} ({reg})", "label": "Not listed", "status": "unknown"})
+                    continue
+                lvl = (r.get("level") or "Good").strip()
+                # Anything RingCentral rates worse than Warning (e.g. Critical / Major) counts as an outage.
+                st = RC_LEVEL.get(lvl.lower(), "outage")
+                items.append({"name": f"{svc} ({reg})", "label": lvl, "status": st})
+                for a in r.get("alerts") or []:
+                    upd = (a.get("statusUpdates") or [{}])[0]
+                    txt = clean(a.get("description") or "")
+                    if txt and st != "healthy":
+                        notes.append(f"{svc}, {reg}: {txt[:220]}"
+                                     + (f" Latest update {upd.get('date','')[:16].replace('T',' ')} UTC: "
+                                        f"{clean(upd.get('message',''))[:220]}" if upd.get("message") else ""))
+        comps.append({"name": c["name"], "note": " ".join(dict.fromkeys(notes)) or c.get("note", ""),
+                      "status": worst([i["status"] for i in items]), "items": items})
+    overall = worst([c["status"] for c in comps], "healthy")
+    bad = [c["name"] for c in comps if c["status"] in ("degraded", "outage")]
+    note = ("RingCentral reports issues affecting: " + ", ".join(bad) + ".") if bad else \
+        "All tracked RingCentral services normal per RingCentral's status page."
+    return {"overall": overall, "note": note, "source": "RingCentral status page (automatic)",
+            "components": comps, "maintenance": []}
+
+
 # ---------------------------------------------------------------- website checks
 def build_checks(p):
     checks = []
@@ -301,7 +348,8 @@ def main():
     out_platforms.append(m)
 
     for p in cfg["platforms"]:
-        res = build_ice(p) if p.get("type") == "ice" else build_checks(p)
+        res = (build_ice(p) if p.get("type") == "ice" else
+               build_ringcentral(p) if p.get("type") == "ringcentral" else build_checks(p))
         res.update({"id": p["id"], "name": p["name"], "statusPage": p.get("statusPage"),
                     "support": p.get("support"), "about": p.get("about"), "xLinks": p.get("xLinks", []),
                     "statusLabel": p.get("statusLabel"), "links": p.get("links", []),

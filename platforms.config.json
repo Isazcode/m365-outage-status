@@ -121,6 +121,77 @@
       "trackers": []
     },
     {
+      "id": "ringcentral",
+      "name": "RingCentral",
+      "type": "ringcentral",
+      "statusPage": "https://status.ringcentral.com/",
+      "statusLabel": "RingCentral Service Status (official status page)",
+      "support": "RingCentral support: support.ringcentral.com (chat / case), or call support from the RingCentral app: Help \u2192 Contact support.",
+      "about": "Read automatically from RingCentral's official status page. Tracks the services SCE uses in the Americas (Miami, Houston, Stamford, New York) and EMEA (London).",
+      "regions": [
+        "Americas",
+        "EMEA"
+      ],
+      "components": [
+        {
+          "name": "Calls",
+          "services": [
+            "Calling - Inbound",
+            "Calling - Outbound",
+            "Calling - Call Queue"
+          ]
+        },
+        {
+          "name": "Phones & app",
+          "note": "Desk phones, the RingCentral app (softphone), team messaging and video.",
+          "services": [
+            "Phones - Deskphone",
+            "Phones - Softphone",
+            "Messaging",
+            "RingCentral Video"
+          ]
+        },
+        {
+          "name": "SMS & fax",
+          "services": [
+            "SMS - Inbound",
+            "SMS - Outbound",
+            "Fax - Inbound",
+            "Fax - Outbound"
+          ]
+        },
+        {
+          "name": "Admin portal",
+          "services": [
+            "Service Portal"
+          ]
+        }
+      ],
+      "checks": [],
+      "links": [
+        [
+          "RingCentral support",
+          "https://support.ringcentral.com/"
+        ]
+      ],
+      "trackers": [
+        [
+          "StatusGator: RingCentral",
+          "https://statusgator.com/services/ringcentral"
+        ]
+      ],
+      "xLinks": [
+        [
+          "@RingCentral (official)",
+          "https://x.com/search?q=from%3ARingCentral&f=live"
+        ],
+        [
+          "Live posts: RingCentral down",
+          "https://x.com/search?q=RingCentral%20%28down%20OR%20outage%20OR%20%22not%20working%22%29&f=live"
+        ]
+      ]
+    },
+    {
       "id": "bloomberg",
       "name": "Bloomberg Terminal",
       "type": "checks",

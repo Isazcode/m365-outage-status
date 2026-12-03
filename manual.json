@@ -5,5 +5,6 @@
   "krm22": {"status": null, "note": "", "until": null},
   "ice": {"status": null, "note": "", "until": null},
   "m365": {"status": null, "note": "", "until": null},
-  "cme": {"status": null, "note": "", "until": null}
+  "cme": {"status": null, "note": "", "until": null},
+  "ringcentral": {"status": null, "note": "", "until": null}
 }
