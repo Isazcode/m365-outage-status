@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-03T17:45:56Z",
- "nextCheck": "2026-12-03T18:02:56Z",
+ "lastChecked": "2026-12-03T18:00:56Z",
+ "nextCheck": "2026-12-03T18:17:56Z",
  "overall": "healthy",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 8,
    "posts": [
     {
+     "id": "TM1567135",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners",
+     "at": "2026-12-03T17:40:18Z"
+    },
+    {
      "id": "IT1549049",
      "kind": "advisory",
      "service": "Microsoft Intune",
@@ -62,13 +69,6 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
      "at": "2026-12-01T23:12:58Z"
-    },
-    {
-     "id": "TM1567135",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners",
-     "at": "2026-11-24T20:49:20Z"
     },
     {
      "id": "MO1535688",
@@ -366,21 +366,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 87
+     "ms": 172
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 648
+     "ms": 656
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 152
+     "ms": 133
     }
    ],
    "id": "cme",
@@ -428,14 +428,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 93
+     "ms": 147
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 185
+     "ms": 489
     }
    ],
    "id": "bloomberg",
@@ -483,7 +483,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 212
+     "ms": 194
     }
    ],
    "id": "c9",
@@ -514,7 +514,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1088
+     "ms": 1310
     }
    ],
    "id": "krm22",
@@ -542,7 +542,7 @@
   "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 352,
+  "avgMs": 443,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -559,6 +559,12 @@
   },
   "lastM365Incident": "2026-12-02T06:45:43Z",
   "feed": [
+   {
+    "at": "2026-12-03T17:40:18Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1567135 \u00b7 Microsoft Teams: Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners"
+   },
    {
     "at": "2026-12-03T00:00:47Z",
     "platform": "Microsoft 365",
@@ -642,12 +648,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-11-24T20:49:20Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1567135 \u00b7 Microsoft Teams: Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners"
    }
   ]
  }
