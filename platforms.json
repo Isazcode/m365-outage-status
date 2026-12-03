@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-03T18:46:00Z",
- "nextCheck": "2026-12-03T19:03:00Z",
- "overall": "healthy",
+ "lastChecked": "2026-12-03T18:55:15Z",
+ "nextCheck": "2026-12-03T19:12:15Z",
+ "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
@@ -366,21 +366,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 48
+     "ms": 110
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 450
+     "ms": 507
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 45
+     "ms": 74
     }
    ],
    "id": "cme",
@@ -419,6 +419,193 @@
    "since": "2026-11-25T22:40:12Z"
   },
   {
+   "overall": "degraded",
+   "note": "RingCentral reports issues affecting: SMS & fax.",
+   "source": "RingCentral status page (automatic)",
+   "components": [
+    {
+     "name": "Calls",
+     "note": "",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "Calling - Inbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Calling - Inbound (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Calling - Outbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Calling - Outbound (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Calling - Call Queue (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Calling - Call Queue (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "Phones & app",
+     "note": "Desk phones, the RingCentral app (softphone), team messaging and video.",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "Phones - Deskphone (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Phones - Deskphone (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Phones - Softphone (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Phones - Softphone (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Messaging (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Messaging (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "RingCentral Video (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "RingCentral Video (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "SMS & fax",
+     "note": "SMS - Inbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 16:40 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 16:40 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "status": "degraded",
+     "items": [
+      {
+       "name": "SMS - Inbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "SMS - Inbound (EMEA)",
+       "label": "Warning",
+       "status": "degraded"
+      },
+      {
+       "name": "SMS - Outbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "SMS - Outbound (EMEA)",
+       "label": "Warning",
+       "status": "degraded"
+      },
+      {
+       "name": "Fax - Inbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Fax - Inbound (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Fax - Outbound (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Fax - Outbound (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "Admin portal",
+     "note": "",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "Service Portal (Americas)",
+       "label": "Good",
+       "status": "healthy"
+      },
+      {
+       "name": "Service Portal (EMEA)",
+       "label": "Good",
+       "status": "healthy"
+      }
+     ]
+    }
+   ],
+   "maintenance": [],
+   "id": "ringcentral",
+   "name": "RingCentral",
+   "statusPage": "https://status.ringcentral.com/",
+   "support": "RingCentral support: support.ringcentral.com (chat / case), or call support from the RingCentral app: Help \u2192 Contact support.",
+   "about": "Read automatically from RingCentral's official status page. Tracks the services SCE uses in the Americas (Miami, Houston, Stamford, New York) and EMEA (London).",
+   "xLinks": [
+    [
+     "@RingCentral (official)",
+     "https://x.com/search?q=from%3ARingCentral&f=live"
+    ],
+    [
+     "Live posts: RingCentral down",
+     "https://x.com/search?q=RingCentral%20%28down%20OR%20outage%20OR%20%22not%20working%22%29&f=live"
+    ]
+   ],
+   "statusLabel": "RingCentral Service Status (official status page)",
+   "links": [
+    [
+     "RingCentral support",
+     "https://support.ringcentral.com/"
+    ]
+   ],
+   "trackers": [
+    [
+     "StatusGator: RingCentral",
+     "https://statusgator.com/services/ringcentral"
+    ]
+   ],
+   "autoOverall": "degraded",
+   "history": [],
+   "since": "2026-12-03T18:55:15Z"
+  },
+  {
    "overall": "healthy",
    "note": "Websites responding. No official status feed, so app-level problems may not show here.",
    "source": "Website checks (automatic)",
@@ -428,14 +615,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 114
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 71
+     "ms": 369
     }
    ],
    "id": "bloomberg",
@@ -483,7 +670,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 96
+     "ms": 149
     }
    ],
    "id": "c9",
@@ -513,8 +700,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 244
+     "code": 200,
+     "ms": 1260
     }
    ],
    "id": "krm22",
@@ -537,12 +724,14 @@
   }
  ],
  "summary": {
-  "platformsTotal": 6,
+  "platformsTotal": 7,
   "platformsOk": 6,
-  "issues": [],
+  "issues": [
+   "RingCentral"
+  ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 157,
+  "avgMs": 369,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
