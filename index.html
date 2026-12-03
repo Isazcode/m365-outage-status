@@ -75,7 +75,17 @@
   .toast{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:12px;padding:10px 12px;box-shadow:0 6px 24px rgba(0,0,0,.25);display:flex;gap:10px;align-items:flex-start}
   .toast.t-outage{border-left-color:var(--red)} .toast.t-healthy{border-left-color:var(--green)}
   .toast b{display:block} .toast .x{margin-left:auto;background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer;line-height:1}
-  nav.tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;margin-bottom:6px;scrollbar-width:none}
+  .tabwrap{position:relative;margin-bottom:6px}
+  nav.tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x proximity}
+  nav.tabs a{scroll-snap-align:start}
+  .tabwrap::before,.tabwrap::after{content:"";position:absolute;top:0;bottom:10px;width:44px;pointer-events:none;opacity:0;transition:opacity .15s;z-index:1}
+  .tabwrap::before{left:0;background:linear-gradient(to right,var(--bg),transparent)}
+  .tabwrap::after{right:0;background:linear-gradient(to left,var(--bg),transparent)}
+  .tabwrap.l::before,.tabwrap.r::after{opacity:1}
+  .tabarrow{position:absolute;top:2px;z-index:2;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;display:none;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .tabarrow.prev{left:0} .tabarrow.next{right:0}
+  .tabwrap.l .tabarrow.prev,.tabwrap.r .tabarrow.next{display:block}
+  @media (min-width:1000px){ nav.tabs{flex-wrap:wrap;overflow:visible} .tabwrap::before,.tabwrap::after,.tabarrow{display:none!important} }
   nav.tabs::-webkit-scrollbar{display:none}
   nav.tabs a{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
   nav.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -151,7 +161,11 @@
       <button class="bell sm" id="bellTest" type="button" hidden>Test</button>
     </span>
   </header>
+  <div class="tabwrap" id="tabwrap">
+    <button class="tabarrow prev" type="button" aria-label="Scroll tabs left">‹</button>
   <nav class="tabs"><a href="#overview" data-id="overview"><span class="sdot"></span>Overview</a><a href="#offices" data-id="offices"><span class="sdot"></span>Offices</a><a href="#m365" data-id="m365"><span class="sdot"></span>Microsoft 365</a><a href="#ice" data-id="ice"><span class="sdot"></span>ICE</a><a href="#cme" data-id="cme"><span class="sdot"></span>CME Direct</a><a href="#ringcentral" data-id="ringcentral"><span class="sdot"></span>RingCentral</a><a href="#bloomberg" data-id="bloomberg"><span class="sdot"></span>Bloomberg</a><a href="#c9" data-id="c9"><span class="sdot"></span>Cloud9 Trader</a><a href="#krm22" data-id="krm22"><span class="sdot"></span>KRM22</a></nav>
+    <button class="tabarrow next" type="button" aria-label="Scroll tabs right">›</button>
+  </div>
   <div id="warn" class="warn"></div>
 
   <section class="tab" id="tab-overview">
@@ -369,6 +383,18 @@
     if(id === "m365") window.dispatchEvent(new Event("resize"));
   }
   window.addEventListener("hashchange", show);
+
+  // Tab bar: arrows + faded edges when some tabs are off-screen; keep the open tab visible.
+  (function(){
+    const wrap = $("tabwrap"), nav = wrap && wrap.querySelector("nav.tabs"); if(!nav) return;
+    const upd = () => { const max = nav.scrollWidth - nav.clientWidth;
+      wrap.classList.toggle("l", nav.scrollLeft > 4); wrap.classList.toggle("r", nav.scrollLeft < max - 4); };
+    wrap.querySelector(".prev").onclick = () => nav.scrollBy({left: -nav.clientWidth * 0.7});
+    wrap.querySelector(".next").onclick = () => nav.scrollBy({left: nav.clientWidth * 0.7});
+    nav.addEventListener("scroll", upd, {passive: true}); window.addEventListener("resize", upd);
+    const reveal = () => { const a = nav.querySelector("a.on"); if(a) a.scrollIntoView({block: "nearest", inline: "center"}); setTimeout(upd, 350); };
+    window.addEventListener("hashchange", reveal); setTimeout(reveal, 50); upd();
+  })();
 
   function navDots(){
     const byId = {}; (P && P.platforms || []).forEach(p => byId[p.id] = p);
