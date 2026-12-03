@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-03T23:30:56Z",
- "nextCheck": "2026-12-03T23:47:56Z",
+ "lastChecked": "2026-12-03T23:46:00Z",
+ "nextCheck": "2026-12-04T00:03:00Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -366,21 +366,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 152
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 690
+     "ms": 778
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 197
+     "ms": 187
     }
    ],
    "id": "cme",
@@ -509,13 +509,13 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 20:13 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a significant change in status occ SMS - Outbound, Americas: A portion of customers may be intermittently experiencing SMS delivery delays and failures due to an underlying carrier issue. Latest update 2026-12-03 20:00 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 20:13 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a significant change in status occ",
+     "note": "SMS - Inbound, Americas: A portion of customers may be intermittently experiencing SMS delivery delays and failures due to an underlying carrier issue. Latest update 2026-12-03 23:38 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant  SMS - Inbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 23:36 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant  SMS - Outbound, Americas: A portion of customers may be intermittently experiencing SMS delivery delays and failures due to an underlying carrier issue. Latest update 2026-12-03 23:38 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant  SMS - Outbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 23:36 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant ",
      "status": "degraded",
      "items": [
       {
        "name": "SMS - Inbound (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "SMS - Inbound (EMEA)",
@@ -615,14 +615,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 58
+     "ms": 176
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 164
+     "ms": 497
     }
    ],
    "id": "bloomberg",
@@ -670,7 +670,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 139
+     "ms": 222
     }
    ],
    "id": "c9",
@@ -701,7 +701,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 850
+     "ms": 1323
     }
    ],
    "id": "krm22",
@@ -731,7 +731,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 311,
+  "avgMs": 476,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
