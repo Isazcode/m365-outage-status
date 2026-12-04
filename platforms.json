@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T06:30:55Z",
- "nextCheck": "2026-12-04T06:47:55Z",
+ "lastChecked": "2026-12-04T06:45:55Z",
+ "nextCheck": "2026-12-04T07:02:55Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 188
+     "ms": 177
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 777
+     "ms": 926
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 178
+     "ms": 132
     }
    ],
    "id": "cme",
@@ -434,8 +434,8 @@
    "since": "2026-11-25T22:40:12Z"
   },
   {
-   "overall": "degraded",
-   "note": "RingCentral reports issues affecting: SMS & fax.",
+   "overall": "healthy",
+   "note": "All tracked RingCentral services normal per RingCentral's status page.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
@@ -524,8 +524,8 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 23:36 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant  SMS - Outbound, EMEA: A portion of customers in the United Kingdom may be experiencing delayed SMS messages when sending to a specific mobile carrier due to an underlying carrier issue. Latest update 2026-12-03 23:36 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 4th or when a significant ",
-     "status": "degraded",
+     "note": "",
+     "status": "healthy",
      "items": [
       {
        "name": "SMS - Inbound (Americas)",
@@ -534,8 +534,8 @@
       },
       {
        "name": "SMS - Inbound (EMEA)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "SMS - Outbound (Americas)",
@@ -544,8 +544,8 @@
       },
       {
        "name": "SMS - Outbound (EMEA)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Fax - Inbound (Americas)",
@@ -616,9 +616,15 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "degraded",
-   "history": [],
-   "since": "2026-12-03T18:55:15Z"
+   "autoOverall": "healthy",
+   "history": [
+    {
+     "at": "2026-12-04T06:45:55Z",
+     "from": "degraded",
+     "to": "healthy"
+    }
+   ],
+   "since": "2026-12-04T06:45:55Z"
   },
   {
    "overall": "healthy",
@@ -630,14 +636,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 127
+     "ms": 103
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 260
+     "ms": 337
     }
    ],
    "id": "bloomberg",
@@ -685,7 +691,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 192
+     "ms": 167
     }
    ],
    "id": "c9",
@@ -716,7 +722,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1373
+     "ms": 1219
     }
    ],
    "id": "krm22",
@@ -740,14 +746,13 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
-   "RingCentral"
+   "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 442,
+  "avgMs": 437,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -757,13 +762,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-04T06:30:55Z",
-   "from": "healthy",
-   "to": "degraded",
-   "platform": "Microsoft 365"
+   "at": "2026-12-04T06:45:55Z",
+   "from": "degraded",
+   "to": "healthy",
+   "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-04T06:45:55Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
    {
     "at": "2026-12-04T06:30:55Z",
     "platform": "Microsoft 365",
@@ -847,12 +858,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 recovering"
-   },
-   {
-    "at": "2026-11-30T16:15:45Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Degraded"
    }
   ]
  }
