@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T11:00:56Z",
- "nextCheck": "2026-12-04T11:17:56Z",
+ "lastChecked": "2026-12-04T11:16:02Z",
+ "nextCheck": "2026-12-04T11:33:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 141
+     "ms": 78
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 800
+     "ms": 654
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 147
+     "ms": 53
     }
    ],
    "id": "cme",
@@ -524,7 +524,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, Americas: A portion of RingCentral Customers may be unable to see SMS notifications in RingCentral Applications Latest update 2026-12-04 07:11 UTC: RingCentral Operations teams are deploying an emergency change to address this issue. If you are experiencing this issue, please reach out to Customer Care. SMS - Outbound, Americas: A portion of RingCentral Customers may be unable to see SMS notifications in RingCentral Applications Latest update 2026-12-04 07:11 UTC: RingCentral Operations teams are deploying an emergency change to address this issue. If you are experiencing this issue, please reach out to Customer Care.",
+     "note": "SMS - Inbound, Americas: A portion of RingCentral Customers may be unable to see SMS notifications in RingCentral Applications Latest update 2026-12-04 11:07 UTC: RingCentral Operations teams continue to work towards remediation to address this issue. If you are experiencing this issue, please reach out to Customer Care. SMS - Outbound, Americas: A portion of RingCentral Customers may be unable to see SMS notifications in RingCentral Applications Latest update 2026-12-04 11:07 UTC: RingCentral Operations teams continue to work towards remediation to address this issue. If you are experiencing this issue, please reach out to Customer Care.",
      "status": "degraded",
      "items": [
       {
@@ -641,14 +641,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 196
+     "ms": 96
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 256
+     "ms": 404
     }
    ],
    "id": "bloomberg",
@@ -696,7 +696,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 207
+     "ms": 198
     }
    ],
    "id": "c9",
@@ -726,8 +726,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 398
+     "code": 200,
+     "ms": 1947
     }
    ],
    "id": "krm22",
@@ -758,7 +758,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 306,
+  "avgMs": 490,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
