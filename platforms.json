@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T15:15:55Z",
- "nextCheck": "2026-12-04T15:32:55Z",
+ "lastChecked": "2026-12-04T15:30:56Z",
+ "nextCheck": "2026-12-04T15:47:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,15 +40,8 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 9,
+   "advisories": 8,
    "posts": [
-    {
-     "id": "CW1579105",
-     "kind": "advisory",
-     "service": "Microsoft 365 Copilot Chat",
-     "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork ",
-     "at": "2026-12-04T13:20:22Z"
-    },
     {
      "id": "TM1578723",
      "kind": "incident",
@@ -97,6 +90,13 @@
      "service": "Microsoft 365 suite",
      "title": "Admins can't identify who deleted a Viva Engage community or its Microsoft 365 Group in Microsoft Entra ID audit logs",
      "at": "2026-10-31T00:04:58Z"
+    },
+    {
+     "id": "MO1507859",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps",
+     "at": "2026-10-14T20:22:48Z"
     }
    ],
    "services": [
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 132
+     "ms": 89
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 852
+     "ms": 530
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 124
+     "ms": 120
     }
    ],
    "id": "cme",
@@ -641,14 +641,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 240
+     "ms": 111
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 410
+     "ms": 385
     }
    ],
    "id": "bloomberg",
@@ -696,7 +696,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 246
+     "ms": 145
     }
    ],
    "id": "c9",
@@ -727,7 +727,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1300
+     "ms": 1309
     }
    ],
    "id": "krm22",
@@ -758,12 +758,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 472,
+  "avgMs": 384,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 9,
+  "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -775,12 +775,6 @@
   },
   "lastM365Incident": null,
   "feed": [
-   {
-    "at": "2026-12-04T13:20:22Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "CW1579105 \u00b7 Microsoft 365 Copilot Chat: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork "
-   },
    {
     "at": "2026-12-04T07:15:54Z",
     "platform": "RingCentral",
@@ -864,6 +858,12 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-11-30T20:45:47Z",
+    "platform": "Microsoft 365",
+    "kind": "change",
+    "text": "Status changed: recovering \u2192 Operational"
    }
   ]
  }
