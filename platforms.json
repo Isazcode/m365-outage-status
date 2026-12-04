@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T20:00:56Z",
- "nextCheck": "2026-12-04T20:17:56Z",
+ "lastChecked": "2026-12-04T20:16:06Z",
+ "nextCheck": "2026-12-04T20:33:06Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 122
+     "ms": 102
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 767
+     "ms": 565
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 117
+     "ms": 100
     }
    ],
    "id": "cme",
@@ -434,14 +434,14 @@
    "since": "2026-11-25T22:40:12Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked RingCentral services normal per RingCentral's status page.",
+   "overall": "degraded",
+   "note": "RingCentral reports issues affecting: Calls.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
      "name": "Calls",
-     "note": "",
-     "status": "healthy",
+     "note": "Calling - Outbound, Americas: A portion of customers may be experiencing outbound call failures. Latest update 2026-12-04 20:05 UTC: RingCentral Operations teams are investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hou",
+     "status": "degraded",
      "items": [
       {
        "name": "Calling - Inbound (Americas)",
@@ -455,8 +455,8 @@
       },
       {
        "name": "Calling - Outbound (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "Calling - Outbound (EMEA)",
@@ -616,7 +616,7 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-12-04T06:45:55Z",
@@ -632,9 +632,14 @@
      "at": "2026-12-04T19:45:56Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-04T20:16:06Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-12-04T19:45:56Z"
+   "since": "2026-12-04T20:16:06Z"
   },
   {
    "overall": "healthy",
@@ -646,14 +651,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 194
+     "ms": 124
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 374
+     "ms": 337
     }
    ],
    "id": "bloomberg",
@@ -701,7 +706,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 206
+     "ms": 171
     }
    ],
    "id": "c9",
@@ -731,8 +736,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1220
+     "code": 202,
+     "ms": 510
     }
    ],
    "id": "krm22",
@@ -756,13 +761,14 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
-   "Microsoft 365"
+   "Microsoft 365",
+   "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 428,
+  "avgMs": 272,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -772,13 +778,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-04T19:45:56Z",
-   "from": "degraded",
-   "to": "healthy",
+   "at": "2026-12-04T20:16:06Z",
+   "from": "healthy",
+   "to": "degraded",
    "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-04T20:16:06Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
    {
     "at": "2026-12-04T19:45:56Z",
     "platform": "RingCentral",
@@ -862,12 +874,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
-   },
-   {
-    "at": "2026-12-01T19:00:48Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Degraded"
    }
   ]
  }
