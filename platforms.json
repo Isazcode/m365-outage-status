@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T20:16:06Z",
- "nextCheck": "2026-12-04T20:33:06Z",
+ "lastChecked": "2026-12-04T20:30:55Z",
+ "nextCheck": "2026-12-04T20:47:55Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 102
+     "ms": 99
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 565
+     "ms": 744
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 100
+     "ms": 71
     }
    ],
    "id": "cme",
@@ -434,14 +434,14 @@
    "since": "2026-11-25T22:40:12Z"
   },
   {
-   "overall": "degraded",
-   "note": "RingCentral reports issues affecting: Calls.",
+   "overall": "healthy",
+   "note": "All tracked RingCentral services normal per RingCentral's status page.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Outbound, Americas: A portion of customers may be experiencing outbound call failures. Latest update 2026-12-04 20:05 UTC: RingCentral Operations teams are investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hou",
-     "status": "degraded",
+     "note": "",
+     "status": "healthy",
      "items": [
       {
        "name": "Calling - Inbound (Americas)",
@@ -455,8 +455,8 @@
       },
       {
        "name": "Calling - Outbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Calling - Outbound (EMEA)",
@@ -616,7 +616,7 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-04T06:45:55Z",
@@ -637,9 +637,14 @@
      "at": "2026-12-04T20:16:06Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-04T20:30:55Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-04T20:16:06Z"
+   "since": "2026-12-04T20:30:55Z"
   },
   {
    "overall": "healthy",
@@ -651,14 +656,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 124
+     "ms": 80
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 337
+     "ms": 160
     }
    ],
    "id": "bloomberg",
@@ -706,7 +711,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 171
+     "ms": 144
     }
    ],
    "id": "c9",
@@ -736,8 +741,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 510
+     "code": 200,
+     "ms": 1087
     }
    ],
    "id": "krm22",
@@ -761,14 +766,13 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
-   "RingCentral"
+   "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 272,
+  "avgMs": 340,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -778,13 +782,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-04T20:16:06Z",
-   "from": "healthy",
-   "to": "degraded",
+   "at": "2026-12-04T20:30:55Z",
+   "from": "degraded",
+   "to": "healthy",
    "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-04T20:30:55Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
    {
     "at": "2026-12-04T20:16:06Z",
     "platform": "RingCentral",
@@ -862,12 +872,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-02T06:45:46Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Degraded \u2192 Operational"
    },
    {
     "at": "2026-12-01T23:12:58Z",
