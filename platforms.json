@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T23:00:55Z",
- "nextCheck": "2026-12-04T23:17:55Z",
+ "lastChecked": "2026-12-04T23:15:56Z",
+ "nextCheck": "2026-12-04T23:32:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,15 +40,8 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 8,
+   "advisories": 7,
    "posts": [
-    {
-     "id": "TM1567135",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners",
-     "at": "2026-12-04T22:52:49Z"
-    },
     {
      "id": "TM1577123",
      "kind": "advisory",
@@ -97,6 +90,13 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps",
      "at": "2026-10-14T20:22:48Z"
+    },
+    {
+     "id": "MO1447619",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may have been unable to sign into the OneNote Web Clipper",
+     "at": "2026-08-06T11:38:26Z"
     }
    ],
    "services": [
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 152
+     "ms": 54
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 749
+     "ms": 756
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 228
+     "ms": 241
     }
    ],
    "id": "cme",
@@ -661,14 +661,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 149
+     "ms": 119
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 249
+     "ms": 407
     }
    ],
    "id": "bloomberg",
@@ -716,7 +716,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 207
+     "ms": 183
     }
    ],
    "id": "c9",
@@ -747,7 +747,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1120
+     "ms": 1454
     }
    ],
    "id": "krm22",
@@ -778,12 +778,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 407,
+  "avgMs": 459,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 8,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -795,12 +795,6 @@
   },
   "lastM365Incident": null,
   "feed": [
-   {
-    "at": "2026-12-04T22:52:49Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1567135 \u00b7 Microsoft Teams: Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners"
-   },
    {
     "at": "2026-12-04T22:15:56Z",
     "platform": "RingCentral",
@@ -884,6 +878,12 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
+   },
+   {
+    "at": "2026-11-03T17:44:54Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
