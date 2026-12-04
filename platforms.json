@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-04T13:15:55Z",
- "nextCheck": "2026-12-04T13:32:55Z",
+ "lastChecked": "2026-12-04T13:30:54Z",
+ "nextCheck": "2026-12-04T13:47:54Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -46,8 +46,8 @@
      "id": "CW1579105",
      "kind": "advisory",
      "service": "Microsoft 365 Copilot Chat",
-     "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork ",
-     "at": "2026-12-04T12:40:57Z"
+     "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork ",
+     "at": "2026-12-04T13:20:22Z"
     },
     {
      "id": "TM1578723",
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 196
+     "ms": 43
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 814
+     "ms": 968
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 149
+     "ms": 45
     }
    ],
    "id": "cme",
@@ -641,14 +641,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 145
+     "ms": 187
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 244
+     "ms": 96
     }
    ],
    "id": "bloomberg",
@@ -696,7 +696,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 182
+     "ms": 168
     }
    ],
    "id": "c9",
@@ -727,7 +727,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1206
+     "ms": 954
     }
    ],
    "id": "krm22",
@@ -758,7 +758,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 419,
+  "avgMs": 351,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -776,10 +776,10 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-04T12:40:57Z",
+    "at": "2026-12-04T13:20:22Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
-    "text": "CW1579105 \u00b7 Microsoft 365 Copilot Chat: Some users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork "
+    "text": "CW1579105 \u00b7 Microsoft 365 Copilot Chat: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork "
    },
    {
     "at": "2026-12-04T07:15:54Z",
