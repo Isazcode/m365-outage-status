@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-04T19:15:55Z",
- "nextCheck": "2026-12-04T19:32:55Z",
+ "lastChecked": "2026-12-04T19:30:55Z",
+ "nextCheck": "2026-12-04T19:47:55Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We're moving to expedite the release of our fix and our projections now indicate that impact may be remediated by our next scheduled update. Additionally, we've clarified that this issue may result in users attempting to join Microsoft Teams through the Microsoft Teams desktop client or through their web browser may encounter intermittent failures, and users encountering impact may need to start a new Teams...",
+   "note": "We've deployed our validated fix to the affected environment and we're monitoring its saturation. We'll aim to provide an updated timeline for its completion and full impact remediation by our next scheduled update.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -47,7 +47,7 @@
      "kind": "incident",
      "service": "Microsoft Teams",
      "title": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
-     "at": "2026-12-04T06:20:49Z"
+     "at": "2026-12-04T19:15:00Z"
     },
     {
      "id": "TM1567135",
@@ -381,21 +381,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 129
+     "ms": 40
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 804
+     "ms": 493
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 165
+     "ms": 163
     }
    ],
    "id": "cme",
@@ -641,14 +641,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 126
+     "ms": 58
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 325
+     "ms": 106
     }
    ],
    "id": "bloomberg",
@@ -696,7 +696,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 208
+     "ms": 99
     }
    ],
    "id": "c9",
@@ -726,8 +726,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1147
+     "code": 202,
+     "ms": 368
     }
    ],
    "id": "krm22",
@@ -758,7 +758,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 414,
+  "avgMs": 189,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -776,6 +776,12 @@
   "lastM365Incident": null,
   "feed": [
    {
+    "at": "2026-12-04T19:15:00Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "TM1578723 \u00b7 Microsoft Teams: Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods"
+   },
+   {
     "at": "2026-12-04T07:15:54Z",
     "platform": "RingCentral",
     "kind": "change",
@@ -792,12 +798,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-12-04T06:20:49Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "TM1578723 \u00b7 Microsoft Teams: Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods"
    },
    {
     "at": "2026-12-04T02:30:54Z",
