@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-07T15:01:02Z",
- "nextCheck": "2026-12-07T15:18:02Z",
+ "lastChecked": "2026-12-07T15:15:54Z",
+ "nextCheck": "2026-12-07T15:32:54Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -421,21 +421,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 112
+     "ms": 68
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 591
+     "ms": 665
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 108
+     "ms": 148
     }
    ],
    "id": "cme",
@@ -480,7 +480,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-05 01:31 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
+     "note": "Calling - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-07 15:10 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
      "status": "degraded",
      "items": [
       {
@@ -564,7 +564,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-05 01:31 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
+     "note": "Fax - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-07 15:10 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
      "status": "degraded",
      "items": [
       {
@@ -701,14 +701,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 138
+     "ms": 64
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 539
+     "ms": 83
     }
    ],
    "id": "bloomberg",
@@ -756,7 +756,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 233
+     "ms": 180
     }
    ],
    "id": "c9",
@@ -787,7 +787,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1393
+     "ms": 916
     }
    ],
    "id": "krm22",
@@ -829,7 +829,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 444,
+  "avgMs": 303,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
