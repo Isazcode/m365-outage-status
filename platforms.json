@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-07T20:31:06Z",
- "nextCheck": "2026-12-07T20:48:06Z",
+ "lastChecked": "2026-12-07T20:45:57Z",
+ "nextCheck": "2026-12-07T21:02:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -421,21 +421,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 193
+     "ms": 141
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 578
+     "ms": 848
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 71
+     "ms": 74
     }
    ],
    "id": "cme",
@@ -480,7 +480,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-07 15:10 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
+     "note": "Calling - Inbound, Americas: A portion of customers in Alberta, Canada may be experiencing dead air, no ringback, or one-way audio on inbound calls and faxes from local 780 landlines due to an underlying carrier issue. Latest update 2026-12-07 20:34 UTC: The underlying carrier has identified a configuration issue in their network and will be performing steps to mitigate the issue. Updates will be provided in four hours or when a significant change in status occurs. If yo",
      "status": "degraded",
      "items": [
       {
@@ -564,7 +564,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers with numbers in Camrose, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-07 15:10 UTC: The underlying carrier is continuing to investigate the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in ",
+     "note": "Fax - Inbound, Americas: A portion of customers in Alberta, Canada may be experiencing dead air, no ringback, or one-way audio on inbound calls and faxes from local 780 landlines due to an underlying carrier issue. Latest update 2026-12-07 20:34 UTC: The underlying carrier has identified a configuration issue in their network and will be performing steps to mitigate the issue. Updates will be provided in four hours or when a significant change in status occurs. If yo",
      "status": "degraded",
      "items": [
       {
@@ -701,14 +701,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 132
+     "ms": 158
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 326
+     "ms": 508
     }
    ],
    "id": "bloomberg",
@@ -756,7 +756,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 223
+     "ms": 230
     }
    ],
    "id": "c9",
@@ -786,8 +786,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 465
+     "code": 200,
+     "ms": 1442
     }
    ],
    "id": "krm22",
@@ -829,7 +829,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 284,
+  "avgMs": 485,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
