@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-07T23:15:56Z",
- "nextCheck": "2026-12-07T23:32:56Z",
+ "lastChecked": "2026-12-07T23:30:57Z",
+ "nextCheck": "2026-12-07T23:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft Intune",
      "title": "Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices",
-     "at": "2026-12-07T22:50:22Z"
+     "at": "2026-12-07T23:20:53Z"
     },
     {
      "id": "TM1577123",
@@ -421,21 +421,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 226
+     "ms": 127
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 892
+     "ms": 720
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 185
+     "ms": 181
     }
    ],
    "id": "cme",
@@ -701,14 +701,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 199
+     "ms": 71
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 337
+     "ms": 298
     }
    ],
    "id": "bloomberg",
@@ -756,7 +756,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 264
+     "ms": 142
     }
    ],
    "id": "c9",
@@ -787,7 +787,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1160
+     "ms": 1460
     }
    ],
    "id": "krm22",
@@ -829,7 +829,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 466,
+  "avgMs": 428,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -847,7 +847,7 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-07T22:50:22Z",
+    "at": "2026-12-07T23:20:53Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "IT1583188 \u00b7 Microsoft Intune: Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices"
