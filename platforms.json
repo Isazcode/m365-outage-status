@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-07T18:15:57Z",
- "nextCheck": "2026-12-07T18:32:57Z",
+ "lastChecked": "2026-12-07T18:30:58Z",
+ "nextCheck": "2026-12-07T18:47:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 7,
+   "advisories": 8,
    "posts": [
+    {
+     "id": "MO1583035",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels ",
+     "at": "2026-12-07T18:22:41Z"
+    },
     {
      "id": "TM1577123",
      "kind": "advisory",
@@ -90,13 +97,6 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps",
      "at": "2026-10-14T20:22:48Z"
-    },
-    {
-     "id": "MO1447619",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Users may have been unable to sign into the OneNote Web Clipper",
-     "at": "2026-08-06T11:38:26Z"
     }
    ],
    "services": [
@@ -421,7 +421,7 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 118
+     "ms": 293
     },
     {
      "name": "CME Group Login",
@@ -435,7 +435,7 @@
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 112
+     "ms": 104
     }
    ],
    "id": "cme",
@@ -701,14 +701,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 147
+     "ms": 162
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 348
+     "ms": 525
     }
    ],
    "id": "bloomberg",
@@ -756,7 +756,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 194
+     "ms": 225
     }
    ],
    "id": "c9",
@@ -787,7 +787,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1186
+     "ms": 1365
     }
    ],
    "id": "krm22",
@@ -829,12 +829,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 394,
+  "avgMs": 475,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 7,
+  "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -846,6 +846,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-07T18:22:41Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1583035 \u00b7 Microsoft 365 suite: Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels "
+   },
    {
     "at": "2026-12-07T17:42:31Z",
     "platform": "Microsoft 365",
@@ -929,12 +935,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
-   },
-   {
-    "at": "2026-11-03T17:44:54Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
