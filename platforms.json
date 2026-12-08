@@ -1,13 +1,13 @@
 {
- "lastChecked": "2026-12-08T01:31:01Z",
- "nextCheck": "2026-12-08T01:48:01Z",
+ "lastChecked": "2026-12-08T01:45:56Z",
+ "nextCheck": "2026-12-08T02:02:56Z",
  "overall": "degraded",
  "platforms": [
   {
-   "overall": "degraded",
-   "note": "Our fix has saturated 80% of the affected environment and we expect that most users are no longer experiencing this issue. Additionally, we expect that the fix will have completed its deployment process prior to our next scheduled update. Once completed, we plan to monitor the service health telemetry to ensure that the issue is fully resolved.",
+   "overall": "healthy",
+   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
    "source": "Microsoft 365 tab",
-   "lastIncident": null,
+   "lastIncident": "2026-12-08T01:23:14Z",
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -42,13 +42,6 @@
    ],
    "advisories": 8,
    "posts": [
-    {
-     "id": "TM1578723",
-     "kind": "incident",
-     "service": "Microsoft Teams",
-     "title": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
-     "at": "2026-12-08T01:23:08Z"
-    },
     {
      "id": "IT1583188",
      "kind": "advisory",
@@ -97,6 +90,13 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps",
      "at": "2026-10-14T20:22:48Z"
+    },
+    {
+     "id": "MO1447619",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may have been unable to sign into the OneNote Web Clipper",
+     "at": "2026-08-06T11:38:26Z"
     }
    ],
    "services": [
@@ -106,7 +106,7 @@
     },
     {
      "name": "Microsoft Teams",
-     "status": "degraded"
+     "status": "healthy"
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -137,7 +137,7 @@
      "status": "healthy"
     }
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -178,9 +178,14 @@
      "at": "2026-12-04T06:30:55Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-08T01:45:56Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-04T06:30:55Z"
+   "since": "2026-12-08T01:45:56Z"
   },
   {
    "overall": "healthy",
@@ -421,21 +426,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 129
+     "ms": 160
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 932
+     "ms": 720
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 89
+     "ms": 179
     }
    ],
    "id": "cme",
@@ -701,14 +706,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 153
+     "ms": 146
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 546
+     "ms": 411
     }
    ],
    "id": "bloomberg",
@@ -756,7 +761,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 200
+     "ms": 226
     }
    ],
    "id": "c9",
@@ -786,8 +791,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 4886
+     "code": 202,
+     "ms": 557
     }
    ],
    "id": "krm22",
@@ -822,35 +827,40 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 990,
+  "avgMs": 342,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 7,
+  "m365Ok": 8,
   "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-07T03:00:58Z",
-   "from": "unknown",
+   "at": "2026-12-08T01:45:56Z",
+   "from": "degraded",
    "to": "healthy",
-   "platform": "ICE"
+   "platform": "Microsoft 365"
   },
-  "lastM365Incident": null,
+  "lastM365Incident": "2026-12-08T01:23:14Z",
   "feed": [
    {
-    "at": "2026-12-08T01:23:08Z",
+    "at": "2026-12-08T01:45:56Z",
     "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "TM1578723 \u00b7 Microsoft Teams: Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods"
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
+   {
+    "at": "2026-12-08T01:23:14Z",
+    "platform": "Microsoft 365",
+    "kind": "resolved",
+    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-12-07T23:20:53Z",
@@ -917,12 +927,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-05T12:45:55Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    },
    {
     "at": "2026-12-03T00:00:47Z",
