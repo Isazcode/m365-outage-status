@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-08T21:45:56Z",
- "nextCheck": "2026-12-08T22:02:56Z",
+ "lastChecked": "2026-12-08T22:00:58Z",
+ "nextCheck": "2026-12-08T22:17:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,7 +40,7 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 8,
+   "advisories": 7,
    "posts": [
     {
      "id": "IT1583188",
@@ -76,13 +76,6 @@
      "service": "Microsoft 365 suite",
      "title": "Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center",
      "at": "2026-11-03T17:44:54Z"
-    },
-    {
-     "id": "MO1457843",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Admins can't identify who deleted a Viva Engage community or its Microsoft 365 Group in Microsoft Entra ID audit logs",
-     "at": "2026-10-31T00:04:58Z"
     },
     {
      "id": "MO1507859",
@@ -426,21 +419,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 140
+     "ms": 248
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 523
+     "ms": 851
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 104
+     "ms": 117
     }
    ],
    "id": "cme",
@@ -706,14 +699,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 147
+     "ms": 154
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 509
+     "ms": 553
     }
    ],
    "id": "bloomberg",
@@ -761,7 +754,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 216
+     "ms": 267
     }
    ],
    "id": "c9",
@@ -791,8 +784,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 452
+     "code": 200,
+     "ms": 1480
     }
    ],
    "id": "krm22",
@@ -833,12 +826,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 298,
+  "avgMs": 524,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 8,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
