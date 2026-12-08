@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-08T18:00:57Z",
- "nextCheck": "2026-12-08T18:17:57Z",
+ "lastChecked": "2026-12-08T18:15:57Z",
+ "nextCheck": "2026-12-08T18:32:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,18 +43,18 @@
    "advisories": 8,
    "posts": [
     {
+     "id": "IT1583188",
+     "kind": "advisory",
+     "service": "Microsoft Intune",
+     "title": "Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices",
+     "at": "2026-12-08T18:03:14Z"
+    },
+    {
      "id": "TM1577123",
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
      "at": "2026-12-08T15:40:46Z"
-    },
-    {
-     "id": "IT1583188",
-     "kind": "advisory",
-     "service": "Microsoft Intune",
-     "title": "Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices",
-     "at": "2026-12-07T23:20:53Z"
     },
     {
      "id": "IT1549049",
@@ -426,21 +426,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 144
+     "ms": 112
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 668
+     "ms": 872
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 118
+     "ms": 178
     }
    ],
    "id": "cme",
@@ -706,14 +706,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 138
+     "ms": 104
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 390
+     "ms": 469
     }
    ],
    "id": "bloomberg",
@@ -761,7 +761,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 200
+     "ms": 282
     }
    ],
    "id": "c9",
@@ -792,7 +792,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1251
+     "ms": 1518
     }
    ],
    "id": "krm22",
@@ -833,7 +833,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 415,
+  "avgMs": 505,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -851,6 +851,12 @@
   "lastM365Incident": "2026-12-08T01:23:14Z",
   "feed": [
    {
+    "at": "2026-12-08T18:03:14Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "IT1583188 \u00b7 Microsoft Intune: Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices"
+   },
+   {
     "at": "2026-12-08T15:40:46Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -867,12 +873,6 @@
     "platform": "Microsoft 365",
     "kind": "resolved",
     "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
-   },
-   {
-    "at": "2026-12-07T23:20:53Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "IT1583188 \u00b7 Microsoft Intune: Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices"
    },
    {
     "at": "2026-12-07T03:00:58Z",
