@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T19:01:04Z",
- "nextCheck": "2026-12-09T19:18:04Z",
+ "lastChecked": "2026-12-09T19:15:56Z",
+ "nextCheck": "2026-12-09T19:32:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft Defender XDR",
      "title": "Some users may notice high CPU usage on their device from Microsoft Defender Antivirus",
-     "at": "2026-12-09T18:23:21Z"
+     "at": "2026-12-09T19:07:53Z"
     },
     {
      "id": "IT1583188",
@@ -422,21 +422,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 76
+     "ms": 190
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 561
+     "ms": 642
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 85
+     "ms": 93
     }
    ],
    "id": "cme",
@@ -712,14 +712,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 127
+     "ms": 71
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 340
+     "ms": 165
     }
    ],
    "id": "bloomberg",
@@ -767,7 +767,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 145
+     "ms": 245
     }
    ],
    "id": "c9",
@@ -798,7 +798,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1362
+     "ms": 996
     }
    ],
    "id": "krm22",
@@ -849,7 +849,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 385,
+  "avgMs": 343,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -867,7 +867,7 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
-    "at": "2026-12-09T18:23:21Z",
+    "at": "2026-12-09T19:07:53Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "DZ1585653 \u00b7 Microsoft Defender XDR: Some users may notice high CPU usage on their device from Microsoft Defender Antivirus"
