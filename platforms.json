@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T22:00:58Z",
- "nextCheck": "2026-12-09T22:17:58Z",
+ "lastChecked": "2026-12-09T22:16:07Z",
+ "nextCheck": "2026-12-09T22:33:07Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,14 +40,21 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 6,
+   "advisories": 7,
    "posts": [
+    {
+     "id": "SP1585383",
+     "kind": "advisory",
+     "service": "SharePoint Online",
+     "title": "Users are unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
+     "at": "2026-12-09T22:05:27Z"
+    },
     {
      "id": "IT1583188",
      "kind": "advisory",
      "service": "Microsoft Intune",
      "title": "Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices",
-     "at": "2026-12-09T21:37:50Z"
+     "at": "2026-12-09T22:01:44Z"
     },
     {
      "id": "DZ1585653",
@@ -422,14 +429,14 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 96
+     "ms": 62
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 838
+     "ms": 577
     },
     {
      "name": "CME Group website",
@@ -712,14 +719,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 64
+     "ms": 129
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 105
+     "ms": 346
     }
    ],
    "id": "bloomberg",
@@ -767,7 +774,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 133
+     "ms": 148
     }
    ],
    "id": "c9",
@@ -798,7 +805,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 949
+     "ms": 1472
     }
    ],
    "id": "krm22",
@@ -849,12 +856,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 322,
+  "avgMs": 401,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 6,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -867,7 +874,13 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
-    "at": "2026-12-09T21:37:50Z",
+    "at": "2026-12-09T22:05:27Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users are unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
+   },
+   {
+    "at": "2026-12-09T22:01:44Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "IT1583188 \u00b7 Microsoft Intune: Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices"
@@ -949,12 +962,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-06T19:00:54Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    }
   ]
  }
