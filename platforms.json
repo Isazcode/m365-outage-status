@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T17:30:57Z",
- "nextCheck": "2026-12-09T17:47:57Z",
+ "lastChecked": "2026-12-09T17:45:56Z",
+ "nextCheck": "2026-12-09T18:02:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "Some users may experience delays when creating Teams using any Microsoft Teams connection method",
-     "at": "2026-12-09T17:08:36Z"
+     "at": "2026-12-09T17:31:53Z"
     },
     {
      "id": "DZ1585653",
@@ -429,21 +429,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 218
+     "ms": 102
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 713
+     "ms": 799
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 70
+     "ms": 95
     }
    ],
    "id": "cme",
@@ -719,14 +719,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 179
+     "ms": 109
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 514
+     "ms": 469
     }
    ],
    "id": "bloomberg",
@@ -774,7 +774,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 277
+     "ms": 260
     }
    ],
    "id": "c9",
@@ -805,7 +805,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1222
+     "ms": 1397
     }
    ],
    "id": "krm22",
@@ -856,7 +856,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 456,
+  "avgMs": 461,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -874,7 +874,7 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
-    "at": "2026-12-09T17:08:36Z",
+    "at": "2026-12-09T17:31:53Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1585662 \u00b7 Microsoft Teams: Some users may experience delays when creating Teams using any Microsoft Teams connection method"
