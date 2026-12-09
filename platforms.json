@@ -1,13 +1,13 @@
 {
- "lastChecked": "2026-12-09T05:15:56Z",
- "nextCheck": "2026-12-09T05:32:56Z",
- "overall": "healthy",
+ "lastChecked": "2026-12-09T05:31:05Z",
+ "nextCheck": "2026-12-09T05:48:05Z",
+ "overall": "degraded",
  "platforms": [
   {
-   "overall": "healthy",
-   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
+   "overall": "degraded",
+   "note": "We're investigating our service health telemetry logs to help identify the underlying cause of the issue. This will help to inform our strategy to address the root cause and restore service health.",
    "source": "Microsoft 365 tab",
-   "lastIncident": "2026-12-08T01:23:14Z",
+   "lastIncident": null,
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -40,14 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 6,
+   "advisories": 5,
    "posts": [
     {
      "id": "EX1584988",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Exchange Online",
-     "title": "Users may experience errors or failures when accessing their mailbox with the Outlook on the web",
-     "at": "2026-12-09T04:57:33Z"
+     "title": "Users may experience errors or failures when accessing their mailbox through Outlook on the web",
+     "at": "2026-12-09T05:24:06Z"
     },
     {
      "id": "IT1583188",
@@ -88,7 +88,7 @@
    "services": [
     {
      "name": "Exchange Online / Outlook",
-     "status": "healthy"
+     "status": "degraded"
     },
     {
      "name": "Microsoft Teams",
@@ -123,7 +123,7 @@
      "status": "healthy"
     }
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -169,9 +169,14 @@
      "at": "2026-12-08T01:45:56Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-09T05:31:05Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-12-08T01:45:56Z"
+   "since": "2026-12-09T05:31:05Z"
   },
   {
    "overall": "healthy",
@@ -419,14 +424,14 @@
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 484
+     "ms": 502
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 169
+     "ms": 91
     }
    ],
    "id": "cme",
@@ -697,14 +702,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 106
+     "ms": 133
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 204
+     "ms": 325
     }
    ],
    "id": "bloomberg",
@@ -752,7 +757,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 158
+     "ms": 134
     }
    ],
    "id": "c9",
@@ -783,7 +788,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 921
+     "ms": 1331
     }
    ],
    "id": "krm22",
@@ -828,32 +833,40 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 7,
-  "issues": [],
+  "platformsOk": 6,
+  "issues": [
+   "Microsoft 365"
+  ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 305,
+  "avgMs": 372,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
-  "m365Advisories": 6,
+  "m365Ok": 7,
+  "m365Advisories": 5,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-08T22:30:58Z",
-   "from": "outage",
-   "to": "healthy",
-   "platform": "KRM22"
+   "at": "2026-12-09T05:31:05Z",
+   "from": "healthy",
+   "to": "degraded",
+   "platform": "Microsoft 365"
   },
-  "lastM365Incident": "2026-12-08T01:23:14Z",
+  "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-09T04:57:33Z",
+    "at": "2026-12-09T05:31:05Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1584988 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox with the Outlook on the web"
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-12-09T05:24:06Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "EX1584988 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox through Outlook on the web"
    },
    {
     "at": "2026-12-08T22:39:49Z",
@@ -898,12 +911,6 @@
     "text": "Status changed: Degraded \u2192 Operational"
    },
    {
-    "at": "2026-12-08T01:23:14Z",
-    "platform": "Microsoft 365",
-    "kind": "resolved",
-    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
-   },
-   {
     "at": "2026-12-07T03:00:58Z",
     "platform": "ICE",
     "kind": "change",
@@ -934,10 +941,10 @@
     "text": "Status changed: Outage \u2192 Operational"
    },
    {
-    "at": "2026-12-06T07:46:14Z",
-    "platform": "KRM22",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Outage"
+    "at": "2026-11-03T17:44:54Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
