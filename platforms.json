@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T17:00:58Z",
- "nextCheck": "2026-12-09T17:17:58Z",
+ "lastChecked": "2026-12-09T17:16:02Z",
+ "nextCheck": "2026-12-09T17:33:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,22 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 7,
    "posts": [
+    {
+     "id": "TM1585662",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Some users may experience delays when creating Teams using any Microsoft Teams connection method",
+     "at": "2026-12-09T17:08:36Z"
+    },
+    {
+     "id": "DZ1585653",
+     "kind": "advisory",
+     "service": "Microsoft Defender XDR",
+     "title": "Some users may notice high CPU usage on their device from Microsoft Defender Antivirus",
+     "at": "2026-12-09T17:05:31Z"
+    },
     {
      "id": "IT1583188",
      "kind": "advisory",
@@ -415,21 +429,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 111
+     "ms": 107
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 580
+     "ms": 3029
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 147
+     "ms": 83
     }
    ],
    "id": "cme",
@@ -705,14 +719,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 106
+     "ms": 156
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 422
+     "ms": 453
     }
    ],
    "id": "bloomberg",
@@ -760,7 +774,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 237
+     "ms": 226
     }
    ],
    "id": "c9",
@@ -791,7 +805,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1271
+     "ms": 1479
     }
    ],
    "id": "krm22",
@@ -842,12 +856,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 410,
+  "avgMs": 790,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 5,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -859,6 +873,18 @@
   },
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
+   {
+    "at": "2026-12-09T17:08:36Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1585662 \u00b7 Microsoft Teams: Some users may experience delays when creating Teams using any Microsoft Teams connection method"
+   },
+   {
+    "at": "2026-12-09T17:05:31Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "DZ1585653 \u00b7 Microsoft Defender XDR: Some users may notice high CPU usage on their device from Microsoft Defender Antivirus"
+   },
    {
     "at": "2026-12-09T16:15:57Z",
     "platform": "RingCentral",
@@ -936,18 +962,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-06T19:00:54Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-11-03T17:44:54Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
