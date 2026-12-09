@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T18:01:05Z",
- "nextCheck": "2026-12-09T18:18:05Z",
+ "lastChecked": "2026-12-09T18:15:56Z",
+ "nextCheck": "2026-12-09T18:32:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -429,21 +429,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 141
+     "ms": 145
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 637
+     "ms": 519
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 89
+     "ms": 83
     }
    ],
    "id": "cme",
@@ -525,7 +525,7 @@
     },
     {
      "name": "Phones & app",
-     "note": "Phones - Deskphone, EMEA: A portion of RingCentral customers in Europe using Avaya J-series desk phones may be unable to register their devices. Latest update 2026-12-09 16:14 UTC: RingCentral Operations teams are investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hou",
+     "note": "Phones - Deskphone, EMEA: A portion of RingCentral customers in Europe using Avaya J-series desk phones may be unable to register their devices. Latest update 2026-12-09 18:08 UTC: RingCentral Operations teams have isolated the issue and are carrying out workaround steps. While teams continue to investigate a permanent fix, we will monitor for any significant changes in service status. If you are e",
      "status": "degraded",
      "items": [
       {
@@ -719,14 +719,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 125
+     "ms": 133
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 342
+     "ms": 362
     }
    ],
    "id": "bloomberg",
@@ -774,7 +774,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 145
+     "ms": 234
     }
    ],
    "id": "c9",
@@ -805,7 +805,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1527
+     "ms": 1625
     }
    ],
    "id": "krm22",
@@ -856,7 +856,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 429,
+  "avgMs": 443,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
