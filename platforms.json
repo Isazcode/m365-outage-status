@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-09T21:16:01Z",
- "nextCheck": "2026-12-09T21:33:01Z",
+ "lastChecked": "2026-12-09T21:30:59Z",
+ "nextCheck": "2026-12-09T21:47:59Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -422,21 +422,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 34
+     "ms": 104
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 504
+     "ms": 1039
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 52
+     "ms": 197
     }
    ],
    "id": "cme",
@@ -476,18 +476,18 @@
   },
   {
    "overall": "degraded",
-   "note": "RingCentral reports issues affecting: Phones & app.",
+   "note": "RingCentral reports issues affecting: Calls, Phones & app.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
      "name": "Calls",
-     "note": "",
-     "status": "healthy",
+     "note": "Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "status": "degraded",
      "items": [
       {
        "name": "Calling - Inbound (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "Calling - Inbound (EMEA)",
@@ -496,8 +496,8 @@
       },
       {
        "name": "Calling - Outbound (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "Calling - Outbound (EMEA)",
@@ -712,14 +712,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 41
+     "ms": 108
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 59
+     "ms": 400
     }
    ],
    "id": "bloomberg",
@@ -767,7 +767,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 162
+     "ms": 156
     }
    ],
    "id": "c9",
@@ -797,8 +797,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 242
+     "code": 200,
+     "ms": 1447
     }
    ],
    "id": "krm22",
@@ -849,7 +849,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 156,
+  "avgMs": 493,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
