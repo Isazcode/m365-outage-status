@@ -1,11 +1,12 @@
 {
- "lastChecked": "2026-12-10T15:15:57Z",
- "nextCheck": "2026-12-10T15:32:57Z",
+ "lastChecked": "2026-12-10T15:30:47Z",
+ "nextCheck": "2026-12-10T15:47:47Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "No active incident being tracked. Last: Nov 12\u201314 global outage (EX1550543 / MO1550821), resolved.",
+   "note": "0 incidents. 5 advisories open (minor notices) on Microsoft Teams, SharePoint Online, M365 admin center.",
+   "advisories": 5,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-09T05:38:04Z",
    "id": "m365",
@@ -40,7 +41,6 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
    "posts": [
     {
      "id": "SP1585383",
@@ -81,39 +81,48 @@
    "services": [
     {
      "name": "Exchange Online / Outlook",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 0
     },
     {
      "name": "Microsoft Teams",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 1
     },
     {
      "name": "SharePoint Online / OneDrive",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 1
     },
     {
      "name": "Microsoft 365 Copilot",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 0
     },
     {
      "name": "Microsoft Defender XDR",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 0
     },
     {
      "name": "Planner / To Do / Power BI / Print",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 0
     },
     {
      "name": "M365 admin center / status page",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 3
     },
     {
      "name": "Azure",
-     "status": "unknown"
+     "status": "unknown",
+     "advisories": 0
     },
     {
      "name": "Intune",
-     "status": "healthy"
+     "status": "healthy",
+     "advisories": 0
     }
    ],
    "autoOverall": "healthy",
@@ -415,21 +424,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 118
+     "ms": 191
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 715
+     "ms": 983
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 71
+     "ms": 70
     }
    ],
    "id": "cme",
@@ -705,14 +714,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 152
+     "ms": 174
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 456
+     "ms": 397
     }
    ],
    "id": "bloomberg",
@@ -760,7 +769,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 253
+     "ms": 223
     }
    ],
    "id": "c9",
@@ -791,7 +800,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1288
+     "ms": 1672
     }
    ],
    "id": "krm22",
@@ -842,7 +851,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 436,
+  "avgMs": 530,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
