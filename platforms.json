@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-10T21:45:57Z",
- "nextCheck": "2026-12-10T22:02:57Z",
+ "lastChecked": "2026-12-10T22:00:56Z",
+ "nextCheck": "2026-12-10T22:17:56Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "0 incidents. 5 advisories open (minor notices) on Microsoft Teams, SharePoint Online, M365 admin center.",
-   "advisories": 5,
+   "note": "0 incidents. 6 advisories open (minor notices) on Microsoft Teams, SharePoint Online, Microsoft Defender XDR, M365 admin center.",
+   "advisories": 6,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-09T05:38:04Z",
    "id": "m365",
@@ -42,6 +42,13 @@
     ]
    ],
    "posts": [
+    {
+     "id": "DZ1587162",
+     "kind": "advisory",
+     "service": "Microsoft Defender XDR",
+     "title": "We've detected that Device Control enforcement may impact incorrectly formatted policies in your tenant",
+     "at": "2026-12-10T21:51:51Z"
+    },
     {
      "id": "SP1585383",
      "kind": "advisory",
@@ -102,7 +109,7 @@
     {
      "name": "Microsoft Defender XDR",
      "status": "healthy",
-     "advisories": 0
+     "advisories": 1
     },
     {
      "name": "Planner / To Do / Power BI / Print",
@@ -424,21 +431,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 108
+     "ms": 313
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 672
+     "ms": 850
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 221
+     "ms": 120
     }
    ],
    "id": "cme",
@@ -714,14 +721,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 102
+     "ms": 127
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 506
+     "ms": 376
     }
    ],
    "id": "bloomberg",
@@ -769,7 +776,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 132
+     "ms": 230
     }
    ],
    "id": "c9",
@@ -800,7 +807,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1362
+     "ms": 1285
     }
    ],
    "id": "krm22",
@@ -851,12 +858,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 443,
+  "avgMs": 471,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -868,6 +875,12 @@
   },
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
+   {
+    "at": "2026-12-10T21:51:51Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "DZ1587162 \u00b7 Microsoft Defender XDR: We've detected that Device Control enforcement may impact incorrectly formatted policies in your tenant"
+   },
    {
     "at": "2026-12-10T18:51:03Z",
     "platform": "Microsoft 365",
@@ -951,12 +964,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-11-03T17:44:54Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
