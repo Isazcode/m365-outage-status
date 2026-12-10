@@ -235,8 +235,17 @@ def build_m365():
     except Exception:
         return {"overall": "unknown", "note": "No Microsoft 365 data.", "source": "status.json"}
     if s.get("resolved"):
-        return {"overall": "healthy",
-                "note": "No active incident being tracked. Last: Nov 12–14 global outage (EX1550543 / MO1550821), resolved.",
+        svcs = s.get("services", [])
+        inc = [x["name"] for x in svcs if x.get("status") in ("degraded", "outage")]
+        adv = sum(x.get("advisories") or 0 for x in svcs)
+        adv_where = [x["name"].split(" /")[0] for x in svcs if x.get("advisories")]
+        if inc:
+            return {"overall": "degraded", "note": "Microsoft reports incidents on: " + ", ".join(inc) + ".",
+                    "source": "Microsoft 365 tab", "lastIncident": s.get("resolvedAt")}
+        note = "0 incidents."
+        if adv:
+            note += f" {adv} " + ("advisories" if adv != 1 else "advisory") + " open (minor notices) on " + ", ".join(adv_where) + "."
+        return {"overall": "healthy", "note": note, "advisories": adv,
                 "source": "Microsoft 365 tab", "lastIncident": s.get("resolvedAt")}
     return {"overall": s.get("overall", "unknown"), "note": s.get("overallNote", ""),
             "source": "Microsoft 365 tab", "lastIncident": None}
@@ -249,7 +258,8 @@ def m365_extra():
     except Exception:
         return {}
     return {"advisories": s.get("advisories"), "posts": s.get("openPosts") or [],
-            "services": [{"name": x.get("name"), "status": x.get("status")} for x in s.get("services", [])]}
+            "services": [{"name": x.get("name"), "status": "healthy" if x.get("status") == "advisory" else x.get("status"),
+                          "advisories": x.get("advisories") or 0} for x in s.get("services", [])]}
 
 
 # ---------------------------------------------------------------- overview summary + feed

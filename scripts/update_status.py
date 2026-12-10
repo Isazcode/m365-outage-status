@@ -205,9 +205,12 @@ def main():
             row["status"] = st if st != "unknown" else "degraded"
             row["note"] = "Incident " + ", ".join(i["id"] for i in inc[:3]) + ": " + (inc[0].get("title") or "")[:140]
         else:
-            row["status"] = "healthy"
-            row["note"] = ("No incidents. " + (f"{len(adv)} minor " + ("advisories" if len(adv) > 1 else "advisory") +
-                           f", e.g. {adv[0]['id']}: {(adv[0].get('title') or '')[:110]}" if adv else "Operational."))
+            # Advisories get their own blue "Advisory" state (as in the admin center), not green.
+            row["status"] = "advisory" if adv else "healthy"
+            row["note"] = ("No incidents. " + (f"{len(adv)} " + ("advisories" if len(adv) > 1 else "advisory") +
+                           ": " + "; ".join(f"{a['id']}: {(a.get('title') or '')[:110]}" for a in adv[:3]) if adv else "Operational."))
+        row["advisories"] = len(adv)
+        row["incidents"] = len(inc)
     state["advisories"] = len([i for i in all_open if i.get("classification") != "incident" and watched(i.get("service"))])
     # Latest open Microsoft posts on watched services, for the Overview "Latest updates" feed.
     posts = [i for i in all_open if watched(i.get("service"))]

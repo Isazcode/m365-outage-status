@@ -66,6 +66,7 @@
   .banner-resolved{display:none;background:var(--greenbg);color:var(--green);font-weight:700;padding:12px 16px;border-radius:12px;margin-bottom:14px}
 
   .s-maintenance{background:var(--greybg);color:var(--c1)}
+  .s-advisory{background:rgba(59,130,246,.14);color:#3b82f6}
   header.site{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
   header.site h1{font-size:21px}
   .bell{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 11px;cursor:pointer}
@@ -367,13 +368,13 @@
   const $ = id => document.getElementById(id);
   const ORDER = ["overview","offices","m365","ice","cme","ringcentral","bloomberg","c9","krm22"];
   const NAMES = {overview:"Overview", offices:"Offices", m365:"Microsoft 365", ice:"ICE", cme:"CME Direct", ringcentral:"RingCentral", bloomberg:"Bloomberg", c9:"Cloud9 Trader", krm22:"KRM22"};
-  const LBL = {healthy:"Operational", degraded:"Degraded", outage:"Outage", maintenance:"Maintenance", unknown:"Unknown", recovering:"Recovering", resolved:"Resolved", restored:"Restored"};
+  const LBL = {advisory:"Advisory", healthy:"Operational", degraded:"Degraded", outage:"Outage", maintenance:"Maintenance", unknown:"Unknown", recovering:"Recovering", resolved:"Resolved", restored:"Restored"};
   const pillCls = s => "pill s-" + (["healthy","degraded","outage","maintenance","recovering","resolved","restored"].includes(s) ? s : "unknown");
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if(cls) e.className = cls; if(txt != null) e.textContent = txt; return e; };
   const pill = s => el("span", pillCls(s), LBL[s] || "Unknown");
   const fmt = iso => iso ? new Date(iso).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + " ET" : "—";
   let P = null;
-  const RANK = {healthy:0, resolved:0, restored:0, maintenance:1, unknown:1, recovering:2, degraded:2, outage:3};
+  const RANK = {advisory:0, healthy:0, resolved:0, restored:0, maintenance:1, unknown:1, recovering:2, degraded:2, outage:3};
   const worstOf = list => (list||[]).filter(Boolean).reduce((a,b) => (RANK[b]||0) > (RANK[a]||0) ? b : a, "healthy");
 
   function show(){
@@ -463,7 +464,7 @@
           !seen.length ? "" : bad.some(o => o.state === "outage") ? "bad"
                         : bad.length ? "warn" : "good");
     }
-    if(S.m365Services) add("Microsoft 365 services", S.m365Ok + " / " + S.m365Services, (S.m365Advisories||0) + " minor advisor" + (S.m365Advisories === 1 ? "y" : "ies") + " open", S.m365Ok === S.m365Services ? "good" : "warn");
+    if(S.m365Services) add("Microsoft 365 services", S.m365Ok + " / " + S.m365Services, "0 incidents · " + (S.m365Advisories||0) + " advisor" + (S.m365Advisories === 1 ? "y" : "ies") + " open", S.m365Ok === S.m365Services ? "good" : "warn");
     if(S.iceTotal) add("ICE systems normal", S.iceOk + " / " + S.iceTotal, "Per the ICE Status Center", S.iceOk === S.iceTotal ? "good" : "warn");
     if(S.checksTotal) add("Websites responding", S.checksOk + " / " + S.checksTotal, S.avgMs ? "Avg response " + S.avgMs + " ms" : "", S.checksOk === S.checksTotal ? "good" : "warn");
     add("Maintenance", S.maintActive ? S.maintActive + " now" : (S.maintUpcoming || 0) + " upcoming",
