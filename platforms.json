@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-10T02:15:56Z",
- "nextCheck": "2026-12-10T02:32:56Z",
+ "lastChecked": "2026-12-10T02:30:58Z",
+ "nextCheck": "2026-12-10T02:47:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,18 +43,18 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "DZ1585653",
+     "kind": "advisory",
+     "service": "Microsoft Defender XDR",
+     "title": "Some users may notice high CPU usage on their device from Microsoft Defender Antivirus",
+     "at": "2026-12-10T02:26:35Z"
+    },
+    {
      "id": "SP1585383",
      "kind": "advisory",
      "service": "SharePoint Online",
      "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
      "at": "2026-12-10T01:28:26Z"
-    },
-    {
-     "id": "DZ1585653",
-     "kind": "advisory",
-     "service": "Microsoft Defender XDR",
-     "title": "Some users may notice high CPU usage on their device from Microsoft Defender Antivirus",
-     "at": "2026-12-09T23:22:12Z"
     },
     {
      "id": "MO1557494",
@@ -422,21 +422,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 276
+     "ms": 202
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 636
+     "ms": 869
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 155
+     "ms": 297
     }
    ],
    "id": "cme",
@@ -712,14 +712,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 212
+     "ms": 167
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 331
+     "ms": 417
     }
    ],
    "id": "bloomberg",
@@ -767,7 +767,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 222
+     "ms": 345
     }
    ],
    "id": "c9",
@@ -798,7 +798,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1232
+     "ms": 1282
     }
    ],
    "id": "krm22",
@@ -849,7 +849,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 437,
+  "avgMs": 511,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -867,16 +867,16 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
+    "at": "2026-12-10T02:26:35Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "DZ1585653 \u00b7 Microsoft Defender XDR: Some users may notice high CPU usage on their device from Microsoft Defender Antivirus"
+   },
+   {
     "at": "2026-12-10T01:28:26Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
-   },
-   {
-    "at": "2026-12-09T23:22:12Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "DZ1585653 \u00b7 Microsoft Defender XDR: Some users may notice high CPU usage on their device from Microsoft Defender Antivirus"
    },
    {
     "at": "2026-12-09T16:15:57Z",
