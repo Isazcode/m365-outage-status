@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-10T13:30:55Z",
- "nextCheck": "2026-12-10T13:47:55Z",
+ "lastChecked": "2026-12-10T13:45:54Z",
+ "nextCheck": "2026-12-10T14:02:54Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -415,21 +415,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 47
+     "ms": 92
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 447
+     "ms": 547
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 79
+     "ms": 75
     }
    ],
    "id": "cme",
@@ -469,7 +469,7 @@
   },
   {
    "overall": "degraded",
-   "note": "RingCentral reports issues affecting: Calls, Phones & app, SMS & fax.",
+   "note": "RingCentral reports issues affecting: Calls, SMS & fax.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
@@ -511,8 +511,8 @@
     },
     {
      "name": "Phones & app",
-     "note": "Phones - Deskphone, EMEA: A portion of RingCentral customers in Europe using Avaya J-series desk phones may be unable to register their devices. Latest update 2026-12-10 03:01 UTC: RingCentral Operations teams have identified the cause of the issue and are performing corrective actions to mitigate impact. If you are experiencing this issue, please reach out to customer care. The next update will be",
-     "status": "degraded",
+     "note": "Desk phones, the RingCentral app (softphone), team messaging and video.",
+     "status": "healthy",
      "items": [
       {
        "name": "Phones - Deskphone (Americas)",
@@ -521,8 +521,8 @@
       },
       {
        "name": "Phones - Deskphone (EMEA)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Phones - Softphone (Americas)",
@@ -705,14 +705,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 61
+     "ms": 83
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 120
+     "ms": 202
     }
    ],
    "id": "bloomberg",
@@ -760,7 +760,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 101
+     "ms": 136
     }
    ],
    "id": "c9",
@@ -790,8 +790,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 992
+     "code": 202,
+     "ms": 376
     }
    ],
    "id": "krm22",
@@ -842,7 +842,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 263,
+  "avgMs": 215,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
