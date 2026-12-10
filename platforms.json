@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-10T17:15:54Z",
- "nextCheck": "2026-12-10T17:32:54Z",
+ "lastChecked": "2026-12-10T17:30:56Z",
+ "nextCheck": "2026-12-10T17:47:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -431,21 +431,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 158
+     "ms": 118
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 478
+     "ms": 609
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 76
+     "ms": 172
     }
    ],
    "id": "cme",
@@ -490,7 +490,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 16:00 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the afternoon of December 10th, or when a signific Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 16:04 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 16:04 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t",
+     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 16:00 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the afternoon of December 10th, or when a signific",
      "status": "degraded",
      "items": [
       {
@@ -505,8 +505,8 @@
       },
       {
        "name": "Calling - Outbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Calling - Outbound (EMEA)",
@@ -721,14 +721,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 57
+     "ms": 55
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 123
+     "ms": 202
     }
    ],
    "id": "bloomberg",
@@ -776,7 +776,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 138
+     "ms": 129
     }
    ],
    "id": "c9",
@@ -807,7 +807,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 930
+     "ms": 1826
     }
    ],
    "id": "krm22",
@@ -858,7 +858,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 280,
+  "avgMs": 444,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
