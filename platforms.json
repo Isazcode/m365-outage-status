@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-10T18:00:59Z",
- "nextCheck": "2026-12-10T18:17:59Z",
+ "lastChecked": "2026-12-10T18:15:57Z",
+ "nextCheck": "2026-12-10T18:32:57Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "0 incidents. 6 advisories open (minor notices) on Exchange Online, Microsoft Teams, SharePoint Online, M365 admin center.",
-   "advisories": 6,
+   "note": "0 incidents. 5 advisories open (minor notices) on Microsoft Teams, SharePoint Online, M365 admin center.",
+   "advisories": 5,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-09T05:38:04Z",
    "id": "m365",
@@ -42,13 +42,6 @@
     ]
    ],
    "posts": [
-    {
-     "id": "EX1586904",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Some users may be unable to access Outlook or send and receive Exchange Online email messages",
-     "at": "2026-12-10T16:37:10Z"
-    },
     {
      "id": "SP1585383",
      "kind": "advisory",
@@ -89,7 +82,7 @@
     {
      "name": "Exchange Online / Outlook",
      "status": "healthy",
-     "advisories": 1
+     "advisories": 0
     },
     {
      "name": "Microsoft Teams",
@@ -431,7 +424,7 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 258
+     "ms": 281
     },
     {
      "name": "CME Group Login",
@@ -445,7 +438,7 @@
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 150
+     "ms": 266
     }
    ],
    "id": "cme",
@@ -721,14 +714,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 178
+     "ms": 136
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 397
+     "ms": 258
     }
    ],
    "id": "bloomberg",
@@ -807,7 +800,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1298
+     "ms": 1209
     }
    ],
    "id": "krm22",
@@ -858,12 +851,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 461,
+  "avgMs": 442,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 6,
+  "m365Advisories": 5,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -875,12 +868,6 @@
   },
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
-   {
-    "at": "2026-12-10T16:37:10Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1586904 \u00b7 Exchange Online: Some users may be unable to access Outlook or send and receive Exchange Online email messages"
-   },
    {
     "at": "2026-12-10T03:07:12Z",
     "platform": "Microsoft 365",
@@ -964,6 +951,12 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
+   },
+   {
+    "at": "2026-11-03T17:44:54Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1535688 \u00b7 Microsoft 365 suite: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center"
    }
   ]
  }
