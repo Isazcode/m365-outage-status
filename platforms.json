@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-10T00:30:57Z",
- "nextCheck": "2026-12-10T00:47:57Z",
+ "lastChecked": "2026-12-10T00:45:57Z",
+ "nextCheck": "2026-12-10T01:02:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -422,21 +422,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 356
+     "ms": 277
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 677
+     "ms": 800
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 251
+     "ms": 147
     }
    ],
    "id": "cme",
@@ -476,12 +476,12 @@
   },
   {
    "overall": "degraded",
-   "note": "RingCentral reports issues affecting: Calls, Phones & app.",
+   "note": "RingCentral reports issues affecting: Calls, Phones & app, SMS & fax.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 00:38 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-09 21:20 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
      "status": "degraded",
      "items": [
       {
@@ -565,8 +565,8 @@
     },
     {
      "name": "SMS & fax",
-     "note": "",
-     "status": "healthy",
+     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 00:38 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "status": "degraded",
      "items": [
       {
        "name": "SMS - Inbound (Americas)",
@@ -590,8 +590,8 @@
       },
       {
        "name": "Fax - Inbound (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "Fax - Inbound (EMEA)",
@@ -712,14 +712,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 182
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 352
+     "ms": 287
     }
    ],
    "id": "bloomberg",
@@ -767,7 +767,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 190
+     "ms": 254
     }
    ],
    "id": "c9",
@@ -798,7 +798,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1177
+     "ms": 1928
     }
    ],
    "id": "krm22",
@@ -849,7 +849,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 447,
+  "avgMs": 553,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
