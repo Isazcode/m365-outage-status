@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-10T03:00:56Z",
- "nextCheck": "2026-12-10T03:17:56Z",
+ "lastChecked": "2026-12-10T03:15:55Z",
+ "nextCheck": "2026-12-10T03:32:55Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,18 +43,18 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "SP1585383",
+     "kind": "advisory",
+     "service": "SharePoint Online",
+     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
+     "at": "2026-12-10T03:07:12Z"
+    },
+    {
      "id": "DZ1585653",
      "kind": "advisory",
      "service": "Microsoft Defender XDR",
      "title": "Some users may notice high CPU usage on their device from Microsoft Defender Antivirus",
      "at": "2026-12-10T02:26:35Z"
-    },
-    {
-     "id": "SP1585383",
-     "kind": "advisory",
-     "service": "SharePoint Online",
-     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
-     "at": "2026-12-10T01:28:26Z"
     },
     {
      "id": "MO1557494",
@@ -422,21 +422,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 204
+     "ms": 69
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 807
+     "ms": 775
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 169
+     "ms": 83
     }
    ],
    "id": "cme",
@@ -481,7 +481,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 00:38 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 00:53 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 00:53 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t",
+     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 03:14 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10th or when a significant Calling - Inbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 00:53 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t Calling - Outbound, Americas: A portion of customers may be unable to submit number porting orders due to an underlying carrier issue. Latest update 2026-12-10 00:53 UTC: The underlying carrier has identified the cause of the issue and is working on a fix. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10t",
      "status": "degraded",
      "items": [
       {
@@ -518,7 +518,7 @@
     },
     {
      "name": "Phones & app",
-     "note": "Phones - Deskphone, EMEA: A portion of RingCentral customers in Europe using Avaya J-series desk phones may be unable to register their devices. Latest update 2026-12-09 18:08 UTC: RingCentral Operations teams have isolated the issue and are carrying out workaround steps. While teams continue to investigate a permanent fix, we will monitor for any significant changes in service status. If you are e",
+     "note": "Phones - Deskphone, EMEA: A portion of RingCentral customers in Europe using Avaya J-series desk phones may be unable to register their devices. Latest update 2026-12-10 03:01 UTC: RingCentral Operations teams have identified the cause of the issue and are performing corrective actions to mitigate impact. If you are experiencing this issue, please reach out to customer care. The next update will be",
      "status": "degraded",
      "items": [
       {
@@ -565,7 +565,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 00:38 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 03:14 UTC: The underlying carrier is continuing to investigate the issue. If you are experiencing this issue, please reach out to customer care. The next update will be provided in the morning of December 10th or when a significant",
      "status": "degraded",
      "items": [
       {
@@ -712,14 +712,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 186
+     "ms": 117
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 388
+     "ms": 199
     }
    ],
    "id": "bloomberg",
@@ -767,7 +767,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 335
+     "ms": 141
     }
    ],
    "id": "c9",
@@ -798,7 +798,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1264
+     "ms": 1302
     }
    ],
    "id": "krm22",
@@ -849,7 +849,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 479,
+  "avgMs": 383,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -867,16 +867,16 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
+    "at": "2026-12-10T03:07:12Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
+   },
+   {
     "at": "2026-12-10T02:26:35Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "DZ1585653 \u00b7 Microsoft Defender XDR: Some users may notice high CPU usage on their device from Microsoft Defender Antivirus"
-   },
-   {
-    "at": "2026-12-10T01:28:26Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
    },
    {
     "at": "2026-12-09T16:15:57Z",
