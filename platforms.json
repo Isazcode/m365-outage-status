@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T19:15:54Z",
- "nextCheck": "2026-12-11T19:32:54Z",
+ "lastChecked": "2026-12-11T19:31:03Z",
+ "nextCheck": "2026-12-11T19:48:03Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 5,
    "posts": [
     {
+     "id": "SP1585383",
+     "kind": "advisory",
+     "service": "SharePoint Online",
+     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
+     "at": "2026-12-11T19:14:57Z"
+    },
+    {
      "id": "TM1587951",
      "kind": "incident",
      "service": "Microsoft Teams",
@@ -69,13 +76,6 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
      "at": "2026-12-11T04:23:01Z"
-    },
-    {
-     "id": "SP1585383",
-     "kind": "advisory",
-     "service": "SharePoint Online",
-     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
-     "at": "2026-12-11T01:04:11Z"
     },
     {
      "id": "DZ1587162",
@@ -443,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 94
+     "ms": 110
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 591
+     "ms": 396
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 97
+     "ms": 32
     }
    ],
    "id": "cme",
@@ -733,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 86
+     "ms": 51
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 161
+     "ms": 72
     }
    ],
    "id": "bloomberg",
@@ -788,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 189
+     "ms": 98
     }
    ],
    "id": "c9",
@@ -818,8 +818,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 999
+     "code": 202,
+     "ms": 237
     }
    ],
    "id": "krm22",
@@ -881,7 +881,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 316,
+  "avgMs": 142,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -898,6 +898,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-11T19:14:57Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
+   },
    {
     "at": "2026-12-11T18:58:27Z",
     "platform": "Microsoft 365",
@@ -939,12 +945,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1587500 \u00b7 Microsoft 365 suite: Some users may be unable to sign in using Windows Hello after installing a December Windows update"
-   },
-   {
-    "at": "2026-12-11T01:04:11Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
    },
    {
     "at": "2026-12-10T21:51:51Z",
