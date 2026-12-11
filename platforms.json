@@ -1,14 +1,13 @@
 {
- "lastChecked": "2026-12-11T04:30:57Z",
- "nextCheck": "2026-12-11T04:47:57Z",
+ "lastChecked": "2026-12-11T04:45:56Z",
+ "nextCheck": "2026-12-11T05:02:56Z",
  "overall": "degraded",
  "platforms": [
   {
-   "overall": "healthy",
-   "note": "0 incidents. 6 advisories open (minor notices) on Microsoft Teams, SharePoint Online, Microsoft Defender XDR, M365 admin center, Intune.",
-   "advisories": 6,
+   "overall": "degraded",
+   "note": "We've identified that a recent update to Windows Enhanced Sign-in Security (ESS) requirements has resulted in some previously supported devices not allowing users to sign in using facial recognition, fingerprint, or a PIN code. As we work to create a fix for this issue, we're validating a potential workaround with a portion of impacted users.",
    "source": "Microsoft 365 tab",
-   "lastIncident": "2026-12-09T05:38:04Z",
+   "lastIncident": null,
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -41,13 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
+   "advisories": 5,
    "posts": [
     {
      "id": "MO1587500",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
-     "at": "2026-12-11T04:10:08Z"
+     "at": "2026-12-11T04:23:01Z"
     },
     {
      "id": "IT1587173",
@@ -118,8 +118,8 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "healthy",
-     "advisories": 2
+     "status": "degraded",
+     "advisories": 1
     },
     {
      "name": "Azure",
@@ -132,7 +132,7 @@
      "advisories": 1
     }
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -188,9 +188,14 @@
      "at": "2026-12-09T05:46:03Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-11T04:45:56Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-12-09T05:46:03Z"
+   "since": "2026-12-11T04:45:56Z"
   },
   {
    "overall": "healthy",
@@ -431,21 +436,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 262
+     "ms": 131
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 815
+     "ms": 783
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 165
+     "ms": 71
     }
    ],
    "id": "cme",
@@ -721,14 +726,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 133
+     "ms": 115
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 399
+     "ms": 361
     }
    ],
    "id": "bloomberg",
@@ -776,7 +781,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 261
+     "ms": 196
     }
    ],
    "id": "c9",
@@ -807,7 +812,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1134
+     "ms": 1552
     }
    ],
    "id": "krm22",
@@ -852,33 +857,40 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
+   "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 452,
+  "avgMs": 458,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
-  "m365Advisories": 6,
+  "m365Ok": 7,
+  "m365Advisories": 5,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-09T16:15:57Z",
+   "at": "2026-12-11T04:45:56Z",
    "from": "healthy",
    "to": "degraded",
-   "platform": "RingCentral"
+   "platform": "Microsoft 365"
   },
-  "lastM365Incident": "2026-12-09T05:38:04Z",
+  "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-11T04:10:08Z",
+    "at": "2026-12-11T04:45:56Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-12-11T04:23:01Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
     "text": "MO1587500 \u00b7 Microsoft 365 suite: Some users may be unable to sign in using Windows Hello after installing a December Windows update"
    },
    {
@@ -910,12 +922,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-12-09T05:38:04Z",
-    "platform": "Microsoft 365",
-    "kind": "resolved",
-    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-12-09T05:31:05Z",
