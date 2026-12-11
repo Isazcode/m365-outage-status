@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-11T21:31:01Z",
- "nextCheck": "2026-12-11T21:48:01Z",
+ "lastChecked": "2026-12-11T21:45:59Z",
+ "nextCheck": "2026-12-11T22:02:59Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We're continuing to monitor the errors in our service health telemetry to ensure that all remaining users are remediated as a result of our reversion of the impacting configuration change.",
+   "note": "Title: Some users may be unable to sign in using Windows Hello after installing a December Windows update User impact: Users may have been unable to sign in using Windows Hello after installing a December Windows update. More info: This issue was specific to users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566 with the Intune policy...",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -42,13 +42,6 @@
    ],
    "advisories": 5,
    "posts": [
-    {
-     "id": "MO1587500",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
-     "at": "2026-12-11T21:14:18Z"
-    },
     {
      "id": "SP1585383",
      "kind": "advisory",
@@ -125,7 +118,7 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "degraded",
+     "status": "healthy",
      "advisories": 1
     },
     {
@@ -453,21 +446,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 157
+     "ms": 95
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 735
+     "ms": 870
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 104
+     "ms": 165
     }
    ],
    "id": "cme",
@@ -748,14 +741,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 238
+     "ms": 154
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 382
+     "ms": 495
     }
    ],
    "id": "bloomberg",
@@ -803,7 +796,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 276
+     "ms": 213
     }
    ],
    "id": "c9",
@@ -833,8 +826,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 501
+     "code": 200,
+     "ms": 1701
     }
    ],
    "id": "krm22",
@@ -895,11 +888,11 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 341,
+  "avgMs": 527,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 6,
+  "m365Ok": 7,
   "m365Advisories": 5,
   "maintActive": 0,
   "maintUpcoming": 0,
@@ -917,12 +910,6 @@
     "platform": "RingCentral",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-12-11T21:14:18Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1587500 \u00b7 Microsoft 365 suite: Some users may be unable to sign in using Windows Hello after installing a December Windows update"
    },
    {
     "at": "2026-12-11T20:15:55Z",
@@ -1001,6 +988,12 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
+   },
+   {
+    "at": "2026-12-08T22:30:58Z",
+    "platform": "KRM22",
+    "kind": "change",
+    "text": "Status changed: Outage \u2192 Operational"
    }
   ]
  }
