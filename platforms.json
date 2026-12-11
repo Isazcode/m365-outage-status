@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T23:00:54Z",
- "nextCheck": "2026-12-11T23:17:54Z",
+ "lastChecked": "2026-12-11T23:16:02Z",
+ "nextCheck": "2026-12-11T23:33:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 5,
    "posts": [
     {
+     "id": "IT1587173",
+     "kind": "advisory",
+     "service": "Microsoft Intune",
+     "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
+     "at": "2026-12-11T22:57:22Z"
+    },
+    {
      "id": "SP1585383",
      "kind": "advisory",
      "service": "SharePoint Online",
@@ -62,13 +69,6 @@
      "service": "Microsoft Teams",
      "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
      "at": "2026-12-11T18:42:32Z"
-    },
-    {
-     "id": "IT1587173",
-     "kind": "advisory",
-     "service": "Microsoft Intune",
-     "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
-     "at": "2026-12-11T17:41:47Z"
     },
     {
      "id": "DZ1587162",
@@ -446,14 +446,14 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 79
+     "ms": 100
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 511
+     "ms": 599
     },
     {
      "name": "CME Group website",
@@ -741,14 +741,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 56
+     "ms": 111
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 86
+     "ms": 379
     }
    ],
    "id": "bloomberg",
@@ -796,7 +796,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 137
+     "ms": 143
     }
    ],
    "id": "c9",
@@ -826,8 +826,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 940
+     "code": 202,
+     "ms": 432
     }
    ],
    "id": "krm22",
@@ -888,7 +888,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 268,
+  "avgMs": 262,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -905,6 +905,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-11T22:57:22Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "IT1587173 \u00b7 Microsoft Intune: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store"
+   },
    {
     "at": "2026-12-11T21:16:02Z",
     "platform": "RingCentral",
@@ -940,12 +946,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
-   },
-   {
-    "at": "2026-12-11T17:41:47Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "IT1587173 \u00b7 Microsoft Intune: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store"
    },
    {
     "at": "2026-12-11T11:30:56Z",
