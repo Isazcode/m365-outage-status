@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T03:45:58Z",
- "nextCheck": "2026-12-11T04:02:58Z",
+ "lastChecked": "2026-12-11T04:00:54Z",
+ "nextCheck": "2026-12-11T04:17:54Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,11 +43,11 @@
    ],
    "posts": [
     {
-     "id": "MO1587483",
+     "id": "MO1587500",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
-     "at": "2026-12-11T03:30:13Z"
+     "at": "2026-12-11T03:45:42Z"
     },
     {
      "id": "IT1587173",
@@ -431,21 +431,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 94
+     "ms": 78
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 729
+     "ms": 597
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 321
+     "ms": 186
     }
    ],
    "id": "cme",
@@ -721,14 +721,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 160
+     "ms": 126
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 470
+     "ms": 199
     }
    ],
    "id": "bloomberg",
@@ -776,7 +776,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 347
+     "ms": 194
     }
    ],
    "id": "c9",
@@ -807,7 +807,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1394
+     "ms": 910
     }
    ],
    "id": "krm22",
@@ -858,7 +858,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 502,
+  "avgMs": 327,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -876,10 +876,10 @@
   "lastM365Incident": "2026-12-09T05:38:04Z",
   "feed": [
    {
-    "at": "2026-12-11T03:30:13Z",
+    "at": "2026-12-11T03:45:42Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
-    "text": "MO1587483 \u00b7 Microsoft 365 suite: Some users may be unable to sign in using Windows Hello after installing a December Windows update"
+    "text": "MO1587500 \u00b7 Microsoft 365 suite: Some users may be unable to sign in using Windows Hello after installing a December Windows update"
    },
    {
     "at": "2026-12-11T01:19:11Z",
