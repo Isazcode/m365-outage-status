@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-11T17:15:57Z",
- "nextCheck": "2026-12-11T17:32:57Z",
+ "lastChecked": "2026-12-11T17:30:57Z",
+ "nextCheck": "2026-12-11T17:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We\u2019ve identified that a configuration deployment is causing authentication failures when applications attempt to retrieve presence information through Microsoft Graph APIs. We\u2019ve reverted the affected configuration and completed an additional deployment to extend the mitigation across affected environments. We\u2019re seeing a steady reduction in errors, although some requests continue to fail while previously issued...",
+   "note": "Our actions to reverse the impacting configuration has drastically reduced the number of failures and the majority of users are now able to retrieve presence information through Microsoft Graph APIs. We're continuing to monitor the error trends to ensure that all remaining users are mitigated.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -47,7 +47,7 @@
      "kind": "incident",
      "service": "Microsoft Teams",
      "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
-     "at": "2026-12-11T12:27:41Z"
+     "at": "2026-12-11T17:17:12Z"
     },
     {
      "id": "MO1587500",
@@ -443,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 108
+     "ms": 180
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 1198
+     "ms": 695
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 121
+     "ms": 70
     }
    ],
    "id": "cme",
@@ -733,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 180
+     "ms": 77
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 473
+     "ms": 134
     }
    ],
    "id": "bloomberg",
@@ -788,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 234
+     "ms": 190
     }
    ],
    "id": "c9",
@@ -819,7 +819,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1412
+     "ms": 989
     }
    ],
    "id": "krm22",
@@ -881,7 +881,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 532,
+  "avgMs": 333,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -899,7 +899,7 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-11T12:27:41Z",
+    "at": "2026-12-11T17:17:12Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
