@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T21:00:57Z",
- "nextCheck": "2026-12-11T21:17:57Z",
+ "lastChecked": "2026-12-11T21:16:02Z",
+ "nextCheck": "2026-12-11T21:33:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -453,21 +453,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 195
+     "ms": 57
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 632
+     "ms": 665
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 77
+     "ms": 91
     }
    ],
    "id": "cme",
@@ -506,19 +506,19 @@
    "since": "2026-11-25T22:40:12Z"
   },
   {
-   "overall": "degraded",
-   "note": "RingCentral reports issues affecting: Calls, SMS & fax.",
+   "overall": "healthy",
+   "note": "All tracked RingCentral services normal per RingCentral's status page.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-11 16:24 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
-     "status": "degraded",
+     "note": "",
+     "status": "healthy",
      "items": [
       {
        "name": "Calling - Inbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Calling - Inbound (EMEA)",
@@ -596,8 +596,8 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-11 16:24 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
-     "status": "degraded",
+     "note": "",
+     "status": "healthy",
      "items": [
       {
        "name": "SMS - Inbound (Americas)",
@@ -621,8 +621,8 @@
       },
       {
        "name": "Fax - Inbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "Fax - Inbound (EMEA)",
@@ -688,7 +688,7 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-04T06:45:55Z",
@@ -729,9 +729,14 @@
      "at": "2026-12-09T16:15:57Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-11T21:16:02Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-09T16:15:57Z"
+   "since": "2026-12-11T21:16:02Z"
   },
   {
    "overall": "healthy",
@@ -743,14 +748,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 186
+     "ms": 103
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 468
+     "ms": 333
     }
    ],
    "id": "bloomberg",
@@ -798,7 +803,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 196
+     "ms": 174
     }
    ],
    "id": "c9",
@@ -828,8 +833,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1295
+     "code": 202,
+     "ms": 455
     }
    ],
    "id": "krm22",
@@ -884,14 +889,13 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
-   "RingCentral"
+   "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 435,
+  "avgMs": 268,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -901,13 +905,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-11T20:15:55Z",
-   "from": "unknown",
+   "at": "2026-12-11T21:16:02Z",
+   "from": "degraded",
    "to": "healthy",
-   "platform": "ICE"
+   "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-11T21:16:02Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
    {
     "at": "2026-12-11T20:15:55Z",
     "platform": "ICE",
@@ -991,12 +1001,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-12-08T22:30:58Z",
-    "platform": "KRM22",
-    "kind": "change",
-    "text": "Status changed: Outage \u2192 Operational"
    }
   ]
  }
