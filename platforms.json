@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T16:16:02Z",
- "nextCheck": "2026-12-11T16:33:02Z",
+ "lastChecked": "2026-12-11T16:30:56Z",
+ "nextCheck": "2026-12-11T16:47:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -443,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 48
+     "ms": 154
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 487
+     "ms": 646
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 40
+     "ms": 122
     }
    ],
    "id": "cme",
@@ -502,7 +502,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 23:50 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
+     "note": "Calling - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-11 16:24 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
      "status": "degraded",
      "items": [
       {
@@ -586,7 +586,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-10 23:50 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
+     "note": "Fax - Inbound, Americas: A portion of customers in Ontario, Canada may be experiencing inbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-11 16:24 UTC: The underlying carrier has identified the cause of the issue and is working to determine the corrective actions needed to restore service. If you are experiencing this issue, please reach out to customer care. The next u",
      "status": "degraded",
      "items": [
       {
@@ -733,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 43
+     "ms": 182
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 78
+     "ms": 380
     }
    ],
    "id": "bloomberg",
@@ -788,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 75
+     "ms": 236
     }
    ],
    "id": "c9",
@@ -818,8 +818,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 243
+     "code": 200,
+     "ms": 1278
     }
    ],
    "id": "krm22",
@@ -881,7 +881,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 144,
+  "avgMs": 428,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
