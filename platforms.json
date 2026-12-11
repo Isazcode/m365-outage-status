@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-11T19:00:59Z",
- "nextCheck": "2026-12-11T19:17:59Z",
+ "lastChecked": "2026-12-11T19:15:54Z",
+ "nextCheck": "2026-12-11T19:32:54Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Our actions to reverse the impacting configuration has drastically reduced the number of failures and the majority of users are now able to retrieve presence information through Microsoft Graph APIs. We're continuing to monitor the error trends to ensure that all remaining users are mitigated.",
+   "note": "We're continuing to monitor the errors in our service health telemetry to ensure that all remaining users are remediated as a result of our reversion of the impacting configuration change.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 5,
    "posts": [
     {
+     "id": "TM1587951",
+     "kind": "incident",
+     "service": "Microsoft Teams",
+     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
+     "at": "2026-12-11T18:58:27Z"
+    },
+    {
      "id": "TM1577123",
      "kind": "advisory",
      "service": "Microsoft Teams",
@@ -55,13 +62,6 @@
      "service": "Microsoft Intune",
      "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
      "at": "2026-12-11T17:41:47Z"
-    },
-    {
-     "id": "TM1587951",
-     "kind": "incident",
-     "service": "Microsoft Teams",
-     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
-     "at": "2026-12-11T17:17:12Z"
     },
     {
      "id": "MO1587500",
@@ -443,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 228
+     "ms": 94
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 623
+     "ms": 591
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 148
+     "ms": 97
     }
    ],
    "id": "cme",
@@ -733,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 187
+     "ms": 86
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 466
+     "ms": 161
     }
    ],
    "id": "bloomberg",
@@ -788,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 237
+     "ms": 189
     }
    ],
    "id": "c9",
@@ -819,7 +819,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1270
+     "ms": 999
     }
    ],
    "id": "krm22",
@@ -881,7 +881,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 451,
+  "avgMs": 316,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -899,6 +899,12 @@
   "lastM365Incident": null,
   "feed": [
    {
+    "at": "2026-12-11T18:58:27Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
+   },
+   {
     "at": "2026-12-11T18:42:32Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -909,12 +915,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "IT1587173 \u00b7 Microsoft Intune: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store"
-   },
-   {
-    "at": "2026-12-11T17:17:12Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
    },
    {
     "at": "2026-12-11T11:30:56Z",
