@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-11T11:45:55Z",
- "nextCheck": "2026-12-11T12:02:55Z",
+ "lastChecked": "2026-12-11T12:00:58Z",
+ "nextCheck": "2026-12-11T12:17:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "incident",
      "service": "Microsoft Teams",
      "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
-     "at": "2026-12-11T11:38:30Z"
+     "at": "2026-12-11T11:44:21Z"
     },
     {
      "id": "MO1587500",
@@ -443,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 186
+     "ms": 245
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 578
+     "ms": 1026
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 57
+     "ms": 205
     }
    ],
    "id": "cme",
@@ -733,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 127
+     "ms": 190
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 357
+     "ms": 409
     }
    ],
    "id": "bloomberg",
@@ -788,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 143
+     "ms": 341
     }
    ],
    "id": "c9",
@@ -819,7 +819,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1017
+     "ms": 1814
     }
    ],
    "id": "krm22",
@@ -881,7 +881,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 352,
+  "avgMs": 604,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -899,7 +899,7 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-11T11:38:30Z",
+    "at": "2026-12-11T11:44:21Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
