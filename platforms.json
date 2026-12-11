@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-11T11:16:18Z",
- "nextCheck": "2026-12-11T11:33:18Z",
- "overall": "outage",
+ "lastChecked": "2026-12-11T11:30:56Z",
+ "nextCheck": "2026-12-11T11:47:56Z",
+ "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 6,
    "posts": [
+    {
+     "id": "TM1587951",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
+     "at": "2026-12-11T11:13:27Z"
+    },
     {
      "id": "MO1587500",
      "kind": "incident",
@@ -94,7 +101,7 @@
     {
      "name": "Microsoft Teams",
      "status": "healthy",
-     "advisories": 1
+     "advisories": 2
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -436,21 +443,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 72
+     "ms": 98
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 538
+     "ms": 732
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 85
+     "ms": 88
     }
    ],
    "id": "cme",
@@ -726,14 +733,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 126
+     "ms": 131
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 322
+     "ms": 190
     }
    ],
    "id": "bloomberg",
@@ -781,7 +788,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 155
+     "ms": 191
     }
    ],
    "id": "c9",
@@ -803,16 +810,16 @@
    "since": "2026-11-25T14:51:08Z"
   },
   {
-   "overall": "outage",
-   "note": "Not responding: KRM22 website. This may or may not affect the app itself.",
+   "overall": "healthy",
+   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
    "source": "Website checks (automatic)",
    "checks": [
     {
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
-     "ok": false,
-     "code": null,
-     "ms": 15029
+     "ok": true,
+     "code": 200,
+     "ms": 966
     }
    ],
    "id": "krm22",
@@ -829,7 +836,7 @@
    "statusLabel": null,
    "links": [],
    "trackers": [],
-   "autoOverall": "outage",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-06T07:46:14Z",
@@ -855,43 +862,59 @@
      "at": "2026-12-11T11:16:18Z",
      "from": "healthy",
      "to": "outage"
+    },
+    {
+     "at": "2026-12-11T11:30:56Z",
+     "from": "outage",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-11T11:16:18Z"
+   "since": "2026-12-11T11:30:56Z"
   }
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 4,
+  "platformsOk": 5,
   "issues": [
    "Microsoft 365",
-   "RingCentral",
-   "KRM22"
+   "RingCentral"
   ],
   "checksTotal": 7,
-  "checksOk": 6,
-  "avgMs": 216,
+  "checksOk": 7,
+  "avgMs": 342,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-11T11:16:18Z",
-   "from": "healthy",
-   "to": "outage",
+   "at": "2026-12-11T11:30:56Z",
+   "from": "outage",
+   "to": "healthy",
    "platform": "KRM22"
   },
   "lastM365Incident": null,
   "feed": [
    {
+    "at": "2026-12-11T11:30:56Z",
+    "platform": "KRM22",
+    "kind": "change",
+    "text": "Status changed: Outage \u2192 Operational"
+   },
+   {
     "at": "2026-12-11T11:16:18Z",
     "platform": "KRM22",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Outage"
+   },
+   {
+    "at": "2026-12-11T11:13:27Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
    },
    {
     "at": "2026-12-11T04:45:56Z",
@@ -964,18 +987,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
-   },
-   {
-    "at": "2026-12-08T15:40:46Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
-   },
-   {
-    "at": "2026-12-08T01:45:56Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Degraded \u2192 Operational"
    }
   ]
  }
