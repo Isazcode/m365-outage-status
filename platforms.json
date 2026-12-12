@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-12T04:15:59Z",
- "nextCheck": "2026-12-12T04:32:59Z",
+ "lastChecked": "2026-12-12T04:30:57Z",
+ "nextCheck": "2026-12-12T04:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 4,
+   "advisories": 5,
    "posts": [
+    {
+     "id": "EX1588968",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Users may be unable to access their Exchange Online mailboxes through multiple connection methods.",
+     "at": "2026-12-12T04:22:47Z"
+    },
     {
      "id": "TM1587951",
      "kind": "advisory",
@@ -75,7 +82,7 @@
     {
      "name": "Exchange Online / Outlook",
      "status": "healthy",
-     "advisories": 0
+     "advisories": 1
     },
     {
      "name": "Microsoft Teams",
@@ -184,111 +191,10 @@
    "since": "2026-12-11T04:45:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -317,7 +223,7 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
     {
      "at": "2026-11-26T02:45:44Z",
@@ -418,9 +324,14 @@
      "at": "2026-12-11T20:15:55Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-12T04:30:57Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-11T20:15:55Z"
+   "since": "2026-12-12T04:30:57Z"
   },
   {
    "overall": "healthy",
@@ -432,21 +343,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 87
+     "ms": 51
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 1278
+     "ms": 289
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 143
+     "ms": 37
     }
    ],
    "id": "cme",
@@ -727,14 +638,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 121
+     "ms": 45
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 500
+     "ms": 59
     }
    ],
    "id": "bloomberg",
@@ -782,7 +693,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 206
+     "ms": 89
     }
    ],
    "id": "c9",
@@ -812,8 +723,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1438
+     "code": 202,
+     "ms": 240
     }
    ],
    "id": "krm22",
@@ -868,29 +779,41 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
    "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 539,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 115,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 4,
+  "m365Advisories": 5,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-11T21:16:02Z",
-   "from": "degraded",
-   "to": "healthy",
-   "platform": "RingCentral"
+   "at": "2026-12-12T04:30:57Z",
+   "from": "healthy",
+   "to": "unknown",
+   "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-12T04:30:57Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
+   },
+   {
+    "at": "2026-12-12T04:22:47Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1588968 \u00b7 Exchange Online: Users may be unable to access their Exchange Online mailboxes through multiple connection methods."
+   },
    {
     "at": "2026-12-12T00:43:42Z",
     "platform": "Microsoft 365",
@@ -962,12 +885,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-12-08T22:30:58Z",
-    "platform": "KRM22",
-    "kind": "change",
-    "text": "Status changed: Outage \u2192 Operational"
    },
    {
     "at": "2026-12-08T22:08:08Z",
