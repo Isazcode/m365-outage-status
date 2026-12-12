@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-12T07:15:57Z",
- "nextCheck": "2026-12-12T07:32:57Z",
+ "lastChecked": "2026-12-12T07:30:57Z",
+ "nextCheck": "2026-12-12T07:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 6,
    "posts": [
+    {
+     "id": "MO1589093",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote",
+     "at": "2026-12-12T07:11:01Z"
+    },
     {
      "id": "EX1588968",
      "kind": "advisory",
@@ -112,7 +119,7 @@
     {
      "name": "M365 admin center / status page",
      "status": "healthy",
-     "advisories": 1
+     "advisories": 2
     },
     {
      "name": "Azure",
@@ -449,21 +456,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 178
+     "ms": 160
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 830
+     "ms": 726
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 111
+     "ms": 119
     }
    ],
    "id": "cme",
@@ -744,14 +751,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 192
+     "ms": 222
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 394
+     "ms": 446
     }
    ],
    "id": "bloomberg",
@@ -799,7 +806,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 242
+     "ms": 178
     }
    ],
    "id": "c9",
@@ -830,7 +837,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1353
+     "ms": 1271
     }
    ],
    "id": "krm22",
@@ -891,12 +898,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 471,
+  "avgMs": 446,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -908,6 +915,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-12T07:11:01Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1589093 \u00b7 Microsoft 365 suite: Users may experience issues with some Microsoft 365 Education features within Teams and OneNote"
+   },
    {
     "at": "2026-12-12T06:35:10Z",
     "platform": "Microsoft 365",
@@ -991,12 +1004,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-12-08T22:08:08Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
    }
   ]
  }
