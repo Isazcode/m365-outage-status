@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-12T00:45:55Z",
- "nextCheck": "2026-12-12T01:02:55Z",
+ "lastChecked": "2026-12-12T01:00:58Z",
+ "nextCheck": "2026-12-12T01:17:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 6,
    "posts": [
+    {
+     "id": "TM1587951",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
+     "at": "2026-12-12T00:43:42Z"
+    },
     {
      "id": "IT1587173",
      "kind": "advisory",
@@ -55,13 +62,6 @@
      "service": "SharePoint Online",
      "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
      "at": "2026-12-11T19:14:57Z"
-    },
-    {
-     "id": "TM1587951",
-     "kind": "incident",
-     "service": "Microsoft Teams",
-     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
-     "at": "2026-12-11T18:58:27Z"
     },
     {
      "id": "TM1577123",
@@ -93,8 +93,8 @@
     },
     {
      "name": "Microsoft Teams",
-     "status": "degraded",
-     "advisories": 1
+     "status": "healthy",
+     "advisories": 2
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -446,21 +446,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 163
+     "ms": 121
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 743
+     "ms": 736
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 181
+     "ms": 138
     }
    ],
    "id": "cme",
@@ -741,14 +741,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 143
+     "ms": 97
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 420
+     "ms": 498
     }
    ],
    "id": "bloomberg",
@@ -796,7 +796,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 251
+     "ms": 202
     }
    ],
    "id": "c9",
@@ -827,7 +827,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1109
+     "ms": 1318
     }
    ],
    "id": "krm22",
@@ -888,12 +888,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 430,
+  "avgMs": 444,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 7,
-  "m365Advisories": 5,
+  "m365Ok": 8,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -905,6 +905,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-12T00:43:42Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
+   },
    {
     "at": "2026-12-11T22:57:22Z",
     "platform": "Microsoft 365",
@@ -934,12 +940,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
-   },
-   {
-    "at": "2026-12-11T18:58:27Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
    },
    {
     "at": "2026-12-11T18:42:32Z",
