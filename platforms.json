@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-13T23:16:02Z",
- "nextCheck": "2026-12-13T23:33:02Z",
+ "lastChecked": "2026-12-13T23:30:57Z",
+ "nextCheck": "2026-12-13T23:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Users may see failures or delays while using features in multiple Microsoft 365 services.",
-     "at": "2026-12-13T22:58:39Z"
+     "at": "2026-12-13T23:18:44Z"
     },
     {
      "id": "EX1590603",
@@ -511,21 +511,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 95
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 579
+     "ms": 1023
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 99
+     "ms": 101
     }
    ],
    "id": "cme",
@@ -822,14 +822,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 136
+     "ms": 207
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 365
+     "ms": 568
     }
    ],
    "id": "bloomberg",
@@ -877,7 +877,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 136
+     "ms": 245
     }
    ],
    "id": "c9",
@@ -907,8 +907,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 431
+     "code": 200,
+     "ms": 1394
     }
    ],
    "id": "krm22",
@@ -979,7 +979,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 261,
+  "avgMs": 519,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -997,7 +997,7 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
-    "at": "2026-12-13T22:58:39Z",
+    "at": "2026-12-13T23:18:44Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services."
