@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-13T05:31:15Z",
- "nextCheck": "2026-12-13T05:48:15Z",
- "overall": "outage",
+ "lastChecked": "2026-12-13T05:45:53Z",
+ "nextCheck": "2026-12-13T06:02:53Z",
+ "overall": "healthy",
  "platforms": [
   {
    "overall": "healthy",
@@ -498,14 +498,14 @@
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 552
+     "ms": 603
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 99
+     "ms": 68
     }
    ],
    "id": "cme",
@@ -797,14 +797,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 128
+     "ms": 129
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 350
+     "ms": 265
     }
    ],
    "id": "bloomberg",
@@ -852,7 +852,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 165
+     "ms": 123
     }
    ],
    "id": "c9",
@@ -874,16 +874,16 @@
    "since": "2026-11-25T14:51:08Z"
   },
   {
-   "overall": "outage",
-   "note": "Not responding: KRM22 website. This may or may not affect the app itself.",
+   "overall": "healthy",
+   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
    "source": "Website checks (automatic)",
    "checks": [
     {
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
-     "ok": false,
-     "code": null,
-     "ms": 15068
+     "ok": true,
+     "code": 202,
+     "ms": 384
     }
    ],
    "id": "krm22",
@@ -900,7 +900,7 @@
    "statusLabel": null,
    "links": [],
    "trackers": [],
-   "autoOverall": "outage",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-06T07:46:14Z",
@@ -936,20 +936,23 @@
      "at": "2026-12-13T05:31:15Z",
      "from": "healthy",
      "to": "outage"
+    },
+    {
+     "at": "2026-12-13T05:45:53Z",
+     "from": "outage",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-13T05:31:15Z"
+   "since": "2026-12-13T05:45:53Z"
   }
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
-  "issues": [
-   "KRM22"
-  ],
+  "platformsOk": 7,
+  "issues": [],
   "checksTotal": 7,
-  "checksOk": 6,
-  "avgMs": 223,
+  "checksOk": 7,
+  "avgMs": 231,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -959,13 +962,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-13T05:31:15Z",
-   "from": "healthy",
-   "to": "outage",
+   "at": "2026-12-13T05:45:53Z",
+   "from": "outage",
+   "to": "healthy",
    "platform": "KRM22"
   },
   "lastM365Incident": "2026-12-12T10:00:53Z",
   "feed": [
+   {
+    "at": "2026-12-13T05:45:53Z",
+    "platform": "KRM22",
+    "kind": "change",
+    "text": "Status changed: Outage \u2192 Operational"
+   },
    {
     "at": "2026-12-13T05:31:15Z",
     "platform": "KRM22",
@@ -1031,12 +1040,6 @@
     "platform": "CME Direct",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-12-12T10:00:57Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Degraded \u2192 Operational"
    },
    {
     "at": "2026-12-12T10:00:53Z",
