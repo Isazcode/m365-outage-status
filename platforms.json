@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-13T23:00:57Z",
- "nextCheck": "2026-12-13T23:17:57Z",
+ "lastChecked": "2026-12-13T23:16:02Z",
+ "nextCheck": "2026-12-13T23:33:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Users may see failures or delays while using features in multiple Microsoft 365 services.",
-     "at": "2026-12-13T22:49:18Z"
+     "at": "2026-12-13T22:58:39Z"
     },
     {
      "id": "EX1590603",
@@ -511,21 +511,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 231
+     "ms": 81
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 724
+     "ms": 579
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 75
+     "ms": 99
     }
    ],
    "id": "cme",
@@ -665,7 +665,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 19:30 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 19:30 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "note": "SMS - Inbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 23:14 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 23:14 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
      "status": "degraded",
      "items": [
       {
@@ -822,14 +822,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 152
+     "ms": 136
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 516
+     "ms": 365
     }
    ],
    "id": "bloomberg",
@@ -877,7 +877,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 191
+     "ms": 136
     }
    ],
    "id": "c9",
@@ -907,8 +907,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1367
+     "code": 202,
+     "ms": 431
     }
    ],
    "id": "krm22",
@@ -979,7 +979,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 465,
+  "avgMs": 261,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -997,7 +997,7 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
-    "at": "2026-12-13T22:49:18Z",
+    "at": "2026-12-13T22:58:39Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services."
