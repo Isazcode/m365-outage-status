@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-13T08:15:53Z",
- "nextCheck": "2026-12-13T08:32:53Z",
+ "lastChecked": "2026-12-13T08:31:01Z",
+ "nextCheck": "2026-12-13T08:48:01Z",
  "overall": "healthy",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "0 incidents. 7 advisories open (minor notices) on Exchange Online, Microsoft Teams, SharePoint Online, Planner, M365 admin center.",
-   "advisories": 7,
+   "note": "0 incidents. 6 advisories open (minor notices) on Microsoft Teams, SharePoint Online, Planner, M365 admin center.",
+   "advisories": 6,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-12T10:00:53Z",
    "id": "m365",
@@ -42,13 +42,6 @@
     ]
    ],
    "posts": [
-    {
-     "id": "EX1590166",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Potential issues accessing mailboxes via one or more connection methods",
-     "at": "2026-12-13T07:21:48Z"
-    },
     {
      "id": "MO1589093",
      "kind": "advisory",
@@ -96,7 +89,7 @@
     {
      "name": "Exchange Online / Outlook",
      "status": "healthy",
-     "advisories": 1
+     "advisories": 0
     },
     {
      "name": "Microsoft Teams",
@@ -498,21 +491,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 55
+     "ms": 618
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 487
+     "ms": 619
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 134
+     "ms": 108
     }
    ],
    "id": "cme",
@@ -804,14 +797,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 46
+     "ms": 214
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 129
+     "ms": 461
     }
    ],
    "id": "bloomberg",
@@ -859,7 +852,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 150
+     "ms": 214
     }
    ],
    "id": "c9",
@@ -890,7 +883,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 879
+     "ms": 1289
     }
    ],
    "id": "krm22",
@@ -959,12 +952,12 @@
   "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 268,
+  "avgMs": 503,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 7,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -976,12 +969,6 @@
   },
   "lastM365Incident": "2026-12-12T10:00:53Z",
   "feed": [
-   {
-    "at": "2026-12-13T07:21:48Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1590166 \u00b7 Exchange Online: Potential issues accessing mailboxes via one or more connection methods"
-   },
    {
     "at": "2026-12-13T06:53:03Z",
     "platform": "Microsoft 365",
@@ -1065,6 +1052,12 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1587951 \u00b7 Microsoft Teams: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs"
+   },
+   {
+    "at": "2026-12-11T19:14:57Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
    }
   ]
  }
