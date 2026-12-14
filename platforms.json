@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T08:30:58Z",
- "nextCheck": "2026-12-14T08:47:58Z",
+ "lastChecked": "2026-12-14T08:45:58Z",
+ "nextCheck": "2026-12-14T09:02:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,14 @@
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-14T08:25:09Z"
+     "at": "2026-12-14T08:35:04Z"
+    },
+    {
+     "id": "MO1590653",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may see failures or delays while using features in multiple Microsoft 365 services",
+     "at": "2026-12-14T08:30:02Z"
     },
     {
      "id": "EX1591002",
@@ -62,13 +69,6 @@
      "service": "Microsoft Teams",
      "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
      "at": "2026-12-14T08:07:21Z"
-    },
-    {
-     "id": "MO1590653",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Users may see failures or delays while using features in multiple Microsoft 365 services",
-     "at": "2026-12-14T05:57:39Z"
     },
     {
      "id": "EX1590603",
@@ -525,21 +525,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 56
+     "ms": 261
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 397
+     "ms": 898
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 72
+     "ms": 128
     }
    ],
    "id": "cme",
@@ -836,14 +836,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 36
+     "ms": 149
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 74
+     "ms": 261
     }
    ],
    "id": "bloomberg",
@@ -891,7 +891,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 93
+     "ms": 179
     }
    ],
    "id": "c9",
@@ -921,8 +921,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 255
+     "code": 200,
+     "ms": 1490
     }
    ],
    "id": "krm22",
@@ -993,7 +993,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 140,
+  "avgMs": 480,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1011,10 +1011,16 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
-    "at": "2026-12-14T08:25:09Z",
+    "at": "2026-12-14T08:35:04Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
+   {
+    "at": "2026-12-14T08:30:02Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services"
    },
    {
     "at": "2026-12-14T08:08:39Z",
@@ -1027,12 +1033,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
-   },
-   {
-    "at": "2026-12-14T05:57:39Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services"
    },
    {
     "at": "2026-12-14T00:58:12Z",
