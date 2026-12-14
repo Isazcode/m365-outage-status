@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-14T15:46:04Z",
- "nextCheck": "2026-12-14T16:03:04Z",
+ "lastChecked": "2026-12-14T16:00:57Z",
+ "nextCheck": "2026-12-14T16:17:57Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We\u2019ve identified a network-level issue in West Europe impacting multiple Microsoft 365 services. We\u2019re reviewing diagnostics to isolate the root cause, and in parallel, we\u2019re reviewing failover options to mitigate impact.",
+   "note": "We're working to isolate the full scope of impact, and will continue to update the 'More info' section with specific impacts once identified. Next update by: Monday, December 14, 2026, at 5:30 PM UTC This quick update is designed to give the latest information on this issue.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,18 +43,18 @@
    "advisories": 9,
    "posts": [
     {
+     "id": "MO1591835",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Some users may be unable to access multiple Microsoft 365 services ",
+     "at": "2026-12-14T15:51:47Z"
+    },
+    {
      "id": "EX1591961",
      "kind": "advisory",
      "service": "Exchange Online",
      "title": "Some users may incorrectly see PM.File items when searching in Outlook on the web ",
      "at": "2026-12-14T15:15:47Z"
-    },
-    {
-     "id": "MO1591835",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Some users may be unable to access multiple Microsoft 365 services ",
-     "at": "2026-12-14T14:50:39Z"
     },
     {
      "id": "EX1591002",
@@ -540,21 +540,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 123
+     "ms": 170
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 768
+     "ms": 901
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 345
     }
    ],
    "id": "cme",
@@ -604,8 +604,8 @@
    "since": "2026-12-12T13:30:55Z"
   },
   {
-   "overall": "degraded",
-   "note": "RingCentral reports issues affecting: SMS & fax.",
+   "overall": "healthy",
+   "note": "All tracked RingCentral services normal per RingCentral's status page.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
@@ -694,13 +694,13 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-14 10:25 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-14 10:25 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
-     "status": "degraded",
+     "note": "",
+     "status": "healthy",
      "items": [
       {
        "name": "SMS - Inbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "SMS - Inbound (EMEA)",
@@ -709,8 +709,8 @@
       },
       {
        "name": "SMS - Outbound (Americas)",
-       "label": "Warning",
-       "status": "degraded"
+       "label": "Good",
+       "status": "healthy"
       },
       {
        "name": "SMS - Outbound (EMEA)",
@@ -786,7 +786,7 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-04T06:45:55Z",
@@ -837,9 +837,14 @@
      "at": "2026-12-13T19:30:54Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-14T16:00:57Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-13T19:30:54Z"
+   "since": "2026-12-14T16:00:57Z"
   },
   {
    "overall": "healthy",
@@ -851,14 +856,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 102
+     "ms": 151
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 425
+     "ms": 317
     }
    ],
    "id": "bloomberg",
@@ -906,7 +911,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 326
+     "ms": 292
     }
    ],
    "id": "c9",
@@ -937,7 +942,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1429
+     "ms": 1551
     }
    ],
    "id": "krm22",
@@ -1002,14 +1007,13 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
-   "RingCentral"
+   "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 464,
+  "avgMs": 532,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1019,13 +1023,25 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-14T15:01:04Z",
-   "from": "unknown",
+   "at": "2026-12-14T16:00:57Z",
+   "from": "degraded",
    "to": "healthy",
-   "platform": "ICE"
+   "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T16:00:57Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
+   {
+    "at": "2026-12-14T15:51:47Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1591835 \u00b7 Microsoft 365 suite: Some users may be unable to access multiple Microsoft 365 services "
+   },
    {
     "at": "2026-12-14T15:15:47Z",
     "platform": "Microsoft 365",
@@ -1037,12 +1053,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-14T14:50:39Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1591835 \u00b7 Microsoft 365 suite: Some users may be unable to access multiple Microsoft 365 services "
    },
    {
     "at": "2026-12-14T14:30:58Z",
@@ -1109,12 +1119,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-13T11:00:57Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Degraded"
    }
   ]
  }
