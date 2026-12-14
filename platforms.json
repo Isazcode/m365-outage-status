@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T18:15:58Z",
- "nextCheck": "2026-12-14T18:32:58Z",
+ "lastChecked": "2026-12-14T18:30:57Z",
+ "nextCheck": "2026-12-14T18:47:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -42,6 +42,13 @@
    ],
    "advisories": 9,
    "posts": [
+    {
+     "id": "MO1592114",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Admins may be unable to export multiple usage reports from the Microsoft 365 admin center",
+     "at": "2026-12-14T18:14:56Z"
+    },
     {
      "id": "TM1577123",
      "kind": "advisory",
@@ -90,13 +97,6 @@
      "service": "Exchange Online",
      "title": "Some users may experience incomplete or delayed syncs when using Outlook mobile sync",
      "at": "2026-12-14T00:58:12Z"
-    },
-    {
-     "id": "TM1587951",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
-     "at": "2026-12-12T00:43:42Z"
     }
    ],
    "services": [
@@ -108,7 +108,7 @@
     {
      "name": "Microsoft Teams",
      "status": "healthy",
-     "advisories": 4
+     "advisories": 3
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -133,7 +133,7 @@
     {
      "name": "M365 admin center / status page",
      "status": "degraded",
-     "advisories": 1
+     "advisories": 2
     },
     {
      "name": "Azure",
@@ -540,21 +540,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 154
+     "ms": 285
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 611
+     "ms": 799
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 70
+     "ms": 129
     }
    ],
    "id": "cme",
@@ -856,14 +856,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 94
+     "ms": 131
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 120
+     "ms": 322
     }
    ],
    "id": "bloomberg",
@@ -911,7 +911,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 152
+     "ms": 219
     }
    ],
    "id": "c9",
@@ -941,8 +941,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 342
+     "code": 200,
+     "ms": 1279
     }
    ],
    "id": "krm22",
@@ -1013,7 +1013,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 220,
+  "avgMs": 452,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1030,6 +1030,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T18:14:56Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1592114 \u00b7 Microsoft 365 suite: Admins may be unable to export multiple usage reports from the Microsoft 365 admin center"
+   },
    {
     "at": "2026-12-14T17:23:30Z",
     "platform": "Microsoft 365",
@@ -1113,12 +1119,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-13T15:16:01Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    }
   ]
  }
