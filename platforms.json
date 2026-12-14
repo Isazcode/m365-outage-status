@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-14T20:46:07Z",
- "nextCheck": "2026-12-14T21:03:07Z",
- "overall": "degraded",
+ "lastChecked": "2026-12-14T21:01:11Z",
+ "nextCheck": "2026-12-14T21:18:11Z",
+ "overall": "outage",
  "platforms": [
   {
    "overall": "degraded",
@@ -540,21 +540,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 140
+     "ms": 122
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 625
+     "ms": 634
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 197
+     "ms": 122
     }
    ],
    "id": "cme",
@@ -856,14 +856,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 121
+     "ms": 182
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 384
+     "ms": 440
     }
    ],
    "id": "bloomberg",
@@ -911,7 +911,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 122
+     "ms": 230
     }
    ],
    "id": "c9",
@@ -933,16 +933,16 @@
    "since": "2026-11-25T14:51:08Z"
   },
   {
-   "overall": "healthy",
-   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
+   "overall": "outage",
+   "note": "Not responding: KRM22 website. This may or may not affect the app itself.",
    "source": "Website checks (automatic)",
    "checks": [
     {
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
-     "ok": true,
-     "code": 202,
-     "ms": 432
+     "ok": false,
+     "code": null,
+     "ms": 15138
     }
    ],
    "id": "krm22",
@@ -959,7 +959,7 @@
    "statusLabel": null,
    "links": [],
    "trackers": [],
-   "autoOverall": "healthy",
+   "autoOverall": "outage",
    "history": [
     {
      "at": "2026-12-06T07:46:14Z",
@@ -1000,19 +1000,25 @@
      "at": "2026-12-13T05:45:53Z",
      "from": "outage",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-14T21:01:11Z",
+     "from": "healthy",
+     "to": "outage"
     }
    ],
-   "since": "2026-12-13T05:45:53Z"
+   "since": "2026-12-14T21:01:11Z"
   }
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
-   "Microsoft 365"
+   "Microsoft 365",
+   "KRM22"
   ],
   "checksTotal": 7,
-  "checksOk": 7,
+  "checksOk": 6,
   "avgMs": 288,
   "iceTotal": 13,
   "iceOk": 13,
@@ -1023,13 +1029,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-14T16:00:57Z",
-   "from": "degraded",
-   "to": "healthy",
-   "platform": "RingCentral"
+   "at": "2026-12-14T21:01:11Z",
+   "from": "healthy",
+   "to": "outage",
+   "platform": "KRM22"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T21:01:11Z",
+    "platform": "KRM22",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Outage"
+   },
    {
     "at": "2026-12-14T19:45:11Z",
     "platform": "Microsoft 365",
@@ -1113,12 +1125,6 @@
     "platform": "RingCentral",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Degraded"
-   },
-   {
-    "at": "2026-12-13T15:30:55Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    }
   ]
  }
