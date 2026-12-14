@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T21:30:54Z",
- "nextCheck": "2026-12-14T21:47:54Z",
+ "lastChecked": "2026-12-14T21:45:59Z",
+ "nextCheck": "2026-12-14T22:02:59Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -540,21 +540,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 510
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 565
+     "ms": 901
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 49
+     "ms": 105
     }
    ],
    "id": "cme",
@@ -604,8 +604,8 @@
    "since": "2026-12-12T13:30:55Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked RingCentral services normal per RingCentral's status page.",
+   "overall": "degraded",
+   "note": "RingCentral reports issues affecting: Phones & app.",
    "source": "RingCentral status page (automatic)",
    "components": [
     {
@@ -647,13 +647,13 @@
     },
     {
      "name": "Phones & app",
-     "note": "Desk phones, the RingCentral app (softphone), team messaging and video.",
-     "status": "healthy",
+     "note": "Phones - Deskphone, Americas: A portion of customers may be experiencing registration issues with Poly Edge devices. Latest update 2026-12-14 21:41 UTC: RingCentral Operations teams are investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hou",
+     "status": "degraded",
      "items": [
       {
        "name": "Phones - Deskphone (Americas)",
-       "label": "Good",
-       "status": "healthy"
+       "label": "Warning",
+       "status": "degraded"
       },
       {
        "name": "Phones - Deskphone (EMEA)",
@@ -786,7 +786,7 @@
      "https://statusgator.com/services/ringcentral"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-12-04T06:45:55Z",
@@ -842,9 +842,14 @@
      "at": "2026-12-14T16:00:57Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-14T21:45:59Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-12-14T16:00:57Z"
+   "since": "2026-12-14T21:45:59Z"
   },
   {
    "overall": "healthy",
@@ -856,14 +861,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 68
+     "ms": 119
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 132
+     "ms": 536
     }
    ],
    "id": "bloomberg",
@@ -911,7 +916,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 222
+     "ms": 191
     }
    ],
    "id": "c9",
@@ -942,7 +947,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1005
+     "ms": 1458
     }
    ],
    "id": "krm22",
@@ -1017,13 +1022,14 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
-   "Microsoft 365"
+   "Microsoft 365",
+   "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 303,
+  "avgMs": 545,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1033,13 +1039,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-14T21:15:56Z",
-   "from": "outage",
-   "to": "healthy",
-   "platform": "KRM22"
+   "at": "2026-12-14T21:45:59Z",
+   "from": "healthy",
+   "to": "degraded",
+   "platform": "RingCentral"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T21:45:59Z",
+    "platform": "RingCentral",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
+   },
    {
     "at": "2026-12-14T21:15:56Z",
     "platform": "KRM22",
@@ -1123,12 +1135,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591302 \u00b7 Microsoft Teams: Some users may be intermittently unable to use the Teams Export APIs"
-   },
-   {
-    "at": "2026-12-13T20:30:58Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Degraded \u2192 Operational"
    }
   ]
  }
