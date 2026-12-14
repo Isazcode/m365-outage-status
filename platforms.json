@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T13:45:56Z",
- "nextCheck": "2026-12-14T14:02:56Z",
+ "lastChecked": "2026-12-14T14:00:57Z",
+ "nextCheck": "2026-12-14T14:17:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,14 +40,21 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 8,
+   "advisories": 9,
    "posts": [
+    {
+     "id": "IT1591859",
+     "kind": "advisory",
+     "service": "Microsoft Intune",
+     "title": "Some users may encounter delays receiving policies on their Microsoft Intune devices",
+     "at": "2026-12-14T13:43:30Z"
+    },
     {
      "id": "MO1591835",
      "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to access the Microsoft 365 admin center or SharePoint Online",
-     "at": "2026-12-14T13:36:37Z"
+     "at": "2026-12-14T13:40:35Z"
     },
     {
      "id": "EX1591002",
@@ -90,13 +97,6 @@
      "service": "Microsoft Teams",
      "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
      "at": "2026-12-12T00:43:42Z"
-    },
-    {
-     "id": "SP1585383",
-     "kind": "advisory",
-     "service": "SharePoint Online",
-     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
-     "at": "2026-12-11T19:14:57Z"
     }
    ],
    "services": [
@@ -143,7 +143,7 @@
     {
      "name": "Intune",
      "status": "healthy",
-     "advisories": 0
+     "advisories": 1
     }
    ],
    "autoOverall": "degraded",
@@ -530,21 +530,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 183
+     "ms": 94
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 594
+     "ms": 591
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 127
+     "ms": 62
     }
    ],
    "id": "cme",
@@ -841,14 +841,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 162
+     "ms": 103
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 431
+     "ms": 395
     }
    ],
    "id": "bloomberg",
@@ -896,7 +896,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 173
+     "ms": 214
     }
    ],
    "id": "c9",
@@ -926,8 +926,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 502
+     "code": 200,
+     "ms": 1367
     }
    ],
    "id": "krm22",
@@ -999,12 +999,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 310,
+  "avgMs": 403,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 8,
+  "m365Advisories": 9,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1017,7 +1017,13 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-14T13:36:37Z",
+    "at": "2026-12-14T13:43:30Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "IT1591859 \u00b7 Microsoft Intune: Some users may encounter delays receiving policies on their Microsoft Intune devices"
+   },
+   {
+    "at": "2026-12-14T13:40:35Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1591835 \u00b7 Microsoft 365 suite: Some users may be unable to access the Microsoft 365 admin center or SharePoint Online"
@@ -1099,12 +1105,6 @@
     "platform": "KRM22",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Outage"
-   },
-   {
-    "at": "2026-12-12T22:00:53Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    }
   ]
  }
