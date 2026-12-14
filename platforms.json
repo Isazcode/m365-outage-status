@@ -1,14 +1,13 @@
 {
- "lastChecked": "2026-12-14T11:45:56Z",
- "nextCheck": "2026-12-14T12:02:56Z",
+ "lastChecked": "2026-12-14T12:00:56Z",
+ "nextCheck": "2026-12-14T12:17:56Z",
  "overall": "degraded",
  "platforms": [
   {
-   "overall": "healthy",
-   "note": "0 incidents. 9 advisories open (minor notices) on Exchange Online, Microsoft Teams, SharePoint Online, M365 admin center.",
-   "advisories": 9,
+   "overall": "degraded",
+   "note": "We've identified that a recent service-side update introduced a code error. We've developed a fix for this issue and are in the process of verifying and validating it before deploying to the larger impacted area. We anticipate having a deployment schedule at our next communication time.",
    "source": "Microsoft 365 tab",
-   "lastIncident": "2026-12-13T20:16:52Z",
+   "lastIncident": null,
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -41,27 +40,28 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
+   "advisories": 8,
    "posts": [
+    {
+     "id": "EX1591002",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
+     "at": "2026-12-14T11:51:29Z"
+    },
+    {
+     "id": "MO1588495",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
+     "at": "2026-12-14T11:41:02Z"
+    },
     {
      "id": "TM1591266",
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
      "at": "2026-12-14T09:50:58Z"
-    },
-    {
-     "id": "EX1591002",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
-     "at": "2026-12-14T09:45:51Z"
-    },
-    {
-     "id": "MO1588495",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-14T08:54:51Z"
     },
     {
      "id": "TM1591302",
@@ -132,8 +132,8 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "healthy",
-     "advisories": 2
+     "status": "degraded",
+     "advisories": 1
     },
     {
      "name": "Azure",
@@ -146,7 +146,7 @@
      "advisories": 0
     }
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "degraded",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -222,9 +222,14 @@
      "at": "2026-12-13T20:30:58Z",
      "from": "degraded",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-14T12:00:56Z",
+     "from": "healthy",
+     "to": "degraded"
     }
    ],
-   "since": "2026-12-13T20:30:58Z"
+   "since": "2026-12-14T12:00:56Z"
   },
   {
    "overall": "healthy",
@@ -525,21 +530,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 105
+     "ms": 124
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 761
+     "ms": 886
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 72
+     "ms": 121
     }
    ],
    "id": "cme",
@@ -836,14 +841,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 131
+     "ms": 212
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 444
+     "ms": 349
     }
    ],
    "id": "bloomberg",
@@ -891,7 +896,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 181
+     "ms": 250
     }
    ],
    "id": "c9",
@@ -922,7 +927,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1405
+     "ms": 1253
     }
    ],
    "id": "krm22",
@@ -987,46 +992,53 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
+   "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 442,
+  "avgMs": 456,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 8,
-  "m365Advisories": 9,
+  "m365Ok": 7,
+  "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-13T20:30:58Z",
-   "from": "degraded",
-   "to": "healthy",
+   "at": "2026-12-14T12:00:56Z",
+   "from": "healthy",
+   "to": "degraded",
    "platform": "Microsoft 365"
   },
-  "lastM365Incident": "2026-12-13T20:16:52Z",
+  "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-14T09:50:58Z",
+    "at": "2026-12-14T12:00:56Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Degraded"
    },
    {
-    "at": "2026-12-14T09:45:51Z",
+    "at": "2026-12-14T11:51:29Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1591002 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods"
    },
    {
-    "at": "2026-12-14T08:54:51Z",
+    "at": "2026-12-14T11:41:02Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
+   {
+    "at": "2026-12-14T09:50:58Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
    },
    {
     "at": "2026-12-14T08:43:56Z",
@@ -1045,12 +1057,6 @@
     "platform": "Microsoft 365",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-12-13T20:16:52Z",
-    "platform": "Microsoft 365",
-    "kind": "resolved",
-    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-12-13T19:30:54Z",
