@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T03:00:57Z",
- "nextCheck": "2026-12-14T03:17:57Z",
+ "lastChecked": "2026-12-14T03:15:57Z",
+ "nextCheck": "2026-12-14T03:32:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -511,21 +511,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 76
+     "ms": 122
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 472
+     "ms": 1016
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 41
+     "ms": 85
     }
    ],
    "id": "cme",
@@ -665,7 +665,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "SMS - Inbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 23:14 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-13 23:14 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
+     "note": "SMS - Inbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-14 03:03 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w SMS - Outbound, Americas: A portion of customers in the United States may be experiencing delayed or failed SMS messages due to an underlying carrier issue. Latest update 2026-12-14 03:03 UTC: The underlying carrier is investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or w",
      "status": "degraded",
      "items": [
       {
@@ -822,14 +822,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 116
+     "ms": 129
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 168
+     "ms": 499
     }
    ],
    "id": "bloomberg",
@@ -877,7 +877,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 135
+     "ms": 282
     }
    ],
    "id": "c9",
@@ -907,8 +907,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 885
+     "code": 202,
+     "ms": 531
     }
    ],
    "id": "krm22",
@@ -979,7 +979,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 270,
+  "avgMs": 380,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
