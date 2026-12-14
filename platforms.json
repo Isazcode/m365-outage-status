@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T02:00:55Z",
- "nextCheck": "2026-12-14T02:17:55Z",
+ "lastChecked": "2026-12-14T02:15:57Z",
+ "nextCheck": "2026-12-14T02:32:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,18 +43,18 @@
    ],
    "posts": [
     {
+     "id": "MO1590653",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may see failures or delays while using features in multiple Microsoft 365 services.",
+     "at": "2026-12-14T01:55:32Z"
+    },
+    {
      "id": "EX1590603",
      "kind": "advisory",
      "service": "Exchange Online",
      "title": "Some users may experience incomplete or delayed syncs when using Outlook mobile sync",
      "at": "2026-12-14T00:58:12Z"
-    },
-    {
-     "id": "MO1590653",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Users may see failures or delays while using features in multiple Microsoft 365 services.",
-     "at": "2026-12-13T23:18:44Z"
     },
     {
      "id": "TM1587951",
@@ -511,21 +511,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 50
+     "ms": 120
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 722
+     "ms": 650
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 64
+     "ms": 65
     }
    ],
    "id": "cme",
@@ -822,14 +822,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 96
+     "ms": 117
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 273
+     "ms": 438
     }
    ],
    "id": "bloomberg",
@@ -877,7 +877,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 154
+     "ms": 145
     }
    ],
    "id": "c9",
@@ -907,8 +907,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1496
+     "code": 202,
+     "ms": 481
     }
    ],
    "id": "krm22",
@@ -979,7 +979,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 407,
+  "avgMs": 288,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -997,16 +997,16 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
+    "at": "2026-12-14T01:55:32Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services."
+   },
+   {
     "at": "2026-12-14T00:58:12Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1590603 \u00b7 Exchange Online: Some users may experience incomplete or delayed syncs when using Outlook mobile sync"
-   },
-   {
-    "at": "2026-12-13T23:18:44Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1590653 \u00b7 Microsoft 365 suite: Users may see failures or delays while using features in multiple Microsoft 365 services."
    },
    {
     "at": "2026-12-13T20:30:58Z",
