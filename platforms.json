@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-14T22:30:57Z",
- "nextCheck": "2026-12-14T22:47:57Z",
+ "lastChecked": "2026-12-14T22:45:56Z",
+ "nextCheck": "2026-12-14T23:02:56Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Our efforts to internally validate our fix prior to its rollout are progressing as expected. We\u2019ll aim to provide an estimated time to deployment at our next scheduled update.",
+   "note": "We\u2019re continuing our efforts to validate a workaround, which we\u2019ll communicate via the Message Center once we\u2019ve confirmed its efficacy. In our next scheduled update, we'll aim to confirm an estimated timeline to publish the workaround.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -40,21 +40,28 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 9,
+   "advisories": 8,
    "posts": [
+    {
+     "id": "MO1557494",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
+     "at": "2026-12-14T22:38:07Z"
+    },
+    {
+     "id": "SP1585383",
+     "kind": "incident",
+     "service": "SharePoint Online",
+     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
+     "at": "2026-12-14T22:38:00Z"
+    },
     {
      "id": "MO1588495",
      "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
      "at": "2026-12-14T19:45:11Z"
-    },
-    {
-     "id": "SP1585383",
-     "kind": "advisory",
-     "service": "SharePoint Online",
-     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
-     "at": "2026-12-14T18:33:28Z"
     },
     {
      "id": "MO1592114",
@@ -90,13 +97,6 @@
      "service": "Exchange Online",
      "title": "Some users may incorrectly see PM.File items when searching in Outlook on the web ",
      "at": "2026-12-14T15:15:47Z"
-    },
-    {
-     "id": "EX1591002",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
-     "at": "2026-12-14T13:12:36Z"
     }
    ],
    "services": [
@@ -112,8 +112,8 @@
     },
     {
      "name": "SharePoint Online / OneDrive",
-     "status": "healthy",
-     "advisories": 1
+     "status": "degraded",
+     "advisories": 0
     },
     {
      "name": "Microsoft 365 Copilot",
@@ -232,111 +232,10 @@
    "since": "2026-12-14T12:00:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -365,7 +264,7 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
     {
      "at": "2026-11-26T02:45:44Z",
@@ -526,9 +425,14 @@
      "at": "2026-12-14T15:01:04Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-14T22:45:56Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-14T15:01:04Z"
+   "since": "2026-12-14T22:45:56Z"
   },
   {
    "overall": "healthy",
@@ -540,21 +444,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 141
+     "ms": 179
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 527
+     "ms": 628
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 87
+     "ms": 132
     }
    ],
    "id": "cme",
@@ -861,14 +765,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 170
+     "ms": 232
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 512
+     "ms": 449
     }
    ],
    "id": "bloomberg",
@@ -916,7 +820,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 238
+     "ms": 257
     }
    ],
    "id": "c9",
@@ -947,7 +851,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1267
+     "ms": 1404
     }
    ],
    "id": "krm22",
@@ -1022,30 +926,48 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 4,
   "issues": [
    "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 420,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 468,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
-  "m365Ok": 6,
-  "m365Advisories": 9,
+  "m365Ok": 5,
+  "m365Advisories": 8,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-14T21:45:59Z",
+   "at": "2026-12-14T22:45:56Z",
    "from": "healthy",
-   "to": "degraded",
-   "platform": "RingCentral"
+   "to": "unknown",
+   "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T22:45:56Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
+   },
+   {
+    "at": "2026-12-14T22:38:07Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1557494 \u00b7 Microsoft 365 suite: Some users may be unable to view organization information in multiple Microsoft 365 services"
+   },
+   {
+    "at": "2026-12-14T22:38:00Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
+   },
    {
     "at": "2026-12-14T21:45:59Z",
     "platform": "RingCentral",
@@ -1069,12 +991,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
-   },
-   {
-    "at": "2026-12-14T18:33:28Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
    },
    {
     "at": "2026-12-14T18:27:07Z",
@@ -1123,18 +1039,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-14T13:12:36Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1591002 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods"
-   },
-   {
-    "at": "2026-12-14T12:00:56Z",
-    "platform": "Microsoft 365",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Degraded"
    }
   ]
  }
