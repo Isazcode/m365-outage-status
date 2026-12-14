@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T18:30:57Z",
- "nextCheck": "2026-12-14T18:47:57Z",
+ "lastChecked": "2026-12-14T18:45:55Z",
+ "nextCheck": "2026-12-14T19:02:55Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,11 +43,18 @@
    "advisories": 9,
    "posts": [
     {
+     "id": "SP1585383",
+     "kind": "advisory",
+     "service": "SharePoint Online",
+     "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
+     "at": "2026-12-14T18:33:28Z"
+    },
+    {
      "id": "MO1592114",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Admins may be unable to export multiple usage reports from the Microsoft 365 admin center",
-     "at": "2026-12-14T18:14:56Z"
+     "at": "2026-12-14T18:27:07Z"
     },
     {
      "id": "TM1577123",
@@ -90,13 +97,6 @@
      "service": "Microsoft Teams",
      "title": "Some users may be intermittently unable to use the Teams Export APIs",
      "at": "2026-12-14T08:43:56Z"
-    },
-    {
-     "id": "EX1590603",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Some users may experience incomplete or delayed syncs when using Outlook mobile sync",
-     "at": "2026-12-14T00:58:12Z"
     }
    ],
    "services": [
@@ -540,21 +540,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 285
+     "ms": 97
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 799
+     "ms": 800
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 129
+     "ms": 100
     }
    ],
    "id": "cme",
@@ -856,14 +856,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 131
+     "ms": 110
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 322
+     "ms": 205
     }
    ],
    "id": "bloomberg",
@@ -911,7 +911,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 219
+     "ms": 205
     }
    ],
    "id": "c9",
@@ -942,7 +942,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1279
+     "ms": 1036
     }
    ],
    "id": "krm22",
@@ -1013,7 +1013,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 452,
+  "avgMs": 364,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1031,7 +1031,13 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-14T18:14:56Z",
+    "at": "2026-12-14T18:33:28Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
+   },
+   {
+    "at": "2026-12-14T18:27:07Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1592114 \u00b7 Microsoft 365 suite: Admins may be unable to export multiple usage reports from the Microsoft 365 admin center"
@@ -1095,12 +1101,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591302 \u00b7 Microsoft Teams: Some users may be intermittently unable to use the Teams Export APIs"
-   },
-   {
-    "at": "2026-12-14T00:58:12Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1590603 \u00b7 Exchange Online: Some users may experience incomplete or delayed syncs when using Outlook mobile sync"
    },
    {
     "at": "2026-12-13T20:30:58Z",
