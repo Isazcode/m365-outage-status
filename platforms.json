@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T23:00:56Z",
- "nextCheck": "2026-12-14T23:17:56Z",
+ "lastChecked": "2026-12-14T23:15:56Z",
+ "nextCheck": "2026-12-14T23:32:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,20 @@
    "advisories": 8,
    "posts": [
     {
+     "id": "TM1591266",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
+     "at": "2026-12-14T23:07:58Z"
+    },
+    {
+     "id": "MO1592114",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Admins may be unable to export multiple usage reports from the Microsoft 365 admin center",
+     "at": "2026-12-14T23:01:38Z"
+    },
+    {
      "id": "MO1557494",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
@@ -64,13 +78,6 @@
      "at": "2026-12-14T19:45:11Z"
     },
     {
-     "id": "MO1592114",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Admins may be unable to export multiple usage reports from the Microsoft 365 admin center",
-     "at": "2026-12-14T18:27:07Z"
-    },
-    {
      "id": "CW1591177",
      "kind": "incident",
      "service": "Microsoft 365 Copilot Chat",
@@ -83,13 +90,6 @@
      "service": "Microsoft Teams",
      "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
      "at": "2026-12-14T17:23:30Z"
-    },
-    {
-     "id": "TM1591266",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
-     "at": "2026-12-14T17:14:10Z"
     },
     {
      "id": "EX1591961",
@@ -550,21 +550,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 158
+     "ms": 189
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 672
+     "ms": 766
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 47
+     "ms": 158
     }
    ],
    "id": "cme",
@@ -871,14 +871,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 46
+     "ms": 159
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 89
+     "ms": 495
     }
    ],
    "id": "bloomberg",
@@ -926,7 +926,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 86
+     "ms": 198
     }
    ],
    "id": "c9",
@@ -957,7 +957,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 948
+     "ms": 1290
     }
    ],
    "id": "krm22",
@@ -1039,7 +1039,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 292,
+  "avgMs": 465,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1056,6 +1056,18 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-14T23:07:58Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
+   {
+    "at": "2026-12-14T23:01:38Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1592114 \u00b7 Microsoft 365 suite: Admins may be unable to export multiple usage reports from the Microsoft 365 admin center"
+   },
    {
     "at": "2026-12-14T23:00:56Z",
     "platform": "ICE",
@@ -1105,12 +1117,6 @@
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
-    "at": "2026-12-14T18:27:07Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1592114 \u00b7 Microsoft 365 suite: Admins may be unable to export multiple usage reports from the Microsoft 365 admin center"
-   },
-   {
     "at": "2026-12-14T17:34:21Z",
     "platform": "Microsoft 365",
     "kind": "incident",
@@ -1121,12 +1127,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
-   },
-   {
-    "at": "2026-12-14T17:14:10Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
    },
    {
     "at": "2026-12-14T16:00:57Z",
