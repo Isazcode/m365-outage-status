@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T08:15:56Z",
- "nextCheck": "2026-12-14T08:32:56Z",
+ "lastChecked": "2026-12-14T08:30:58Z",
+ "nextCheck": "2026-12-14T08:47:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    ],
    "posts": [
     {
+     "id": "MO1588495",
+     "kind": "advisory",
+     "service": "Microsoft 365 suite",
+     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
+     "at": "2026-12-14T08:25:09Z"
+    },
+    {
      "id": "EX1591002",
      "kind": "advisory",
      "service": "Exchange Online",
@@ -55,13 +62,6 @@
      "service": "Microsoft Teams",
      "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
      "at": "2026-12-14T08:07:21Z"
-    },
-    {
-     "id": "MO1591178",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-14T08:01:22Z"
     },
     {
      "id": "MO1590653",
@@ -525,21 +525,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 121
+     "ms": 56
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 722
+     "ms": 397
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 72
     }
    ],
    "id": "cme",
@@ -836,14 +836,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 166
+     "ms": 36
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 350
+     "ms": 74
     }
    ],
    "id": "bloomberg",
@@ -891,7 +891,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 155
+     "ms": 93
     }
    ],
    "id": "c9",
@@ -921,8 +921,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1339
+     "code": 202,
+     "ms": 255
     }
    ],
    "id": "krm22",
@@ -993,7 +993,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 426,
+  "avgMs": 140,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1011,6 +1011,12 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
+    "at": "2026-12-14T08:25:09Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
+   {
     "at": "2026-12-14T08:08:39Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -1021,12 +1027,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
-   },
-   {
-    "at": "2026-12-14T08:01:22Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1591178 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-14T05:57:39Z",
