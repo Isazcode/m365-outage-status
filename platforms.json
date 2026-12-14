@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-14T09:45:56Z",
- "nextCheck": "2026-12-14T10:02:56Z",
+ "lastChecked": "2026-12-14T10:00:57Z",
+ "nextCheck": "2026-12-14T10:17:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,20 @@
    ],
    "posts": [
     {
+     "id": "TM1591266",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
+     "at": "2026-12-14T09:50:58Z"
+    },
+    {
+     "id": "EX1591002",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
+     "at": "2026-12-14T09:45:51Z"
+    },
+    {
      "id": "MO1588495",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
@@ -55,20 +69,6 @@
      "service": "Microsoft Teams",
      "title": "Some users may be intermittently unable to use the Teams Export APIs",
      "at": "2026-12-14T08:43:56Z"
-    },
-    {
-     "id": "EX1591002",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
-     "at": "2026-12-14T08:08:39Z"
-    },
-    {
-     "id": "TM1591266",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
-     "at": "2026-12-14T08:07:21Z"
     },
     {
      "id": "EX1590603",
@@ -525,21 +525,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 144
+     "ms": 158
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 758
+     "ms": 794
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 96
+     "ms": 193
     }
    ],
    "id": "cme",
@@ -836,14 +836,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 117
+     "ms": 210
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 420
+     "ms": 418
     }
    ],
    "id": "bloomberg",
@@ -891,7 +891,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 155
+     "ms": 285
     }
    ],
    "id": "c9",
@@ -922,7 +922,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1067
+     "ms": 1265
     }
    ],
    "id": "krm22",
@@ -993,7 +993,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 393,
+  "avgMs": 474,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1011,6 +1011,18 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
+    "at": "2026-12-14T09:50:58Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
+   {
+    "at": "2026-12-14T09:45:51Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1591002 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods"
+   },
+   {
     "at": "2026-12-14T08:54:51Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -1021,18 +1033,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591302 \u00b7 Microsoft Teams: Some users may be intermittently unable to use the Teams Export APIs"
-   },
-   {
-    "at": "2026-12-14T08:08:39Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1591002 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods"
-   },
-   {
-    "at": "2026-12-14T08:07:21Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
    },
    {
     "at": "2026-12-14T00:58:12Z",
