@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-14T07:45:56Z",
- "nextCheck": "2026-12-14T08:02:56Z",
+ "lastChecked": "2026-12-14T08:00:57Z",
+ "nextCheck": "2026-12-14T08:17:57Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "0 incidents. 9 advisories open (minor notices) on Exchange Online, Microsoft Teams, SharePoint Online, M365 admin center.",
-   "advisories": 9,
+   "note": "0 incidents. 10 advisories open (minor notices) on Exchange Online, Microsoft Teams, SharePoint Online, M365 admin center.",
+   "advisories": 10,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-13T20:16:52Z",
    "id": "m365",
@@ -43,18 +43,25 @@
    ],
    "posts": [
     {
-     "id": "EX1591230",
+     "id": "TM1591266",
      "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Potential issues accessing mailboxes via one or more connection methods",
-     "at": "2026-12-14T07:09:37Z"
+     "service": "Microsoft Teams",
+     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
+     "at": "2026-12-14T07:55:37Z"
     },
     {
      "id": "MO1591178",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
      "title": "Users may be asked to sign-in every time Microsoft Office apps are restarted",
-     "at": "2026-12-14T07:06:47Z"
+     "at": "2026-12-14T07:53:07Z"
+    },
+    {
+     "id": "EX1591230",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Potential issues accessing mailboxes via one or more connection methods",
+     "at": "2026-12-14T07:09:37Z"
     },
     {
      "id": "MO1590653",
@@ -90,13 +97,6 @@
      "service": "SharePoint Online",
      "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
      "at": "2026-12-11T19:14:57Z"
-    },
-    {
-     "id": "TM1577123",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
-     "at": "2026-12-11T18:42:32Z"
     }
    ],
    "services": [
@@ -108,7 +108,7 @@
     {
      "name": "Microsoft Teams",
      "status": "healthy",
-     "advisories": 2
+     "advisories": 3
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -525,21 +525,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 189
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 901
+     "ms": 779
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 100
+     "ms": 145
     }
    ],
    "id": "cme",
@@ -836,14 +836,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 191
+     "ms": 99
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 246
+     "ms": 352
     }
    ],
    "id": "bloomberg",
@@ -891,7 +891,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 605
+     "ms": 201
     }
    ],
    "id": "c9",
@@ -922,7 +922,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1333
+     "ms": 1266
     }
    ],
    "id": "krm22",
@@ -993,12 +993,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 503,
+  "avgMs": 433,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 9,
+  "m365Advisories": 10,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1011,16 +1011,22 @@
   "lastM365Incident": "2026-12-13T20:16:52Z",
   "feed": [
    {
+    "at": "2026-12-14T07:55:37Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
+   {
+    "at": "2026-12-14T07:53:07Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1591178 \u00b7 Microsoft 365 suite: Users may be asked to sign-in every time Microsoft Office apps are restarted"
+   },
+   {
     "at": "2026-12-14T07:09:37Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1591230 \u00b7 Exchange Online: Potential issues accessing mailboxes via one or more connection methods"
-   },
-   {
-    "at": "2026-12-14T07:06:47Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1591178 \u00b7 Microsoft 365 suite: Users may be asked to sign-in every time Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-14T05:57:39Z",
@@ -1093,12 +1099,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-12T21:45:57Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    }
   ]
  }
