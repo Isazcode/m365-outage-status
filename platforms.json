@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T11:15:58Z",
- "nextCheck": "2026-12-15T11:32:58Z",
+ "lastChecked": "2026-12-15T11:31:01Z",
+ "nextCheck": "2026-12-15T11:48:01Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -232,111 +232,10 @@
    "since": "2026-12-14T12:00:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -365,7 +264,7 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
     {
      "at": "2026-11-26T02:45:44Z",
@@ -546,9 +445,14 @@
      "at": "2026-12-15T10:15:57Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-15T11:31:01Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-15T10:15:57Z"
+   "since": "2026-12-15T11:31:01Z"
   },
   {
    "overall": "healthy",
@@ -560,21 +464,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 33
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 565
+     "ms": 396
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 90
+     "ms": 37
     }
    ],
    "id": "cme",
@@ -881,14 +785,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 125
+     "ms": 40
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 511
+     "ms": 74
     }
    ],
    "id": "bloomberg",
@@ -936,7 +840,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 188
+     "ms": 108
     }
    ],
    "id": "c9",
@@ -966,8 +870,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1350
+     "code": 202,
+     "ms": 234
     }
    ],
    "id": "krm22",
@@ -1042,16 +946,16 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 4,
   "issues": [
    "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 422,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 131,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
   "m365Ok": 5,
   "m365Advisories": 6,
@@ -1059,13 +963,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-15T10:15:57Z",
-   "from": "unknown",
-   "to": "healthy",
+   "at": "2026-12-15T11:31:01Z",
+   "from": "healthy",
+   "to": "unknown",
    "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-15T11:31:01Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
+   },
    {
     "at": "2026-12-15T10:15:57Z",
     "platform": "ICE",
@@ -1149,12 +1059,6 @@
     "platform": "KRM22",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Outage"
-   },
-   {
-    "at": "2026-12-14T17:23:30Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
    }
   ]
  }
