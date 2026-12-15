@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T06:00:57Z",
- "nextCheck": "2026-12-15T06:17:57Z",
+ "lastChecked": "2026-12-15T06:15:56Z",
+ "nextCheck": "2026-12-15T06:32:56Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -42,6 +42,13 @@
    ],
    "advisories": 7,
    "posts": [
+    {
+     "id": "TM1591302",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Some users may be intermittently unable to use the Teams Export APIs",
+     "at": "2026-12-15T06:01:44Z"
+    },
     {
      "id": "MO1588495",
      "kind": "incident",
@@ -90,13 +97,6 @@
      "service": "Microsoft Teams",
      "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
      "at": "2026-12-14T17:23:30Z"
-    },
-    {
-     "id": "EX1591961",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Some users may incorrectly see PM.File items when searching in Outlook on the web ",
-     "at": "2026-12-14T15:15:47Z"
     }
    ],
    "services": [
@@ -557,14 +557,14 @@
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 812
+     "ms": 699
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 128
+     "ms": 218
     }
    ],
    "id": "cme",
@@ -871,14 +871,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 115
+     "ms": 208
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 500
+     "ms": 294
     }
    ],
    "id": "bloomberg",
@@ -926,7 +926,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 220
+     "ms": 195
     }
    ],
    "id": "c9",
@@ -956,8 +956,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 583
+     "code": 200,
+     "ms": 1203
     }
    ],
    "id": "krm22",
@@ -1039,7 +1039,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 353,
+  "avgMs": 418,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1056,6 +1056,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-15T06:01:44Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591302 \u00b7 Microsoft Teams: Some users may be intermittently unable to use the Teams Export APIs"
+   },
    {
     "at": "2026-12-15T01:50:50Z",
     "platform": "Microsoft 365",
@@ -1133,12 +1139,6 @@
     "platform": "RingCentral",
     "kind": "change",
     "text": "Status changed: Degraded \u2192 Operational"
-   },
-   {
-    "at": "2026-12-14T15:15:47Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1591961 \u00b7 Exchange Online: Some users may incorrectly see PM.File items when searching in Outlook on the web "
    },
    {
     "at": "2026-12-14T15:01:04Z",
