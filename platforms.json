@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T23:00:56Z",
- "nextCheck": "2026-12-15T23:17:56Z",
+ "lastChecked": "2026-12-15T23:15:54Z",
+ "nextCheck": "2026-12-15T23:32:54Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -610,21 +610,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 160
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 809
+     "ms": 402
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 309
+     "ms": 76
     }
    ],
    "id": "cme",
@@ -717,7 +717,7 @@
     },
     {
      "name": "Phones & app",
-     "note": "Phones - Deskphone, Americas: A portion of customers may be experiencing registration issues with Poly Edge devices. Latest update 2026-12-15 20:45 UTC: RingCentral Operations teams continue to investigate the issue. As a workaround users can update the country setting directly on the phone: On the phone keypad, navigate to Menu > Settings > Basic > Wi-Fi Menu. Alternati",
+     "note": "Phones - Deskphone, Americas: A portion of customers may be experiencing registration issues with Poly Edge devices. Latest update 2026-12-15 23:09 UTC: RingCentral Operations teams continue to investigate the issue. As a workaround users can update the country setting directly on the phone: On the phone keypad, navigate to Menu > Settings > Basic > Wi-Fi Menu. Alternati",
      "status": "degraded",
      "items": [
       {
@@ -931,14 +931,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 198
+     "ms": 58
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 365
+     "ms": 154
     }
    ],
    "id": "bloomberg",
@@ -986,7 +986,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 223
+     "ms": 235
     }
    ],
    "id": "c9",
@@ -1017,7 +1017,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1270
+     "ms": 957
     }
    ],
    "id": "krm22",
@@ -1099,7 +1099,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 472,
+  "avgMs": 291,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
