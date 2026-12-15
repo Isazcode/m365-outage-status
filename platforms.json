@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T01:45:54Z",
- "nextCheck": "2026-12-15T02:02:54Z",
+ "lastChecked": "2026-12-15T02:00:57Z",
+ "nextCheck": "2026-12-15T02:17:57Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "MO1588495",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
+     "at": "2026-12-15T01:50:50Z"
+    },
+    {
      "id": "TM1591266",
      "kind": "advisory",
      "service": "Microsoft Teams",
@@ -55,13 +62,6 @@
      "service": "Microsoft 365 Copilot Chat",
      "title": "Users may be unable to generate images using Copilot Chat",
      "at": "2026-12-15T01:20:31Z"
-    },
-    {
-     "id": "MO1588495",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-15T00:53:51Z"
     },
     {
      "id": "SP1585383",
@@ -550,21 +550,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 347
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 521
+     "ms": 772
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 261
+     "ms": 95
     }
    ],
    "id": "cme",
@@ -871,14 +871,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 124
+     "ms": 118
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 142
+     "ms": 444
     }
    ],
    "id": "bloomberg",
@@ -926,7 +926,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 139
+     "ms": 213
     }
    ],
    "id": "c9",
@@ -957,7 +957,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 877
+     "ms": 1289
     }
    ],
    "id": "krm22",
@@ -1039,7 +1039,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 313,
+  "avgMs": 468,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1057,6 +1057,12 @@
   "lastM365Incident": null,
   "feed": [
    {
+    "at": "2026-12-15T01:50:50Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
+   {
     "at": "2026-12-15T01:20:48Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -1067,12 +1073,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
-   },
-   {
-    "at": "2026-12-15T00:53:51Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-15T00:31:37Z",
