@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-15T21:46:03Z",
- "nextCheck": "2026-12-15T22:03:03Z",
+ "lastChecked": "2026-12-15T22:01:02Z",
+ "nextCheck": "2026-12-15T22:18:02Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've confirmed that impact is resolved for the majority of users, and the remaining impacted users will recover as our staged deployment continues throughout the impacted environments.",
+   "note": "Impact remains resolved for the majority of users and we're continuing our work to remediate the issue for those still impacted. We'll share an estimated timeline for recovery once one becomes available.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -47,7 +47,14 @@
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
-     "at": "2026-12-15T21:20:07Z"
+     "at": "2026-12-15T21:52:50Z"
+    },
+    {
+     "id": "CW1591177",
+     "kind": "incident",
+     "service": "Microsoft 365 Copilot Chat",
+     "title": "Users may be unable to generate images using Copilot Chat",
+     "at": "2026-12-15T21:52:36Z"
     },
     {
      "id": "MO1594722",
@@ -62,13 +69,6 @@
      "service": "Microsoft 365 suite",
      "title": "Admins may be unable to export multiple usage reports from the Microsoft 365 admin center",
      "at": "2026-12-15T19:49:49Z"
-    },
-    {
-     "id": "CW1591177",
-     "kind": "incident",
-     "service": "Microsoft 365 Copilot Chat",
-     "title": "Users may be unable to generate images using Copilot Chat",
-     "at": "2026-12-15T18:35:33Z"
     },
     {
      "id": "TM1577123",
@@ -232,111 +232,10 @@
    "since": "2026-12-14T12:00:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -365,7 +264,7 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
     {
      "at": "2026-11-26T02:45:44Z",
@@ -586,9 +485,14 @@
      "at": "2026-12-15T20:01:01Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-15T22:01:02Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-15T20:01:01Z"
+   "since": "2026-12-15T22:01:02Z"
   },
   {
    "overall": "healthy",
@@ -600,21 +504,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 83
+     "ms": 142
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 602
+     "ms": 479
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 113
+     "ms": 96
     }
    ],
    "id": "cme",
@@ -921,14 +825,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 142
+     "ms": 164
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 339
+     "ms": 369
     }
    ],
    "id": "bloomberg",
@@ -976,7 +880,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 159
+     "ms": 200
     }
    ],
    "id": "c9",
@@ -1007,7 +911,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 202,
-     "ms": 433
+     "ms": 432
     }
    ],
    "id": "krm22",
@@ -1082,16 +986,16 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 4,
   "issues": [
    "Microsoft 365",
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 267,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 268,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
   "m365Ok": 5,
   "m365Advisories": 7,
@@ -1099,18 +1003,30 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-15T20:01:01Z",
-   "from": "unknown",
-   "to": "healthy",
+   "at": "2026-12-15T22:01:02Z",
+   "from": "healthy",
+   "to": "unknown",
    "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-15T21:20:07Z",
+    "at": "2026-12-15T22:01:02Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
+   },
+   {
+    "at": "2026-12-15T21:52:50Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
+   {
+    "at": "2026-12-15T21:52:36Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
    },
    {
     "at": "2026-12-15T20:34:55Z",
@@ -1135,12 +1051,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-15T18:35:33Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
    },
    {
     "at": "2026-12-15T17:31:06Z",
@@ -1189,12 +1099,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-15T10:15:57Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    }
   ]
  }
