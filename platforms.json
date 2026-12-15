@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T01:15:57Z",
- "nextCheck": "2026-12-15T01:32:57Z",
+ "lastChecked": "2026-12-15T01:31:01Z",
+ "nextCheck": "2026-12-15T01:48:01Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,20 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "TM1591266",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
+     "at": "2026-12-15T01:20:48Z"
+    },
+    {
+     "id": "CW1591177",
+     "kind": "incident",
+     "service": "Microsoft 365 Copilot Chat",
+     "title": "Users may be unable to generate images using Copilot Chat",
+     "at": "2026-12-15T01:20:31Z"
+    },
+    {
      "id": "MO1588495",
      "kind": "incident",
      "service": "Microsoft 365 suite",
@@ -55,20 +69,6 @@
      "service": "SharePoint Online",
      "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
      "at": "2026-12-15T00:31:37Z"
-    },
-    {
-     "id": "CW1591177",
-     "kind": "incident",
-     "service": "Microsoft 365 Copilot Chat",
-     "title": "Users may be unable to generate images using Copilot Chat",
-     "at": "2026-12-15T00:29:37Z"
-    },
-    {
-     "id": "TM1591266",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
-     "at": "2026-12-15T00:29:22Z"
     },
     {
      "id": "MO1592114",
@@ -550,21 +550,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 144
+     "ms": 98
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 981
+     "ms": 2083
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 69
+     "ms": 102
     }
    ],
    "id": "cme",
@@ -871,14 +871,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 142
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 503
+     "ms": 490
     }
    ],
    "id": "bloomberg",
@@ -926,7 +926,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 225
+     "ms": 228
     }
    ],
    "id": "c9",
@@ -957,7 +957,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1409
+     "ms": 1331
     }
    ],
    "id": "krm22",
@@ -1039,7 +1039,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 496,
+  "avgMs": 639,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1057,6 +1057,18 @@
   "lastM365Incident": null,
   "feed": [
    {
+    "at": "2026-12-15T01:20:48Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
+   {
+    "at": "2026-12-15T01:20:31Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
+   },
+   {
     "at": "2026-12-15T00:53:51Z",
     "platform": "Microsoft 365",
     "kind": "incident",
@@ -1067,18 +1079,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
-   },
-   {
-    "at": "2026-12-15T00:29:37Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
-   },
-   {
-    "at": "2026-12-15T00:29:22Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
    },
    {
     "at": "2026-12-14T23:01:38Z",
