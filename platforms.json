@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15T21:15:57Z",
- "nextCheck": "2026-12-15T21:32:57Z",
+ "lastChecked": "2026-12-15T21:31:03Z",
+ "nextCheck": "2026-12-15T21:48:03Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "TM1591266",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
+     "at": "2026-12-15T21:20:07Z"
+    },
+    {
      "id": "MO1594722",
      "kind": "advisory",
      "service": "Microsoft 365 suite",
@@ -62,13 +69,6 @@
      "service": "Microsoft 365 Copilot Chat",
      "title": "Users may be unable to generate images using Copilot Chat",
      "at": "2026-12-15T18:35:33Z"
-    },
-    {
-     "id": "TM1591266",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "All users are unable to start or use PowerPoint Live during Microsoft Teams meetings",
-     "at": "2026-12-15T18:35:17Z"
     },
     {
      "id": "TM1577123",
@@ -600,21 +600,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 128
+     "ms": 151
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 549
+     "ms": 483
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 118
+     "ms": 122
     }
    ],
    "id": "cme",
@@ -921,14 +921,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 114
+     "ms": 105
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 359
+     "ms": 344
     }
    ],
    "id": "bloomberg",
@@ -976,7 +976,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 191
+     "ms": 161
     }
    ],
    "id": "c9",
@@ -1006,8 +1006,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1370
+     "code": 202,
+     "ms": 754
     }
    ],
    "id": "krm22",
@@ -1089,7 +1089,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 404,
+  "avgMs": 302,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1106,6 +1106,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-15T21:20:07Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
+   },
    {
     "at": "2026-12-15T20:34:55Z",
     "platform": "Microsoft 365",
@@ -1135,12 +1141,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
-   },
-   {
-    "at": "2026-12-15T18:35:17Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1591266 \u00b7 Microsoft Teams: All users are unable to start or use PowerPoint Live during Microsoft Teams meetings"
    },
    {
     "at": "2026-12-15T17:31:06Z",
