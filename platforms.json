@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-16T01:45:58Z",
- "nextCheck": "2026-12-16T02:02:58Z",
+ "lastChecked": "2026-12-16T02:01:05Z",
+ "nextCheck": "2026-12-16T02:18:05Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "The release of our fix is progressing at different rates for each Office version. Most affected versions have nearly finished rolling out, and the remaining version is at about 55 percent. We're keeping the remaining version at its current level for now while we monitor our internal metrics to confirm the fix is resolving the impact. If telemetry shows no issues, we'll continue the rollout to completion....",
+   "note": "We've completed deployment of the fix for the majority of our infrastructure and confirmed impact is resolved for those users. Deployment to the remaining infrastructure requires additional procedures, which we're working through to resolve the issue for the remaining affected users. We'll share an estimated timeline for recovery once one becomes available.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "CW1591177",
+     "kind": "incident",
+     "service": "Microsoft 365 Copilot Chat",
+     "title": "Users may be unable to generate images using Copilot Chat",
+     "at": "2026-12-16T01:52:06Z"
+    },
+    {
      "id": "TM1593875",
      "kind": "advisory",
      "service": "Microsoft Teams",
@@ -62,13 +69,6 @@
      "service": "Microsoft 365 suite",
      "title": "Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps",
      "at": "2026-12-15T22:12:27Z"
-    },
-    {
-     "id": "CW1591177",
-     "kind": "incident",
-     "service": "Microsoft 365 Copilot Chat",
-     "title": "Users may be unable to generate images using Copilot Chat",
-     "at": "2026-12-15T21:52:36Z"
     },
     {
      "id": "MO1592114",
@@ -620,21 +620,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 108
+     "ms": 175
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 873
+     "ms": 593
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 171
+     "ms": 205
     }
    ],
    "id": "cme",
@@ -941,14 +941,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 129
+     "ms": 121
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 394
+     "ms": 351
     }
    ],
    "id": "bloomberg",
@@ -996,7 +996,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 254
+     "ms": 183
     }
    ],
    "id": "c9",
@@ -1026,8 +1026,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1235
+     "code": 202,
+     "ms": 452
     }
    ],
    "id": "krm22",
@@ -1109,7 +1109,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 452,
+  "avgMs": 297,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1126,6 +1126,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-16T01:52:06Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
+   },
    {
     "at": "2026-12-16T00:58:16Z",
     "platform": "Microsoft 365",
@@ -1167,12 +1173,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-15T21:52:36Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "CW1591177 \u00b7 Microsoft 365 Copilot Chat: Users may be unable to generate images using Copilot Chat"
    },
    {
     "at": "2026-12-15T20:01:01Z",
