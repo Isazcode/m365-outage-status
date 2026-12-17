@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-17T14:45:58Z",
- "nextCheck": "2026-12-17T15:02:58Z",
+ "lastChecked": "2026-12-17T15:01:02Z",
+ "nextCheck": "2026-12-17T15:18:02Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Title: Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications User impact: Users may have experienced sign-in prompts or HTTP 503 errors when attempting to access Microsoft 365 applications. More info: Some users may have experienced difficulties accessing Microsoft Teams and OneDrive. Final status: We've completed our additional workstreams, and after a period of monitoring, we've...",
+   "note": "We're reviewing service monitoring telemetry to isolate the source of the issue and establish a fix.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -40,14 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 7,
+   "advisories": 6,
    "posts": [
     {
      "id": "EX1597069",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Exchange Online",
-     "title": "Potential issues accessing mailboxes via one or more connection methods",
-     "at": "2026-12-17T14:28:49Z"
+     "title": "Some users are unable to access their Exchange Online mailbox through Outlook on the web",
+     "at": "2026-12-17T14:54:00Z"
     },
     {
      "id": "IT1596419",
@@ -102,8 +102,8 @@
    "services": [
     {
      "name": "Exchange Online / Outlook",
-     "status": "healthy",
-     "advisories": 3
+     "status": "degraded",
+     "advisories": 2
     },
     {
      "name": "Microsoft Teams",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 216
+     "ms": 234
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 729
+     "ms": 753
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 86
+     "ms": 192
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 153
+     "ms": 194
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 272
+     "ms": 453
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 217
+     "ms": 327
     }
    ],
    "id": "c9",
@@ -1041,8 +1041,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1151
+     "code": 202,
+     "ms": 498
     }
    ],
    "id": "krm22",
@@ -1123,12 +1123,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 403,
+  "avgMs": 378,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 6,
-  "m365Advisories": 7,
+  "m365Ok": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1141,10 +1141,10 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-17T14:28:49Z",
+    "at": "2026-12-17T14:54:00Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1597069 \u00b7 Exchange Online: Potential issues accessing mailboxes via one or more connection methods"
+    "kind": "incident",
+    "text": "EX1597069 \u00b7 Exchange Online: Some users are unable to access their Exchange Online mailbox through Outlook on the web"
    },
    {
     "at": "2026-12-17T13:08:40Z",
