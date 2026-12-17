@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-17T01:01:00Z",
- "nextCheck": "2026-12-17T01:18:00Z",
+ "lastChecked": "2026-12-17T01:15:55Z",
+ "nextCheck": "2026-12-17T01:32:55Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 33
+     "ms": 189
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 314
+     "ms": 643
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 45
+     "ms": 102
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 39
+     "ms": 122
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 96
+     "ms": 173
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 125
+     "ms": 187
     }
    ],
    "id": "c9",
@@ -1041,8 +1041,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 258
+     "code": 200,
+     "ms": 1075
     }
    ],
    "id": "krm22",
@@ -1123,7 +1123,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 130,
+  "avgMs": 355,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
