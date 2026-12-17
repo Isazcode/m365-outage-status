@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-17T13:00:57Z",
- "nextCheck": "2026-12-17T13:17:57Z",
+ "lastChecked": "2026-12-17T13:15:59Z",
+ "nextCheck": "2026-12-17T13:32:59Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've determined auto-retry mechanisms are operating as intended, which may be providing relief from impact. Previously affected users may no longer be encountering repeated log in prompts, or HTTP 503 errors when attempting to access or sign-in to multiple Microsoft 365 applications. We're closely monitoring service telemetry to ensure availability remains stable while we're conducting additional workstreams to...",
+   "note": "We've identified that a recent network update may be causing service throttling, resulting in impact. We've received confirmation from some affected users that service has been restored, and we're continuing to review network logs to determine whether the recent update was the source of impact.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,18 +43,25 @@
    "advisories": 6,
    "posts": [
     {
-     "id": "MO1596765",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
-     "at": "2026-12-17T10:44:40Z"
-    },
-    {
      "id": "IT1596419",
      "kind": "advisory",
      "service": "Microsoft Intune",
      "title": "Users may not have access to multiple features in Microsoft Intune",
-     "at": "2026-12-17T08:22:25Z"
+     "at": "2026-12-17T13:08:40Z"
+    },
+    {
+     "id": "TM1596958",
+     "kind": "incident",
+     "service": "Microsoft Teams",
+     "title": "Some users may be unable to access the Microsoft Teams admin center",
+     "at": "2026-12-17T13:07:30Z"
+    },
+    {
+     "id": "MO1596765",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
+     "at": "2026-12-17T13:03:38Z"
     },
     {
      "id": "MO1588495",
@@ -90,13 +97,6 @@
      "service": "Exchange Online",
      "title": "Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods",
      "at": "2026-12-15T08:05:38Z"
-    },
-    {
-     "id": "MO1557494",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
-     "at": "2026-12-14T22:38:07Z"
     }
    ],
    "services": [
@@ -107,7 +107,7 @@
     },
     {
      "name": "Microsoft Teams",
-     "status": "healthy",
+     "status": "degraded",
      "advisories": 1
     },
     {
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 192
+     "ms": 54
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 749
+     "ms": 778
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 176
+     "ms": 141
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 171
+     "ms": 179
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 277
+     "ms": 457
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 211
+     "ms": 167
     }
    ],
    "id": "c9",
@@ -1042,7 +1042,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1388
+     "ms": 1438
     }
    ],
    "id": "krm22",
@@ -1123,11 +1123,11 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 452,
+  "avgMs": 459,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 6,
+  "m365Ok": 5,
   "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
@@ -1141,7 +1141,19 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-17T10:44:40Z",
+    "at": "2026-12-17T13:08:40Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "IT1596419 \u00b7 Microsoft Intune: Users may not have access to multiple features in Microsoft Intune"
+   },
+   {
+    "at": "2026-12-17T13:07:30Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "TM1596958 \u00b7 Microsoft Teams: Some users may be unable to access the Microsoft Teams admin center"
+   },
+   {
+    "at": "2026-12-17T13:03:38Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1596765 \u00b7 Microsoft 365 suite: Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications"
@@ -1157,12 +1169,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-17T08:22:25Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "IT1596419 \u00b7 Microsoft Intune: Users may not have access to multiple features in Microsoft Intune"
    },
    {
     "at": "2026-12-17T05:45:57Z",
@@ -1223,12 +1229,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1594722 \u00b7 Microsoft 365 suite: Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps"
-   },
-   {
-    "at": "2026-12-15T17:26:36Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
    }
   ]
  }
