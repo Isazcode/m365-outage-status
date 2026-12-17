@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-17T21:30:59Z",
- "nextCheck": "2026-12-17T21:47:59Z",
+ "lastChecked": "2026-12-17T21:45:57Z",
+ "nextCheck": "2026-12-17T22:02:57Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Title: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites User impact: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites. More info: Documentation has been published under Message Center communication MC1594320. This provides guidance on how admins can take action to restore the affected...",
+   "note": "We've determined that a recent remediation for a separate issue led to a degradation within the flow of request traffic utilized in this event, resulting in impact. We're in the process of deploying a fix to expediently resolve this issue and anticipate that this will be complete by our next scheduled update.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -40,14 +40,14 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 7,
+   "advisories": 6,
    "posts": [
     {
      "id": "TM1597452",
-     "kind": "advisory",
+     "kind": "incident",
      "service": "Microsoft Teams",
      "title": "Skype for Business users may not be able to instant message Microsoft Teams users",
-     "at": "2026-12-17T21:25:05Z"
+     "at": "2026-12-17T21:38:11Z"
     },
     {
      "id": "IT1596419",
@@ -107,8 +107,8 @@
     },
     {
      "name": "Microsoft Teams",
-     "status": "healthy",
-     "advisories": 2
+     "status": "degraded",
+     "advisories": 1
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 142
+     "ms": 136
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 642
+     "ms": 734
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 80
+     "ms": 106
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 133
+     "ms": 79
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 497
+     "ms": 143
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 194
+     "ms": 233
     }
    ],
    "id": "c9",
@@ -1042,7 +1042,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1316
+     "ms": 1116
     }
    ],
    "id": "krm22",
@@ -1123,12 +1123,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 429,
+  "avgMs": 363,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 7,
-  "m365Advisories": 7,
+  "m365Ok": 6,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1141,9 +1141,9 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-17T21:25:05Z",
+    "at": "2026-12-17T21:38:11Z",
     "platform": "Microsoft 365",
-    "kind": "advisory",
+    "kind": "incident",
     "text": "TM1597452 \u00b7 Microsoft Teams: Skype for Business users may not be able to instant message Microsoft Teams users"
    },
    {
