@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-17T00:30:57Z",
- "nextCheck": "2026-12-17T00:47:57Z",
+ "lastChecked": "2026-12-17T00:45:58Z",
+ "nextCheck": "2026-12-17T01:02:58Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "A post-incident report has been published.",
+   "note": "We've completed the rollout of the fix and are monitoring our service telemetry to confirm that impact is remediated. While many devices will automatically update to a version containing the fix, some customers will need to manually update their devices as outlined in the More info section.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -47,7 +47,7 @@
      "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-16T02:02:52Z"
+     "at": "2026-12-17T00:34:36Z"
     },
     {
      "id": "MO1594722",
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 145
+     "ms": 160
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 883
+     "ms": 856
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 91
+     "ms": 109
     }
    ],
    "id": "cme",
@@ -949,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 148
+     "ms": 114
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 447
+     "ms": 433
     }
    ],
    "id": "bloomberg",
@@ -1004,7 +1004,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 236
+     "ms": 203
     }
    ],
    "id": "c9",
@@ -1035,7 +1035,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1515
+     "ms": 1423
     }
    ],
    "id": "krm22",
@@ -1116,7 +1116,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 495,
+  "avgMs": 471,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1133,6 +1133,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-17T00:34:36Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
    {
     "at": "2026-12-16T21:00:56Z",
     "platform": "ICE",
@@ -1192,12 +1198,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-16T02:02:52Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-15T22:12:27Z",
