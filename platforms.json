@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-17T13:30:56Z",
- "nextCheck": "2026-12-17T13:47:56Z",
+ "lastChecked": "2026-12-17T13:40:59Z",
+ "nextCheck": "2026-12-17T13:57:59Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Title: Some users may have been unable to access the Microsoft Teams admin center User impact: Users may have been unable to access the Microsoft Teams admin center. Final status: We've confirmed that a recent network update caused service throttling, resulting in impact. Following confirmation from some affected users that service functionality has been restored, we've determined that the issue is resolved....",
+   "note": "Title: Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications User impact: Users may have experienced sign-in prompts or HTTP 503 errors when attempting to access Microsoft 365 applications. More info: Some users may have experienced difficulties accessing Microsoft Teams and OneDrive. Final status: We've completed our additional workstreams, and after a period of monitoring, we've...",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -50,13 +50,6 @@
      "at": "2026-12-17T13:08:40Z"
     },
     {
-     "id": "MO1596765",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
-     "at": "2026-12-17T13:03:38Z"
-    },
-    {
      "id": "MO1588495",
      "kind": "incident",
      "service": "Microsoft 365 suite",
@@ -97,6 +90,13 @@
      "service": "Microsoft 365 suite",
      "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
      "at": "2026-12-14T22:38:07Z"
+    },
+    {
+     "id": "EX1591961",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Some users may incorrectly see PM.File items when searching in Outlook on the web ",
+     "at": "2026-12-14T15:15:47Z"
     }
    ],
    "services": [
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 47
+     "ms": 168
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 590
+     "ms": 762
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 50
+     "ms": 175
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 61
+     "ms": 250
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 145
+     "ms": 392
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 108
+     "ms": 285
     }
    ],
    "id": "c9",
@@ -1042,7 +1042,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 941
+     "ms": 1305
     }
    ],
    "id": "krm22",
@@ -1123,7 +1123,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 277,
+  "avgMs": 476,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1145,12 +1145,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "IT1596419 \u00b7 Microsoft Intune: Users may not have access to multiple features in Microsoft Intune"
-   },
-   {
-    "at": "2026-12-17T13:03:38Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1596765 \u00b7 Microsoft 365 suite: Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications"
    },
    {
     "at": "2026-12-17T09:30:56Z",
@@ -1229,6 +1223,12 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
+   },
+   {
+    "at": "2026-12-15T15:53:42Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
    }
   ]
  }
