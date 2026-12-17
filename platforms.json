@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-17T00:45:58Z",
- "nextCheck": "2026-12-17T01:02:58Z",
+ "lastChecked": "2026-12-17T01:01:00Z",
+ "nextCheck": "2026-12-17T01:18:00Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,14 +40,21 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 6,
    "posts": [
+    {
+     "id": "IT1596419",
+     "kind": "advisory",
+     "service": "Microsoft Intune",
+     "title": "Users may not have access to multiple features in Microsoft Intune",
+     "at": "2026-12-17T00:52:40Z"
+    },
     {
      "id": "MO1588495",
      "kind": "incident",
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-17T00:34:36Z"
+     "at": "2026-12-17T00:49:45Z"
     },
     {
      "id": "MO1594722",
@@ -136,7 +143,7 @@
     {
      "name": "Intune",
      "status": "healthy",
-     "advisories": 0
+     "advisories": 1
     }
    ],
    "autoOverall": "degraded",
@@ -623,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 160
+     "ms": 33
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 856
+     "ms": 314
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 109
+     "ms": 45
     }
    ],
    "id": "cme",
@@ -949,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 114
+     "ms": 39
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 433
+     "ms": 96
     }
    ],
    "id": "bloomberg",
@@ -1004,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 203
+     "ms": 125
     }
    ],
    "id": "c9",
@@ -1034,8 +1041,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1423
+     "code": 202,
+     "ms": 258
     }
    ],
    "id": "krm22",
@@ -1116,12 +1123,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 471,
+  "avgMs": 130,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 6,
-  "m365Advisories": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1134,7 +1141,13 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-17T00:34:36Z",
+    "at": "2026-12-17T00:52:40Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "IT1596419 \u00b7 Microsoft Intune: Users may not have access to multiple features in Microsoft Intune"
+   },
+   {
+    "at": "2026-12-17T00:49:45Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
@@ -1216,12 +1229,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "SP1585383 \u00b7 SharePoint Online: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites"
-   },
-   {
-    "at": "2026-12-15T08:05:38Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1591002 \u00b7 Exchange Online: Users may experience errors or failures when accessing their mailbox via any Exchange Online connection methods"
    }
   ]
  }
