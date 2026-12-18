@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-18T20:16:02Z",
- "nextCheck": "2026-12-18T20:33:02Z",
+ "lastChecked": "2026-12-18T20:30:59Z",
+ "nextCheck": "2026-12-18T20:47:59Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,8 +40,15 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 5,
+   "advisories": 6,
    "posts": [
+    {
+     "id": "TM1598752",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Admins may be unable to access the bot policy controls in the Microsoft Teams admin center",
+     "at": "2026-12-18T20:20:00Z"
+    },
     {
      "id": "TM1598497",
      "kind": "advisory",
@@ -94,7 +101,7 @@
     {
      "name": "Microsoft Teams",
      "status": "healthy",
-     "advisories": 2
+     "advisories": 3
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -616,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 96
+     "ms": 160
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 600
+     "ms": 563
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 42
+     "ms": 215
     }
    ],
    "id": "cme",
@@ -942,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 124
+     "ms": 119
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 415
+     "ms": 181
     }
    ],
    "id": "bloomberg",
@@ -997,7 +1004,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 166
+     "ms": 157
     }
    ],
    "id": "c9",
@@ -1028,7 +1035,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1470
+     "ms": 937
     }
    ],
    "id": "krm22",
@@ -1109,12 +1116,12 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 416,
+  "avgMs": 333,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 5,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
@@ -1126,6 +1133,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-18T20:20:00Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1598752 \u00b7 Microsoft Teams: Admins may be unable to access the bot policy controls in the Microsoft Teams admin center"
+   },
    {
     "at": "2026-12-18T17:28:52Z",
     "platform": "Microsoft 365",
@@ -1209,12 +1222,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "MO1594722 \u00b7 Microsoft 365 suite: Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps"
-   },
-   {
-    "at": "2026-12-15T17:26:36Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1577123 \u00b7 Microsoft Teams: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams"
    }
   ]
  }
