@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-19T02:16:01Z",
- "nextCheck": "2026-12-19T02:33:01Z",
+ "lastChecked": "2026-12-19T02:31:01Z",
+ "nextCheck": "2026-12-19T02:48:01Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "Admins' change notifications for call records may take up to 12 hours to propagate ",
-     "at": "2026-12-19T02:08:36Z"
+     "at": "2026-12-19T02:13:58Z"
     },
     {
      "id": "EX1598977",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 51
+     "ms": 166
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 602
+     "ms": 776
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 72
+     "ms": 171
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 104
+     "ms": 191
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 272
+     "ms": 323
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 110
+     "ms": 217
     }
    ],
    "id": "c9",
@@ -1042,7 +1042,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1039
+     "ms": 1150
     }
    ],
    "id": "krm22",
@@ -1123,7 +1123,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 321,
+  "avgMs": 427,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1141,7 +1141,7 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-19T02:08:36Z",
+    "at": "2026-12-19T02:13:58Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1598497 \u00b7 Microsoft Teams: Admins' change notifications for call records may take up to 12 hours to propagate "
