@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-19T00:31:04Z",
- "nextCheck": "2026-12-19T00:48:04Z",
+ "lastChecked": "2026-12-19T00:45:59Z",
+ "nextCheck": "2026-12-19T01:02:59Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Our telemetry shows the fix didn't fully resolve the issue for some users. We're validating an additional targeted change and, in parallel, testing a script intended to help affected users recover sooner. Once validation is complete, we'll include the change in updated builds and share an estimated rollout timeline.",
+   "note": "We've internally validated our additional targeted change and are proceeding with its broader deployment to enable recovery for users who remain affected. We'll share an estimated rollout timeline for the completion of this deployment at or before our next scheduled update.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "MO1588495",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
+     "at": "2026-12-19T00:29:29Z"
+    },
+    {
      "id": "TM1598752",
      "kind": "advisory",
      "service": "Microsoft Teams",
@@ -62,13 +69,6 @@
      "service": "Exchange Online",
      "title": "Some users may incorrectly see PM.File items when searching in Outlook on the web ",
      "at": "2026-12-18T15:31:39Z"
-    },
-    {
-     "id": "MO1588495",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-18T00:30:12Z"
     },
     {
      "id": "MO1594722",
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 141
+     "ms": 60
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 928
+     "ms": 593
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 88
+     "ms": 83
     }
    ],
    "id": "cme",
@@ -949,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 111
+     "ms": 79
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 452
+     "ms": 91
     }
    ],
    "id": "bloomberg",
@@ -1004,7 +1004,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 233
+     "ms": 153
     }
    ],
    "id": "c9",
@@ -1035,7 +1035,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1417
+     "ms": 995
     }
    ],
    "id": "krm22",
@@ -1116,7 +1116,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 481,
+  "avgMs": 293,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1133,6 +1133,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-19T00:29:29Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
    {
     "at": "2026-12-18T23:26:05Z",
     "platform": "Microsoft 365",
@@ -1210,12 +1216,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-18T00:30:12Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-15T22:12:27Z",
