@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-19T04:46:00Z",
- "nextCheck": "2026-12-19T05:03:00Z",
+ "lastChecked": "2026-12-19T05:01:02Z",
+ "nextCheck": "2026-12-19T05:18:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "TM1598752",
+     "kind": "advisory",
+     "service": "Microsoft Teams",
+     "title": "Admins may be unable to access the bot policy controls in the Microsoft Teams admin center",
+     "at": "2026-12-19T04:45:58Z"
+    },
+    {
      "id": "TM1598497",
      "kind": "advisory",
      "service": "Microsoft Teams",
@@ -62,13 +69,6 @@
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
      "at": "2026-12-19T00:29:29Z"
-    },
-    {
-     "id": "TM1598752",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Admins may be unable to access the bot policy controls in the Microsoft Teams admin center",
-     "at": "2026-12-18T23:26:05Z"
     },
     {
      "id": "EX1591961",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 73
+     "ms": 138
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 555
+     "ms": 723
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 61
+     "ms": 131
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 61
+     "ms": 205
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 199
+     "ms": 388
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +1011,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 163
+     "ms": 263
     }
    ],
    "id": "c9",
@@ -1042,7 +1042,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1009
+     "ms": 1184
     }
    ],
    "id": "krm22",
@@ -1123,7 +1123,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 303,
+  "avgMs": 433,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1140,6 +1140,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-19T04:45:58Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1598752 \u00b7 Microsoft Teams: Admins may be unable to access the bot policy controls in the Microsoft Teams admin center"
+   },
    {
     "at": "2026-12-19T03:46:02Z",
     "platform": "ICE",
@@ -1169,12 +1175,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
-   },
-   {
-    "at": "2026-12-18T23:26:05Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1598752 \u00b7 Microsoft Teams: Admins may be unable to access the bot policy controls in the Microsoft Teams admin center"
    },
    {
     "at": "2026-12-18T22:31:03Z",
