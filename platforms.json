@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-19T05:01:02Z",
- "nextCheck": "2026-12-19T05:18:02Z",
+ "lastChecked": "2026-12-19T05:16:19Z",
+ "nextCheck": "2026-12-19T05:33:19Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -40,15 +40,8 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 7,
+   "advisories": 6,
    "posts": [
-    {
-     "id": "TM1598752",
-     "kind": "advisory",
-     "service": "Microsoft Teams",
-     "title": "Admins may be unable to access the bot policy controls in the Microsoft Teams admin center",
-     "at": "2026-12-19T04:45:58Z"
-    },
     {
      "id": "TM1598497",
      "kind": "advisory",
@@ -108,7 +101,7 @@
     {
      "name": "Microsoft Teams",
      "status": "healthy",
-     "advisories": 3
+     "advisories": 2
     },
     {
      "name": "SharePoint Online / OneDrive",
@@ -232,111 +225,10 @@
    "since": "2026-12-14T12:00:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Informational Message",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -365,13 +257,8 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
-    {
-     "at": "2026-12-16T05:31:00Z",
-     "from": "healthy",
-     "to": "unknown"
-    },
     {
      "at": "2026-12-16T05:45:56Z",
      "from": "unknown",
@@ -616,9 +503,14 @@
      "at": "2026-12-19T03:46:02Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-19T05:16:19Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-19T03:46:02Z"
+   "since": "2026-12-19T05:16:19Z"
   },
   {
    "overall": "healthy",
@@ -630,21 +522,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 138
+     "ms": 53
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 723
+     "ms": 635
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 131
+     "ms": 103
     }
    ],
    "id": "cme",
@@ -956,14 +848,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 205
+     "ms": 124
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 388
+     "ms": 347
     }
    ],
    "id": "bloomberg",
@@ -1011,7 +903,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 263
+     "ms": 188
     }
    ],
    "id": "c9",
@@ -1041,8 +933,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1184
+     "code": 202,
+     "ms": 454
     }
    ],
    "id": "krm22",
@@ -1117,34 +1009,34 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
    "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 433,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 272,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
   "m365Ok": 7,
-  "m365Advisories": 7,
+  "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-19T03:46:02Z",
-   "from": "unknown",
-   "to": "healthy",
+   "at": "2026-12-19T05:16:19Z",
+   "from": "healthy",
+   "to": "unknown",
    "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-19T04:45:58Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1598752 \u00b7 Microsoft Teams: Admins may be unable to access the bot policy controls in the Microsoft Teams admin center"
+    "at": "2026-12-19T05:16:19Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
    },
    {
     "at": "2026-12-19T03:46:02Z",
@@ -1225,10 +1117,10 @@
     "text": "Status changed: Unknown \u2192 Operational"
    },
    {
-    "at": "2026-12-18T12:16:15Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
+    "at": "2026-12-15T22:12:27Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "MO1594722 \u00b7 Microsoft 365 suite: Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps"
    }
   ]
  }
