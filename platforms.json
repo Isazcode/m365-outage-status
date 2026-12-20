@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-20T15:01:13Z",
- "nextCheck": "2026-12-20T15:18:13Z",
+ "lastChecked": "2026-12-20T15:16:00Z",
+ "nextCheck": "2026-12-20T15:33:00Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 197
+     "ms": 99
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 569
+     "ms": 448
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 201
+     "ms": 83
     }
    ],
    "id": "cme",
@@ -940,8 +940,8 @@
    "since": "2026-12-16T16:15:56Z"
   },
   {
-   "overall": "degraded",
-   "note": "Not responding: Bloomberg Anywhere login. This may or may not affect the app itself.",
+   "overall": "healthy",
+   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
    "source": "Website checks (automatic)",
    "checks": [
     {
@@ -949,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 120
+     "ms": 116
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
-     "ok": false,
-     "code": null,
-     "ms": 15122
+     "ok": true,
+     "code": 200,
+     "ms": 197
     }
    ],
    "id": "bloomberg",
@@ -990,15 +990,20 @@
      "https://statusgator.com/services/bloomberg-terminal/map"
     ]
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-12-20T15:01:13Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-20T15:16:00Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-20T15:01:13Z"
+   "since": "2026-12-20T15:16:00Z"
   },
   {
    "overall": "healthy",
@@ -1010,7 +1015,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 226
+     "ms": 171
     }
    ],
    "id": "c9",
@@ -1040,8 +1045,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 348
+     "code": 200,
+     "ms": 1249
     }
    ],
    "id": "krm22",
@@ -1116,14 +1121,13 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
-   "Microsoft 365",
-   "Bloomberg Terminal"
+   "Microsoft 365"
   ],
   "checksTotal": 7,
-  "checksOk": 6,
-  "avgMs": 276,
+  "checksOk": 7,
+  "avgMs": 337,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1133,13 +1137,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-20T15:01:13Z",
-   "from": "healthy",
-   "to": "degraded",
+   "at": "2026-12-20T15:16:00Z",
+   "from": "degraded",
+   "to": "healthy",
    "platform": "Bloomberg Terminal"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-20T15:16:00Z",
+    "platform": "Bloomberg Terminal",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
    {
     "at": "2026-12-20T15:01:13Z",
     "platform": "Bloomberg Terminal",
@@ -1193,12 +1203,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-20T09:00:59Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Unknown \u2192 Operational"
    },
    {
     "at": "2026-12-19T02:13:58Z",
