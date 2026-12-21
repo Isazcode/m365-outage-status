@@ -1,5 +1,5 @@
 // Cloudflare Worker "sce-status-timer"
-//  - every 15 minutes: starts the platform and office status jobs on GitHub
+//  - every 15 minutes: starts the platform status job; every 30 minutes, the office job too
 //  - every 5 minutes: compares the published status with the last one and sends
 //    push notifications to subscribed phones/computers when something changes
 // Bindings: GH_TOKEN (secret), PUSH (KV namespace). Cron: */5 * * * *
@@ -13,8 +13,10 @@ const LBL = {healthy: "Operational", degraded: "Degraded", outage: "Outage", mai
 const enc = s => new TextEncoder().encode(s);
 const b64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const json = (o, s) => new Response(JSON.stringify(o), {status: s || 200, headers: {...CORS, "Content-Type": "application/json"}});
-async function dispatch(env) {
+async function dispatch(env, minute) {
+  // Platform check every 15 min; office check (private repo, limited free minutes) every 30.
   for (const j of JOBS) {
+    if (j.includes("sce-network-ops") && minute % 30 >= 5) continue;
     const r = await fetch("https://api.github.com/repos/" + j + "/dispatches", {method: "POST", headers: {"Authorization": "Bearer " + env.GH_TOKEN, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "sce-status-timer"}, body: JSON.stringify({ref: "main"})});
     console.log(j.split("/")[1] + ": HTTP " + r.status);
   }
@@ -78,7 +80,8 @@ async function check(env) {
 }
 export default {
   async scheduled(event, env, ctx) {
-    if (new Date(event.scheduledTime).getUTCMinutes() % 15 < 5) ctx.waitUntil(dispatch(env));
+    const minute = new Date(event.scheduledTime).getUTCMinutes();
+    if (minute % 15 < 5) ctx.waitUntil(dispatch(env, minute));
     ctx.waitUntil(check(env));
   },
   async fetch(req, env) {
