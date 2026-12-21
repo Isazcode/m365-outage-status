@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-21T17:15:59Z",
- "nextCheck": "2026-12-21T17:32:59Z",
+ "lastChecked": "2026-12-21T17:31:02Z",
+ "nextCheck": "2026-12-21T17:48:02Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've internally validated our additional targeted change and are proceeding with its broader deployment to enable recovery for users who remain affected. We'll share an estimated rollout timeline for the completion of this deployment at or before our next scheduled update.",
+   "note": "A post-incident report has been published.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -616,21 +616,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 130
+     "ms": 90
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 534
+     "ms": 697
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 98
+     "ms": 235
     }
    ],
    "id": "cme",
@@ -942,14 +942,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 90
+     "ms": 95
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 140
+     "ms": 291
     }
    ],
    "id": "bloomberg",
@@ -1008,7 +1008,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 152
+     "ms": 214
     }
    ],
    "id": "c9",
@@ -1039,7 +1039,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 924
+     "ms": 1200
     }
    ],
    "id": "krm22",
@@ -1120,7 +1120,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 295,
+  "avgMs": 403,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
