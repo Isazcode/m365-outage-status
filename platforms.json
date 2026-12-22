@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-22T00:45:59Z",
- "nextCheck": "2026-12-22T01:02:59Z",
+ "lastChecked": "2026-12-22T01:01:03Z",
+ "nextCheck": "2026-12-22T01:18:03Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "A post-incident report has been published.",
+   "note": "We're proceeding with the broader deployment of the additional fix and are closely monitoring corresponding telemetry to validate its efficacy and determine whether any additional mitigation actions are required as we continue to prioritize recovery for users who remain affected. We'll share an estimated completion timeline as soon as possible. In the interim, admins can refer to the support article linked in the...",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "MO1588495",
+     "kind": "incident",
+     "service": "Microsoft 365 suite",
+     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
+     "at": "2026-12-22T00:43:58Z"
+    },
+    {
      "id": "EX1601679",
      "kind": "advisory",
      "service": "Exchange Online",
@@ -55,13 +62,6 @@
      "service": "Exchange Online",
      "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
      "at": "2026-12-21T19:44:47Z"
-    },
-    {
-     "id": "MO1588495",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-19T00:29:29Z"
     },
     {
      "id": "EX1591961",
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 138
+     "ms": 36
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 459
+     "ms": 576
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 73
+     "ms": 44
     }
    ],
    "id": "cme",
@@ -949,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 126
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 175
+     "ms": 478
     }
    ],
    "id": "bloomberg",
@@ -1015,7 +1015,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 113
+     "ms": 150
     }
    ],
    "id": "c9",
@@ -1045,8 +1045,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 202,
-     "ms": 310
+     "code": 200,
+     "ms": 1440
     }
    ],
    "id": "krm22",
@@ -1127,7 +1127,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 192,
+  "avgMs": 407,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1144,6 +1144,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-22T00:43:58Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+   },
    {
     "at": "2026-12-21T23:16:00Z",
     "platform": "ICE",
@@ -1215,12 +1221,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-19T00:29:29Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
    },
    {
     "at": "2026-12-18T15:31:39Z",
