@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-22T21:31:03Z",
- "nextCheck": "2026-12-22T21:48:03Z",
- "overall": "degraded",
+ "lastChecked": "2026-12-22T21:46:17Z",
+ "nextCheck": "2026-12-22T22:03:17Z",
+ "overall": "outage",
  "platforms": [
   {
    "overall": "degraded",
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 174
+     "ms": 367
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 788
+     "ms": 585
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 187
+     "ms": 133
     }
    ],
    "id": "cme",
@@ -949,14 +949,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 158
+     "ms": 136
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 315
+     "ms": 472
     }
    ],
    "id": "bloomberg",
@@ -1006,16 +1006,16 @@
    "since": "2026-12-20T15:16:00Z"
   },
   {
-   "overall": "healthy",
-   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
+   "overall": "outage",
+   "note": "Not responding: Cloud9 Technologies website. This may or may not affect the app itself.",
    "source": "Website checks (automatic)",
    "checks": [
     {
      "name": "Cloud9 Technologies website",
      "url": "https://c9tec.com/",
-     "ok": true,
-     "code": 200,
-     "ms": 227
+     "ok": false,
+     "code": null,
+     "ms": 15096
     }
    ],
    "id": "c9",
@@ -1032,9 +1032,15 @@
    "statusLabel": null,
    "links": [],
    "trackers": [],
-   "autoOverall": "healthy",
-   "history": [],
-   "since": "2026-11-25T14:51:08Z"
+   "autoOverall": "outage",
+   "history": [
+    {
+     "at": "2026-12-22T21:46:17Z",
+     "from": "healthy",
+     "to": "outage"
+    }
+   ],
+   "since": "2026-12-22T21:46:17Z"
   },
   {
    "overall": "healthy",
@@ -1046,7 +1052,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1409
+     "ms": 1315
     }
    ],
    "id": "krm22",
@@ -1121,13 +1127,14 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
-   "Microsoft 365"
+   "Microsoft 365",
+   "Cloud9 Trader (C9)"
   ],
   "checksTotal": 7,
-  "checksOk": 7,
-  "avgMs": 465,
+  "checksOk": 6,
+  "avgMs": 501,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1137,13 +1144,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-22T20:16:01Z",
-   "from": "unknown",
-   "to": "healthy",
-   "platform": "ICE"
+   "at": "2026-12-22T21:46:17Z",
+   "from": "healthy",
+   "to": "outage",
+   "platform": "Cloud9 Trader (C9)"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-22T21:46:17Z",
+    "platform": "Cloud9 Trader (C9)",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Outage"
+   },
    {
     "at": "2026-12-22T21:22:09Z",
     "platform": "Microsoft 365",
@@ -1215,12 +1228,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-22T14:46:19Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    },
    {
     "at": "2026-12-18T15:31:39Z",
