@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-23T00:31:00Z",
- "nextCheck": "2026-12-23T00:48:00Z",
+ "lastChecked": "2026-12-23T00:46:20Z",
+ "nextCheck": "2026-12-23T01:03:20Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've validated via internal telemetry and with a subset of impacted customers that the ongoing broader deployment containing the additional fix successfully resolves the issue. We\u2019re closely monitoring the deployment as we continue to prioritize recovery for users who remain affected. We'll share an estimated completion timeline as soon as one becomes available. For detailed information on build versions...",
+   "note": "We've identified an issue within a recent change which we suspect is contributing to this issue. We're validating a rollback of this change to resolve impact and confirm this active root cause theory.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -42,6 +42,13 @@
    ],
    "advisories": 6,
    "posts": [
+    {
+     "id": "SP1603643",
+     "kind": "incident",
+     "service": "SharePoint Online",
+     "title": "Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state",
+     "at": "2026-12-23T00:33:39Z"
+    },
     {
      "id": "MO1588495",
      "kind": "incident",
@@ -105,7 +112,7 @@
     },
     {
      "name": "SharePoint Online / OneDrive",
-     "status": "healthy",
+     "status": "degraded",
      "advisories": 0
     },
     {
@@ -225,111 +232,10 @@
    "since": "2026-12-14T12:00:56Z"
   },
   {
-   "overall": "healthy",
-   "note": "All tracked ICE systems normal per the ICE Status Center.",
-   "source": "ICE Status Center (automatic)",
-   "components": [
-    {
-     "name": "WebICE (energy futures & OTC)",
-     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Futures US",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Futures Europe",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Endex",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE OTC",
-       "label": "Informational Message",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX",
-       "label": "Informational Message",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Chat",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Chat",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "ICE Connect",
-     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "Data and Analytics",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Launcher",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Clearing (ICE Clear US / Europe)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Clear US",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE Clear Europe",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "ICE NGX Clearing",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    },
-    {
-     "name": "Confirmations (ICE Link / eConfirm)",
-     "note": "",
-     "status": "healthy",
-     "items": [
-      {
-       "name": "ICE Link",
-       "label": "Normal",
-       "status": "healthy"
-      },
-      {
-       "name": "eConfirm",
-       "label": "Normal",
-       "status": "healthy"
-      }
-     ]
-    }
-   ],
+   "overall": "unknown",
+   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
+   "source": "ICE Status Center (unreachable)",
+   "components": [],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -358,13 +264,8 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "healthy",
+   "autoOverall": "unknown",
    "history": [
-    {
-     "at": "2026-12-20T21:01:18Z",
-     "from": "healthy",
-     "to": "unknown"
-    },
     {
      "at": "2026-12-20T21:16:01Z",
      "from": "unknown",
@@ -609,9 +510,14 @@
      "at": "2026-12-22T23:20:55Z",
      "from": "unknown",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-23T00:46:20Z",
+     "from": "healthy",
+     "to": "unknown"
     }
    ],
-   "since": "2026-12-22T23:20:55Z"
+   "since": "2026-12-23T00:46:20Z"
   },
   {
    "overall": "healthy",
@@ -623,21 +529,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 165
+     "ms": 372
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 775
+     "ms": 614
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 167
+     "ms": 125
     }
    ],
    "id": "cme",
@@ -949,14 +855,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 123
+     "ms": 125
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 374
+     "ms": 353
     }
    ],
    "id": "bloomberg",
@@ -1015,7 +921,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 259
+     "ms": 200
     }
    ],
    "id": "c9",
@@ -1056,8 +962,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1196
+     "code": 202,
+     "ms": 450
     }
    ],
    "id": "krm22",
@@ -1132,29 +1038,41 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
    "Microsoft 365"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 437,
-  "iceTotal": 13,
-  "iceOk": 13,
+  "avgMs": 319,
+  "iceTotal": 0,
+  "iceOk": 0,
   "m365Services": 8,
-  "m365Ok": 7,
+  "m365Ok": 6,
   "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-22T23:20:55Z",
-   "from": "unknown",
-   "to": "healthy",
+   "at": "2026-12-23T00:46:20Z",
+   "from": "healthy",
+   "to": "unknown",
    "platform": "ICE"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-23T00:46:20Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Unknown"
+   },
+   {
+    "at": "2026-12-23T00:33:39Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "SP1603643 \u00b7 SharePoint Online: Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state"
+   },
    {
     "at": "2026-12-22T23:20:55Z",
     "platform": "ICE",
@@ -1228,22 +1146,10 @@
     "text": "EX1601679 \u00b7 Exchange Online: Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c"
    },
    {
-    "at": "2026-12-22T17:46:17Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
     "at": "2026-12-18T15:31:39Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1591961 \u00b7 Exchange Online: Some users may incorrectly see PM.File items when searching in Outlook on the web "
-   },
-   {
-    "at": "2026-12-15T22:12:27Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1594722 \u00b7 Microsoft 365 suite: Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps"
    }
   ]
  }
