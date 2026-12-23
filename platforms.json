@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-23T19:01:07Z",
- "nextCheck": "2026-12-23T19:18:07Z",
+ "lastChecked": "2026-12-23T19:16:01Z",
+ "nextCheck": "2026-12-23T19:33:01Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've received reports from some users that switching to a different internet service provider or changing their outgoing IP address, where possible, may alleviate impact. We're validating these reports while we continue to work directly with the third-party internet service providers in the affected region to determine the root cause.",
+   "note": "We've updated the Title, User impact, and More info section to include additional impact scenarios. We're continuing to validate if users can switch to a different internet service provider or change their outgoing IP address to remediate impact. In parallel, we're continuing to work directly with the third-party internet service providers in the affected region to determine the root cause.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "EX1603698",
+     "kind": "incident",
+     "service": "Exchange Online",
+     "title": " Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online",
+     "at": "2026-12-23T19:01:22Z"
+    },
+    {
      "id": "EX1598977",
      "kind": "advisory",
      "service": "Exchange Online",
@@ -55,13 +62,6 @@
      "service": "Exchange Online",
      "title": "Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c",
      "at": "2026-12-23T18:40:33Z"
-    },
-    {
-     "id": "EX1603698",
-     "kind": "incident",
-     "service": "Exchange Online",
-     "title": "Some users located in China can't access email messages through any connection method in Exchange Online",
-     "at": "2026-12-23T15:49:16Z"
     },
     {
      "id": "SP1603643",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 149
+     "ms": 77
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 767
+     "ms": 571
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 116
+     "ms": 59
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 193
+     "ms": 65
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 258
+     "ms": 156
     }
    ],
    "id": "bloomberg",
@@ -1022,7 +1022,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 187
+     "ms": 141
     }
    ],
    "id": "c9",
@@ -1064,7 +1064,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1219
+     "ms": 915
     }
    ],
    "id": "krm22",
@@ -1145,7 +1145,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 412,
+  "avgMs": 283,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1162,6 +1162,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-23T19:01:22Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "EX1603698 \u00b7 Exchange Online:  Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online"
+   },
    {
     "at": "2026-12-23T18:52:23Z",
     "platform": "Microsoft 365",
@@ -1209,12 +1215,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-23T15:49:16Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "EX1603698 \u00b7 Exchange Online: Some users located in China can't access email messages through any connection method in Exchange Online"
    },
    {
     "at": "2026-12-23T12:01:05Z",
