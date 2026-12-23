@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-23T18:46:01Z",
- "nextCheck": "2026-12-23T19:03:01Z",
+ "lastChecked": "2026-12-23T19:01:07Z",
+ "nextCheck": "2026-12-23T19:18:07Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,20 @@
    "advisories": 6,
    "posts": [
     {
+     "id": "EX1598977",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
+     "at": "2026-12-23T18:52:23Z"
+    },
+    {
+     "id": "EX1601679",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c",
+     "at": "2026-12-23T18:40:33Z"
+    },
+    {
      "id": "EX1603698",
      "kind": "incident",
      "service": "Exchange Online",
@@ -62,20 +76,6 @@
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
      "at": "2026-12-23T00:59:52Z"
-    },
-    {
-     "id": "EX1598977",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
-     "at": "2026-12-22T21:09:42Z"
-    },
-    {
-     "id": "EX1601679",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c",
-     "at": "2026-12-22T17:53:33Z"
     },
     {
      "id": "EX1591961",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 70
+     "ms": 149
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 547
+     "ms": 767
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 70
+     "ms": 116
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 52
+     "ms": 193
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 149
+     "ms": 258
     }
    ],
    "id": "bloomberg",
@@ -1022,7 +1022,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 118
+     "ms": 187
     }
    ],
    "id": "c9",
@@ -1064,7 +1064,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 960
+     "ms": 1219
     }
    ],
    "id": "krm22",
@@ -1145,7 +1145,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 280,
+  "avgMs": 412,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1162,6 +1162,18 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-23T18:52:23Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
+   },
+   {
+    "at": "2026-12-23T18:40:33Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1601679 \u00b7 Exchange Online: Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c"
+   },
    {
     "at": "2026-12-23T18:31:03Z",
     "platform": "ICE",
@@ -1239,18 +1251,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
-   },
-   {
-    "at": "2026-12-22T21:09:42Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
-   },
-   {
-    "at": "2026-12-22T17:53:33Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1601679 \u00b7 Exchange Online: Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c"
    }
   ]
  }
