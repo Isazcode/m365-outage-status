@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-23T12:16:03Z",
- "nextCheck": "2026-12-23T12:33:03Z",
+ "lastChecked": "2026-12-23T12:31:01Z",
+ "nextCheck": "2026-12-23T12:48:01Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "We've identified an ongoing update to the SharePoint search function introduced a regression that's resulting in search queries not being processed. We've paused our deployment and are reverting the change for currently impacted users.",
+   "note": "We've received reports from some users that switching to a different internet service provider or changing their outgoing IP address, where possible, may alleviate impact. We're validating these reports while we continue to work directly with the third-party internet service providers in the affected region to determine the root cause.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -42,6 +42,13 @@
    ],
    "advisories": 6,
    "posts": [
+    {
+     "id": "EX1603698",
+     "kind": "incident",
+     "service": "Exchange Online",
+     "title": "Some users located in China can't access email messages through any connection method in Exchange Online",
+     "at": "2026-12-23T12:10:46Z"
+    },
     {
      "id": "SP1603643",
      "kind": "incident",
@@ -90,19 +97,12 @@
      "service": "Microsoft Teams",
      "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
      "at": "2026-12-15T17:26:36Z"
-    },
-    {
-     "id": "MO1557494",
-     "kind": "advisory",
-     "service": "Microsoft 365 suite",
-     "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
-     "at": "2026-12-14T22:38:07Z"
     }
    ],
    "services": [
     {
      "name": "Exchange Online / Outlook",
-     "status": "healthy",
+     "status": "degraded",
      "advisories": 3
     },
     {
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 235
+     "ms": 125
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 811
+     "ms": 778
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 229
+     "ms": 90
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 168
+     "ms": 211
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 304
+     "ms": 210
     }
    ],
    "id": "bloomberg",
@@ -1022,7 +1022,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 230
+     "ms": 243
     }
    ],
    "id": "c9",
@@ -1064,7 +1064,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1229
+     "ms": 901
     }
    ],
    "id": "krm22",
@@ -1145,11 +1145,11 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 458,
+  "avgMs": 365,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 6,
+  "m365Ok": 5,
   "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
@@ -1162,6 +1162,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-23T12:10:46Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "EX1603698 \u00b7 Exchange Online: Some users located in China can't access email messages through any connection method in Exchange Online"
+   },
    {
     "at": "2026-12-23T12:01:05Z",
     "platform": "ICE",
@@ -1245,12 +1251,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1601679 \u00b7 Exchange Online: Users may be unable to open email file attachments or see the \"Open\" option in the new Outlook desktop app \u200b\u200c"
-   },
-   {
-    "at": "2026-12-18T15:31:39Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1591961 \u00b7 Exchange Online: Some users may incorrectly see PM.File items when searching in Outlook on the web "
    }
   ]
  }
