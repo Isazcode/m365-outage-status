@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-24T18:16:02Z",
- "nextCheck": "2026-12-24T18:33:02Z",
+ "lastChecked": "2026-12-24T18:31:02Z",
+ "nextCheck": "2026-12-24T18:48:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 68
+     "ms": 95
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 893
+     "ms": 611
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 94
+     "ms": 249
     }
    ],
    "id": "cme",
@@ -777,7 +777,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Outbound, Americas: A portion of customers may be experiencing outbound fax failures. Latest update 2026-12-24 17:21 UTC: RingCentral Operations teams are investigating the issue and will provide updates as they become available. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hou",
+     "note": "Fax - Outbound, Americas: A portion of customers may be experiencing outbound fax failures. Latest update 2026-12-24 18:17 UTC: RingCentral Operations teams have identified the potential cause of the issue and are currently working to implement corrective actions to restore services. If you are experiencing this issue, please reach out to custome",
      "status": "degraded",
      "items": [
       {
@@ -954,14 +954,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 74
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 575
+     "ms": 174
     }
    ],
    "id": "bloomberg",
@@ -1020,7 +1020,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 219
+     "ms": 149
     }
    ],
    "id": "c9",
@@ -1062,7 +1062,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1498
+     "ms": 1081
     }
    ],
    "id": "krm22",
@@ -1144,7 +1144,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 499,
+  "avgMs": 347,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
