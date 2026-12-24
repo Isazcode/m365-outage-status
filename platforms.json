@@ -1,11 +1,11 @@
 {
- "lastChecked": "2026-12-24T02:46:02Z",
- "nextCheck": "2026-12-24T03:03:02Z",
+ "lastChecked": "2026-12-24T03:01:01Z",
+ "nextCheck": "2026-12-24T03:18:01Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "degraded",
-   "note": "Our monitoring is continuing to show that the deployment with the additional fix is successfully resolving the issue. We'll keep watching closely to track progress as users adopt the updated build. For the build versions that include the fix, and for important details on how to apply it, see the support article in the More info section above.",
+   "note": "We're continuing to test for conclusive confirmation whether users can switch to a different internet service provider or change their outgoing IP address to resolve impact. We're also continuing to work with the involved third-party internet service providers to confirm the underlying root cause.",
    "source": "Microsoft 365 tab",
    "lastIncident": null,
    "id": "m365",
@@ -43,6 +43,13 @@
    "advisories": 7,
    "posts": [
     {
+     "id": "EX1603698",
+     "kind": "incident",
+     "service": "Exchange Online",
+     "title": "Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online",
+     "at": "2026-12-24T02:48:30Z"
+    },
+    {
      "id": "CW1604652",
      "kind": "advisory",
      "service": "Microsoft 365 Copilot Chat",
@@ -55,13 +62,6 @@
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
      "at": "2026-12-24T00:39:08Z"
-    },
-    {
-     "id": "EX1603698",
-     "kind": "incident",
-     "service": "Exchange Online",
-     "title": " Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online",
-     "at": "2026-12-23T19:01:22Z"
     },
     {
      "id": "EX1598977",
@@ -630,21 +630,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 76
+     "ms": 271
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 696
+     "ms": 778
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 81
+     "ms": 157
     }
    ],
    "id": "cme",
@@ -956,14 +956,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 128
+     "ms": 184
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 330
+     "ms": 348
     }
    ],
    "id": "bloomberg",
@@ -1022,7 +1022,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 198
+     "ms": 244
     }
    ],
    "id": "c9",
@@ -1064,7 +1064,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1045
+     "ms": 1190
     }
    ],
    "id": "krm22",
@@ -1145,7 +1145,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 364,
+  "avgMs": 453,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1162,6 +1162,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-24T02:48:30Z",
+    "platform": "Microsoft 365",
+    "kind": "incident",
+    "text": "EX1603698 \u00b7 Exchange Online: Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online"
+   },
    {
     "at": "2026-12-24T01:46:00Z",
     "platform": "ICE",
@@ -1233,12 +1239,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-23T19:01:22Z",
-    "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "EX1603698 \u00b7 Exchange Online:  Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online"
    },
    {
     "at": "2026-12-23T18:52:23Z",
