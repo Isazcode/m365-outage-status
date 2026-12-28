@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-28T19:01:02Z",
- "nextCheck": "2026-12-28T19:18:02Z",
+ "lastChecked": "2026-12-28T19:16:01Z",
+ "nextCheck": "2026-12-28T19:33:01Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    "advisories": 5,
    "posts": [
     {
+     "id": "EX1598977",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
+     "at": "2026-12-28T19:04:42Z"
+    },
+    {
      "id": "EX1591961",
      "kind": "advisory",
      "service": "Exchange Online",
@@ -55,13 +62,6 @@
      "service": "Microsoft 365 suite",
      "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
      "at": "2026-12-24T00:39:08Z"
-    },
-    {
-     "id": "EX1598977",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
-     "at": "2026-12-23T18:52:23Z"
     },
     {
      "id": "MO1594722",
@@ -616,21 +616,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 210
+     "ms": 135
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 858
+     "ms": 754
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 104
+     "ms": 100
     }
    ],
    "id": "cme",
@@ -962,14 +962,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 178
+     "ms": 176
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 319
+     "ms": 462
     }
    ],
    "id": "bloomberg",
@@ -1028,7 +1028,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 260
+     "ms": 163
     }
    ],
    "id": "c9",
@@ -1069,8 +1069,8 @@
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
      "ok": true,
-     "code": 200,
-     "ms": 1292
+     "code": 202,
+     "ms": 490
     }
    ],
    "id": "krm22",
@@ -1181,7 +1181,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 460,
+  "avgMs": 325,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1198,6 +1198,12 @@
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-28T19:04:42Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
+   },
    {
     "at": "2026-12-28T18:16:01Z",
     "platform": "ICE",
@@ -1269,12 +1275,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
-   },
-   {
-    "at": "2026-12-23T18:52:23Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
    },
    {
     "at": "2026-12-15T22:12:27Z",
