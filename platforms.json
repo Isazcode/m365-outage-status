@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-29T16:16:08Z",
- "nextCheck": "2026-12-29T16:33:08Z",
+ "lastChecked": "2026-12-29T16:31:06Z",
+ "nextCheck": "2026-12-29T16:48:06Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Microsoft Teams",
      "title": "Users may intermittently experience delays when blocking others or accepting chat requests in Microsoft Teams",
-     "at": "2026-12-29T15:09:47Z"
+     "at": "2026-12-29T16:15:34Z"
     },
     {
      "id": "MO1588495",
@@ -623,21 +623,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 84
+     "ms": 159
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 800
+     "ms": 674
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 60
+     "ms": 91
     }
    ],
    "id": "cme",
@@ -969,14 +969,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 118
+     "ms": 107
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 511
+     "ms": 407
     }
    ],
    "id": "bloomberg",
@@ -1035,7 +1035,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 215
+     "ms": 226
     }
    ],
    "id": "c9",
@@ -1077,7 +1077,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1691
+     "ms": 1913
     }
    ],
    "id": "krm22",
@@ -1198,7 +1198,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 497,
+  "avgMs": 511,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1222,6 +1222,12 @@
     "text": "Status changed: Unknown \u2192 Operational"
    },
    {
+    "at": "2026-12-29T16:15:34Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "TM1609948 \u00b7 Microsoft Teams: Users may intermittently experience delays when blocking others or accepting chat requests in Microsoft Teams"
+   },
+   {
     "at": "2026-12-29T16:01:22Z",
     "platform": "ICE",
     "kind": "change",
@@ -1232,12 +1238,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Unknown \u2192 Operational"
-   },
-   {
-    "at": "2026-12-29T15:09:47Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "TM1609948 \u00b7 Microsoft Teams: Users may intermittently experience delays when blocking others or accepting chat requests in Microsoft Teams"
    },
    {
     "at": "2026-12-29T14:31:22Z",
