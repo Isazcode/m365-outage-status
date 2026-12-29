@@ -1,7 +1,7 @@
 {
- "lastChecked": "2026-12-29T08:31:01Z",
- "nextCheck": "2026-12-29T08:48:01Z",
- "overall": "degraded",
+ "lastChecked": "2026-12-29T08:46:14Z",
+ "nextCheck": "2026-12-29T09:03:14Z",
+ "overall": "outage",
  "platforms": [
   {
    "overall": "degraded",
@@ -616,21 +616,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 147
+     "ms": 144
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 549
+     "ms": 652
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 112
+     "ms": 151
     }
    ],
    "id": "cme",
@@ -962,14 +962,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 78
+     "ms": 202
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 157
+     "ms": 371
     }
    ],
    "id": "bloomberg",
@@ -1028,7 +1028,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 143
+     "ms": 192
     }
    ],
    "id": "c9",
@@ -1061,16 +1061,16 @@
    "since": "2026-12-22T22:01:05Z"
   },
   {
-   "overall": "healthy",
-   "note": "Websites responding. No official status feed, so app-level problems may not show here.",
+   "overall": "outage",
+   "note": "Not responding: KRM22 website. This may or may not affect the app itself.",
    "source": "Website checks (automatic)",
    "checks": [
     {
      "name": "KRM22 website",
      "url": "https://www.krm22.com/",
-     "ok": true,
-     "code": 200,
-     "ms": 1053
+     "ok": false,
+     "code": null,
+     "ms": 15142
     }
    ],
    "id": "krm22",
@@ -1087,7 +1087,7 @@
    "statusLabel": null,
    "links": [],
    "trackers": [],
-   "autoOverall": "healthy",
+   "autoOverall": "outage",
    "history": [
     {
      "at": "2026-12-06T07:46:14Z",
@@ -1168,20 +1168,26 @@
      "at": "2026-12-28T09:16:23Z",
      "from": "outage",
      "to": "healthy"
+    },
+    {
+     "at": "2026-12-29T08:46:14Z",
+     "from": "healthy",
+     "to": "outage"
     }
    ],
-   "since": "2026-12-28T09:16:23Z"
+   "since": "2026-12-29T08:46:14Z"
   }
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
+  "platformsOk": 5,
   "issues": [
-   "Microsoft 365"
+   "Microsoft 365",
+   "KRM22"
   ],
   "checksTotal": 7,
-  "checksOk": 7,
-  "avgMs": 319,
+  "checksOk": 6,
+  "avgMs": 285,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1191,13 +1197,19 @@
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-29T07:16:00Z",
-   "from": "unknown",
-   "to": "healthy",
-   "platform": "ICE"
+   "at": "2026-12-29T08:46:14Z",
+   "from": "healthy",
+   "to": "outage",
+   "platform": "KRM22"
   },
   "lastM365Incident": null,
   "feed": [
+   {
+    "at": "2026-12-29T08:46:14Z",
+    "platform": "KRM22",
+    "kind": "change",
+    "text": "Status changed: Operational \u2192 Outage"
+   },
    {
     "at": "2026-12-29T07:16:00Z",
     "platform": "ICE",
@@ -1257,12 +1269,6 @@
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
-   },
-   {
-    "at": "2026-12-29T00:16:14Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
    },
    {
     "at": "2026-12-28T22:44:43Z",
