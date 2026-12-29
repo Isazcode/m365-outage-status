@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-29T18:16:05Z",
- "nextCheck": "2026-12-29T18:33:05Z",
+ "lastChecked": "2026-12-29T18:31:01Z",
+ "nextCheck": "2026-12-29T18:48:01Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "incident",
      "service": "Exchange Online",
      "title": "Some users may experience failures when accessing their mailbox across multiple Exchange Online connection methods",
-     "at": "2026-12-29T18:02:33Z"
+     "at": "2026-12-29T18:23:43Z"
     },
     {
      "id": "EX1598977",
@@ -630,14 +630,14 @@
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 510
+     "ms": 581
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 105
+     "ms": 53
     }
    ],
    "id": "cme",
@@ -969,14 +969,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 172
+     "ms": 57
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 465
+     "ms": 151
     }
    ],
    "id": "bloomberg",
@@ -1035,7 +1035,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 113
+     "ms": 195
     }
    ],
    "id": "c9",
@@ -1077,7 +1077,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1606
+     "ms": 945
     }
    ],
    "id": "krm22",
@@ -1198,7 +1198,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 434,
+  "avgMs": 293,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1216,7 +1216,7 @@
   "lastM365Incident": null,
   "feed": [
    {
-    "at": "2026-12-29T18:02:33Z",
+    "at": "2026-12-29T18:23:43Z",
     "platform": "Microsoft 365",
     "kind": "incident",
     "text": "EX1610003 \u00b7 Exchange Online: Some users may experience failures when accessing their mailbox across multiple Exchange Online connection methods"
