@@ -1,13 +1,14 @@
 {
- "lastChecked": "2026-12-31T01:00:58Z",
- "nextCheck": "2026-12-31T01:17:58Z",
- "overall": "degraded",
+ "lastChecked": "2026-12-31T01:16:01Z",
+ "nextCheck": "2026-12-31T01:33:01Z",
+ "overall": "healthy",
  "platforms": [
   {
-   "overall": "degraded",
-   "note": "We're observing persistent forward progress as users continue to incrementally adopt the updated build, and we'll to closely monitor the trends to ensure withstanding recovery through periods of increased traffic volume. For the build versions that include the fix, and for important details on how to apply it, see the support article in the More info section above.",
+   "overall": "healthy",
+   "note": "0 incidents. 6 advisories open (minor notices) on Exchange Online, Microsoft Teams, M365 admin center.",
+   "advisories": 6,
    "source": "Microsoft 365 tab",
-   "lastIncident": null,
+   "lastIncident": "2026-12-29T00:10:00Z",
    "id": "m365",
    "name": "Microsoft 365",
    "statusPage": "https://status.cloud.microsoft",
@@ -40,7 +41,6 @@
      "https://downdetector.com/status/teams/"
     ]
    ],
-   "advisories": 6,
    "posts": [
     {
      "id": "TM1611196",
@@ -55,13 +55,6 @@
      "service": "Exchange Online",
      "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
      "at": "2026-12-30T17:36:52Z"
-    },
-    {
-     "id": "MO1588495",
-     "kind": "incident",
-     "service": "Microsoft 365 suite",
-     "title": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
-     "at": "2026-12-29T00:29:53Z"
     },
     {
      "id": "EX1591961",
@@ -125,7 +118,7 @@
     },
     {
      "name": "M365 admin center / status page",
-     "status": "degraded",
+     "status": "healthy",
      "advisories": 2
     },
     {
@@ -139,7 +132,7 @@
      "advisories": 0
     }
    ],
-   "autoOverall": "degraded",
+   "autoOverall": "healthy",
    "history": [
     {
      "at": "2026-11-26T18:45:49Z",
@@ -220,9 +213,14 @@
      "at": "2026-12-14T12:00:56Z",
      "from": "healthy",
      "to": "degraded"
+    },
+    {
+     "at": "2026-12-31T01:16:01Z",
+     "from": "degraded",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-14T12:00:56Z"
+   "since": "2026-12-31T01:16:01Z"
   },
   {
    "overall": "healthy",
@@ -623,21 +621,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 127
+     "ms": 79
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 630
+     "ms": 699
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 57
+     "ms": 181
     }
    ],
    "id": "cme",
@@ -969,14 +967,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 167
+     "ms": 119
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 488
+     "ms": 183
     }
    ],
    "id": "bloomberg",
@@ -1035,7 +1033,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 167
+     "ms": 179
     }
    ],
    "id": "c9",
@@ -1077,7 +1075,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1776
+     "ms": 1011
     }
    ],
    "id": "krm22",
@@ -1202,29 +1200,33 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 6,
-  "issues": [
-   "Microsoft 365"
-  ],
+  "platformsOk": 7,
+  "issues": [],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 487,
+  "avgMs": 350,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
-  "m365Ok": 7,
+  "m365Ok": 8,
   "m365Advisories": 6,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-30T23:16:02Z",
-   "from": "unknown",
+   "at": "2026-12-31T01:16:01Z",
+   "from": "degraded",
    "to": "healthy",
-   "platform": "ICE"
+   "platform": "Microsoft 365"
   },
-  "lastM365Incident": null,
+  "lastM365Incident": "2026-12-29T00:10:00Z",
   "feed": [
+   {
+    "at": "2026-12-31T01:16:01Z",
+    "platform": "Microsoft 365",
+    "kind": "change",
+    "text": "Status changed: Degraded \u2192 Operational"
+   },
    {
     "at": "2026-12-30T23:16:02Z",
     "platform": "ICE",
@@ -1286,22 +1288,16 @@
     "text": "Status changed: Unknown \u2192 Operational"
    },
    {
-    "at": "2026-12-30T17:46:19Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
     "at": "2026-12-30T17:36:52Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
    },
    {
-    "at": "2026-12-29T00:29:53Z",
+    "at": "2026-12-29T00:10:00Z",
     "platform": "Microsoft 365",
-    "kind": "incident",
-    "text": "MO1588495 \u00b7 Microsoft 365 suite: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted"
+    "kind": "resolved",
+    "text": "Nov 12\u201314 global outage (EX1550543 / MO1550821) resolved."
    },
    {
     "at": "2026-12-28T15:13:47Z",
