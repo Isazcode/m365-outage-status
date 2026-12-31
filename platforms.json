@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-31T17:30:55Z",
- "nextCheck": "2026-12-31T17:47:55Z",
+ "lastChecked": "2026-12-31T17:45:58Z",
+ "nextCheck": "2026-12-31T18:02:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -628,21 +628,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 146
+     "ms": 84
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 728
+     "ms": 814
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 82
+     "ms": 67
     }
    ],
    "id": "cme",
@@ -698,7 +698,7 @@
    "components": [
     {
      "name": "Calls",
-     "note": "Calling - Inbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 14:07 UTC: The third party carrier has reported that a technician is dispatched to the site at 8:43am (AST) to investigate the issue. RingCentral Operations team are staying in contact with the carrier as they are investigating thi Calling - Outbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 14:07 UTC: The third party carrier has reported that a technician is dispatched to the site at 8:43am (AST) to investigate the issue. RingCentral Operations team are staying in contact with the carrier as they are investigating thi",
+     "note": "Calling - Inbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 17:43 UTC: The underlying carrier has identified the cause of the issue and is working to restore service. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a Calling - Outbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 17:43 UTC: The underlying carrier has identified the cause of the issue and is working to restore service. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a",
      "status": "degraded",
      "items": [
       {
@@ -782,7 +782,7 @@
     },
     {
      "name": "SMS & fax",
-     "note": "Fax - Inbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 14:07 UTC: The third party carrier has reported that a technician is dispatched to the site at 8:43am (AST) to investigate the issue. RingCentral Operations team are staying in contact with the carrier as they are investigating thi Fax - Outbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 14:07 UTC: The third party carrier has reported that a technician is dispatched to the site at 8:43am (AST) to investigate the issue. RingCentral Operations team are staying in contact with the carrier as they are investigating thi",
+     "note": "Fax - Inbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 17:43 UTC: The underlying carrier has identified the cause of the issue and is working to restore service. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a Fax - Outbound, Americas: A portion of customers in Charlottetown, Prince Edward Island, Canada may be experiencing inbound and outbound call and fax failures due to an underlying carrier issue. Latest update 2026-12-31 17:43 UTC: The underlying carrier has identified the cause of the issue and is working to restore service. If you are experiencing this issue, please reach out to customer care. The next update will be provided in 4 hours or when a",
      "status": "degraded",
      "items": [
       {
@@ -979,14 +979,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 114
+     "ms": 189
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 177
+     "ms": 539
     }
    ],
    "id": "bloomberg",
@@ -1045,7 +1045,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 150
+     "ms": 300
     }
    ],
    "id": "c9",
@@ -1087,7 +1087,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1056
+     "ms": 1494
     }
    ],
    "id": "krm22",
@@ -1218,7 +1218,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 350,
+  "avgMs": 498,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
