@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-31T12:00:57Z",
- "nextCheck": "2026-12-31T12:17:57Z",
+ "lastChecked": "2026-12-31T12:16:00Z",
+ "nextCheck": "2026-12-31T12:33:00Z",
  "overall": "degraded",
  "platforms": [
   {
    "overall": "healthy",
-   "note": "0 incidents. 6 advisories open (minor notices) on Exchange Online, Microsoft Teams, M365 admin center.",
-   "advisories": 6,
+   "note": "0 incidents. 7 advisories open (minor notices) on Exchange Online, Microsoft Teams, M365 admin center.",
+   "advisories": 7,
    "source": "Microsoft 365 tab",
    "lastIncident": "2026-12-29T00:10:00Z",
    "id": "m365",
@@ -42,6 +42,13 @@
     ]
    ],
    "posts": [
+    {
+     "id": "EX1612188",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client",
+     "at": "2026-12-31T12:00:09Z"
+    },
     {
      "id": "TM1611196",
      "kind": "advisory",
@@ -89,7 +96,7 @@
     {
      "name": "Exchange Online / Outlook",
      "status": "healthy",
-     "advisories": 2
+     "advisories": 3
     },
     {
      "name": "Microsoft Teams",
@@ -223,10 +230,111 @@
    "since": "2026-12-31T01:16:01Z"
   },
   {
-   "overall": "unknown",
-   "note": "Couldn't read the ICE Status Center feed (HTTPError).",
-   "source": "ICE Status Center (unreachable)",
-   "components": [],
+   "overall": "healthy",
+   "note": "All tracked ICE systems normal per the ICE Status Center.",
+   "source": "ICE Status Center (automatic)",
+   "components": [
+    {
+     "name": "WebICE (energy futures & OTC)",
+     "note": "WebICE is the trading screen for these ICE markets; ICE doesn't list WebICE on its own.",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "ICE Futures US",
+       "label": "Informational Message",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE Futures Europe",
+       "label": "Informational Message",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE Endex",
+       "label": "Informational Message",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE OTC",
+       "label": "Informational Message",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE NGX",
+       "label": "Informational Message",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "ICE Chat",
+     "note": "",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "ICE Chat",
+       "label": "Normal",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "ICE Connect",
+     "note": "ICE doesn't list ICE Connect by name; tracked through its Data & Analytics desktop and ICE Launcher entries.",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "Data and Analytics",
+       "label": "Normal",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE Launcher",
+       "label": "Normal",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "Clearing (ICE Clear US / Europe)",
+     "note": "",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "ICE Clear US",
+       "label": "Normal",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE Clear Europe",
+       "label": "Normal",
+       "status": "healthy"
+      },
+      {
+       "name": "ICE NGX Clearing",
+       "label": "Normal",
+       "status": "healthy"
+      }
+     ]
+    },
+    {
+     "name": "Confirmations (ICE Link / eConfirm)",
+     "note": "",
+     "status": "healthy",
+     "items": [
+      {
+       "name": "ICE Link",
+       "label": "Normal",
+       "status": "healthy"
+      },
+      {
+       "name": "eConfirm",
+       "label": "Normal",
+       "status": "healthy"
+      }
+     ]
+    }
+   ],
    "maintenance": [],
    "id": "ice",
    "name": "ICE",
@@ -255,13 +363,8 @@
      "https://statusgator.com/services/ice/ice-futures-us"
     ]
    ],
-   "autoOverall": "unknown",
+   "autoOverall": "healthy",
    "history": [
-    {
-     "at": "2026-12-29T15:16:00Z",
-     "from": "unknown",
-     "to": "healthy"
-    },
     {
      "at": "2026-12-29T16:01:22Z",
      "from": "healthy",
@@ -506,9 +609,14 @@
      "at": "2026-12-31T12:00:57Z",
      "from": "healthy",
      "to": "unknown"
+    },
+    {
+     "at": "2026-12-31T12:16:00Z",
+     "from": "unknown",
+     "to": "healthy"
     }
    ],
-   "since": "2026-12-31T12:00:57Z"
+   "since": "2026-12-31T12:16:00Z"
   },
   {
    "overall": "healthy",
@@ -520,21 +628,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 185
+     "ms": 133
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 697
+     "ms": 852
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 162
+     "ms": 206
     }
    ],
    "id": "cme",
@@ -871,14 +979,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 243
+     "ms": 190
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 503
+     "ms": 269
     }
    ],
    "id": "bloomberg",
@@ -937,7 +1045,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 290
+     "ms": 200
     }
    ],
    "id": "c9",
@@ -979,7 +1087,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1247
+     "ms": 1195
     }
    ],
    "id": "krm22",
@@ -1104,34 +1212,46 @@
  ],
  "summary": {
   "platformsTotal": 7,
-  "platformsOk": 5,
+  "platformsOk": 6,
   "issues": [
    "RingCentral"
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 475,
-  "iceTotal": 0,
-  "iceOk": 0,
+  "avgMs": 435,
+  "iceTotal": 13,
+  "iceOk": 13,
   "m365Services": 8,
   "m365Ok": 8,
-  "m365Advisories": 6,
+  "m365Advisories": 7,
   "maintActive": 0,
   "maintUpcoming": 0,
   "nextMaint": null,
   "lastChange": {
-   "at": "2026-12-31T12:00:57Z",
-   "from": "healthy",
-   "to": "unknown",
+   "at": "2026-12-31T12:16:00Z",
+   "from": "unknown",
+   "to": "healthy",
    "platform": "ICE"
   },
   "lastM365Incident": "2026-12-29T00:10:00Z",
   "feed": [
    {
+    "at": "2026-12-31T12:16:00Z",
+    "platform": "ICE",
+    "kind": "change",
+    "text": "Status changed: Unknown \u2192 Operational"
+   },
+   {
     "at": "2026-12-31T12:00:57Z",
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
+   },
+   {
+    "at": "2026-12-31T12:00:09Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1612188 \u00b7 Exchange Online: Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client"
    },
    {
     "at": "2026-12-31T11:15:54Z",
@@ -1182,12 +1302,6 @@
     "text": "Status changed: Unknown \u2192 Operational"
    },
    {
-    "at": "2026-12-31T02:46:09Z",
-    "platform": "ICE",
-    "kind": "change",
-    "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
     "at": "2026-12-30T18:48:40Z",
     "platform": "Microsoft 365",
     "kind": "advisory",
@@ -1210,12 +1324,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "EX1591961 \u00b7 Exchange Online: Some users may incorrectly see PM.File items when searching in Outlook on the web "
-   },
-   {
-    "at": "2026-12-15T22:12:27Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "MO1594722 \u00b7 Microsoft 365 suite: Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps"
    }
   ]
  }
