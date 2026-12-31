@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-31T12:31:00Z",
- "nextCheck": "2026-12-31T12:48:00Z",
+ "lastChecked": "2026-12-31T12:46:02Z",
+ "nextCheck": "2026-12-31T13:03:02Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -47,7 +47,7 @@
      "kind": "advisory",
      "service": "Exchange Online",
      "title": "Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client",
-     "at": "2026-12-31T12:00:09Z"
+     "at": "2026-12-31T12:26:18Z"
     },
     {
      "id": "TM1611196",
@@ -628,21 +628,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 57
+     "ms": 77
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 698
+     "ms": 627
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 162
+     "ms": 31
     }
    ],
    "id": "cme",
@@ -979,14 +979,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 176
+     "ms": 104
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 294
+     "ms": 423
     }
    ],
    "id": "bloomberg",
@@ -1045,7 +1045,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 241
+     "ms": 141
     }
    ],
    "id": "c9",
@@ -1087,7 +1087,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1182
+     "ms": 1440
     }
    ],
    "id": "krm22",
@@ -1218,7 +1218,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 401,
+  "avgMs": 406,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1236,6 +1236,12 @@
   "lastM365Incident": "2026-12-29T00:10:00Z",
   "feed": [
    {
+    "at": "2026-12-31T12:26:18Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1612188 \u00b7 Exchange Online: Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client"
+   },
+   {
     "at": "2026-12-31T12:16:00Z",
     "platform": "ICE",
     "kind": "change",
@@ -1246,12 +1252,6 @@
     "platform": "ICE",
     "kind": "change",
     "text": "Status changed: Operational \u2192 Unknown"
-   },
-   {
-    "at": "2026-12-31T12:00:09Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1612188 \u00b7 Exchange Online: Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client"
    },
    {
     "at": "2026-12-31T11:15:54Z",
