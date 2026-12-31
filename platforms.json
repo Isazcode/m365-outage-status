@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-31T17:45:58Z",
- "nextCheck": "2026-12-31T18:02:58Z",
+ "lastChecked": "2026-12-31T18:00:58Z",
+ "nextCheck": "2026-12-31T18:17:58Z",
  "overall": "degraded",
  "platforms": [
   {
@@ -43,6 +43,13 @@
    ],
    "posts": [
     {
+     "id": "EX1598977",
+     "kind": "advisory",
+     "service": "Exchange Online",
+     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
+     "at": "2026-12-31T17:54:42Z"
+    },
+    {
      "id": "EX1612188",
      "kind": "advisory",
      "service": "Exchange Online",
@@ -55,13 +62,6 @@
      "service": "Microsoft Teams",
      "title": "Admins\u2019 reports may contain stale data in the Microsoft Teams admin center",
      "at": "2026-12-30T18:48:40Z"
-    },
-    {
-     "id": "EX1598977",
-     "kind": "advisory",
-     "service": "Exchange Online",
-     "title": "Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
-     "at": "2026-12-30T17:36:52Z"
     },
     {
      "id": "EX1591961",
@@ -628,21 +628,21 @@
      "url": "https://cmedirect.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 84
+     "ms": 81
     },
     {
      "name": "CME Group Login",
      "url": "https://login.cmegroup.com/",
      "ok": true,
      "code": 200,
-     "ms": 814
+     "ms": 762
     },
     {
      "name": "CME Group website",
      "url": "https://www.cmegroup.com/",
      "ok": true,
      "code": 403,
-     "ms": 67
+     "ms": 66
     }
    ],
    "id": "cme",
@@ -979,14 +979,14 @@
      "url": "https://www.bloomberg.com/professional/",
      "ok": true,
      "code": 403,
-     "ms": 189
+     "ms": 122
     },
     {
      "name": "Bloomberg Anywhere login",
      "url": "https://bba.bloomberg.net/",
      "ok": true,
      "code": 200,
-     "ms": 539
+     "ms": 543
     }
    ],
    "id": "bloomberg",
@@ -1045,7 +1045,7 @@
      "url": "https://c9tec.com/",
      "ok": true,
      "code": 200,
-     "ms": 300
+     "ms": 219
     }
    ],
    "id": "c9",
@@ -1087,7 +1087,7 @@
      "url": "https://www.krm22.com/",
      "ok": true,
      "code": 200,
-     "ms": 1494
+     "ms": 1482
     }
    ],
    "id": "krm22",
@@ -1218,7 +1218,7 @@
   ],
   "checksTotal": 7,
   "checksOk": 7,
-  "avgMs": 498,
+  "avgMs": 467,
   "iceTotal": 13,
   "iceOk": 13,
   "m365Services": 8,
@@ -1235,6 +1235,12 @@
   },
   "lastM365Incident": "2026-12-29T00:10:00Z",
   "feed": [
+   {
+    "at": "2026-12-31T17:54:42Z",
+    "platform": "Microsoft 365",
+    "kind": "advisory",
+    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
+   },
    {
     "at": "2026-12-31T15:45:55Z",
     "platform": "ICE",
@@ -1306,12 +1312,6 @@
     "platform": "Microsoft 365",
     "kind": "advisory",
     "text": "TM1611196 \u00b7 Microsoft Teams: Admins\u2019 reports may contain stale data in the Microsoft Teams admin center"
-   },
-   {
-    "at": "2026-12-30T17:36:52Z",
-    "platform": "Microsoft 365",
-    "kind": "advisory",
-    "text": "EX1598977 \u00b7 Exchange Online: Admins may be unable to perform tenant-to-tenant migrations in Exchange Online"
    },
    {
     "at": "2026-12-29T00:10:00Z",
